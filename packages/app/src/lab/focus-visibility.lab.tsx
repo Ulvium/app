@@ -921,7 +921,7 @@ const surfaces: Surface[] = [
                 Connect
               </button>
               <Icon name="chevron-right" class="text-v2-icon-icon-muted" />
-              <span class="text-13-medium">OpenCode Go</span>
+              <span class="text-13-medium">Ulvium Go</span>
             </nav>
           </div>
         ),
@@ -1631,7 +1631,7 @@ const surfaces: Surface[] = [
         fix: "The rows picked their background on :focus, so a click drew it too, and drew no ring. They now take the shared ring inset (-2px) on :focus-visible; hover and the arrow-key highlight keep the background.",
         render: () => (
           <div class="flex w-[320px] flex-col gap-0.5 overflow-y-auto">
-            <For each={["OpenCode Zen", "Anthropic", "OpenAI"]}>
+            <For each={["Ulvium Zen", "Anthropic", "OpenAI"]}>
               {(name) => (
                 <button
                   type="button"
@@ -1733,7 +1733,7 @@ const surfaces: Surface[] = [
               Big Pickle
             </button>
             <div class="grid w-full grid-cols-2 gap-x-2 gap-y-1.5">
-              <For each={["OpenCode Zen", "OpenCode Go"]}>
+              <For each={["Ulvium Zen", "Ulvium Go"]}>
                 {(name) => (
                   <button
                     type="button"

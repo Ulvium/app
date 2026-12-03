@@ -153,7 +153,7 @@ export type ModelUsage = { readonly left: number; readonly reached: boolean; rea
 
 /**
  * What the Console budgets leave for a model, when any covers it. A budget on all spend covers every model the
- * workspace serves; OpenCode Go bills its own allowance instead.
+ * workspace serves; Ulvium Go bills its own allowance instead.
  */
 export function modelUsage(
   info: UsageLimitsInfo,
@@ -177,7 +177,7 @@ export function modelUsage(
   }
 }
 
-/** OpenCode Console serves the model, so the workspace's limits can apply; OpenCode Go bills its own allowance. */
+/** Ulvium Console serves the model, so the workspace's limits can apply; Ulvium Go bills its own allowance. */
 export function servedByConsole(model: {
   readonly provider: { readonly id: string; readonly integrationID?: string }
 }) {

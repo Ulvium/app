@@ -191,7 +191,7 @@ export const Wrapping = {
       <Tooltip
         forceOpen
         contentStyle={{ "max-width": "200px" }}
-        value="Only with OpenCode Go. Stops when the allowance runs out."
+        value="Only with Ulvium Go. Stops when the allowance runs out."
       >
         <span>Two lines</span>
       </Tooltip>

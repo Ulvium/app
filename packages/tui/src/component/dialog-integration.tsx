@@ -68,7 +68,7 @@ const SUBMIT = Symbol("submit")
 // Device-flow codes such as "R283-GOUEO"; when present they are copied instead of the URL.
 const OAUTH_CODE = /[A-Z0-9]{4}-[A-Z0-9]{4,5}/
 
-// OpenCode Go connects through OpenCode, so it's only listed for people who already saved a Go key.
+// Ulvium Go connects through Ulvium, so it's only listed for people who already saved a Go key.
 export function integrationOptions(list: IntegrationInfo[]) {
   return list
     .filter((integration) => integration.id !== "opencode-go" || credentialConnections(integration).length > 0)
@@ -565,11 +565,14 @@ function KeyMethod(props: {
   const toast = useToast()
   const theme = useTheme().surface("dialog")
   const [error, setError] = createSignal<string>()
+  // Ulvium is account-number based and privacy-first: its paste screen reminds the
+  // person that the number is the only key and that nothing they do is logged.
+  const ulvium = props.integration.id === "ulvium"
 
   return (
     <DialogPrompt
       title={props.method.label ?? `Connect ${props.integration.name}`}
-      placeholder="API key"
+      placeholder={ulvium ? "ULV-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX" : "API key"}
       onConfirm={(key) => {
         if (!key) return
         void client.api.integration.connect
@@ -583,7 +586,16 @@ function KeyMethod(props: {
           .catch((cause) => setError(errorMessage(cause)))
       }}
       description={() => (
-        <Show when={error()}>{(value) => <text fg={theme.text.feedback.error.base}>{value()}</text>}</Show>
+        <>
+          <Show when={ulvium}>
+            <text fg={theme.text.muted}>
+              Your account number is the only key — keep it safe, there is no email and no reset. Everything you do stays
+              on this computer. We keep no logs of your prompts, code, or replies — only anonymous usage totals for
+              billing.
+            </text>
+          </Show>
+          <Show when={error()}>{(value) => <text fg={theme.text.feedback.error.base}>{value()}</text>}</Show>
+        </>
       )}
     />
   )
@@ -1317,7 +1329,7 @@ async function connected(
   ])
   toast.show({ variant: "success", message: `Connected ${integration.name}` })
   if (onConnected) {
-    // One integration can serve several providers, such as OpenCode's workspace models and OpenCode Go, so the
+    // One integration can serve several providers, such as Ulvium's workspace models and Ulvium Go, so the
     // model picker that follows lists all of them rather than the first.
     onConnected(
       (data.location.provider.list(location) ?? []).some(

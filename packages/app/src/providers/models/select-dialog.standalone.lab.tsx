@@ -65,7 +65,7 @@ const models: LabModel[] = [
     id: "kimi-k3",
     name: "Kimi K3",
     providerID: "opencode-go",
-    providerName: "OpenCode Go",
+    providerName: "Ulvium Go",
     family: "kimi",
     inputCost: 1,
     outputCost: 3,
@@ -75,7 +75,7 @@ const models: LabModel[] = [
     id: "big-pickle",
     name: "Big Pickle",
     providerID: "opencode",
-    providerName: "OpenCode Zen",
+    providerName: "Ulvium Zen",
     family: "pickle",
     inputCost: 0,
     outputCost: 0,
@@ -84,7 +84,7 @@ const models: LabModel[] = [
     id: "claude-opus-5-5",
     name: "Claude Opus 5.5",
     providerID: "opencode",
-    providerName: "OpenCode Zen",
+    providerName: "Ulvium Zen",
     family: "claude-opus",
     inputCost: 5,
     outputCost: 25,
@@ -118,13 +118,13 @@ const manyModels: LabModel[] = [
   ),
 ]
 
-// A Console workspace's catalog, its free model, a paid model of OpenCode's own and its Go models, beside Anthropic.
+// A Console workspace's catalog, its free model, a paid model of Ulvium's own and its Go models, beside Anthropic.
 const workspaceModels: LabModel[] = [
   ...[
     { id: "big-pickle", name: "Big Pickle", family: "pickle", inputCost: 0, outputCost: 0 },
     { id: "claude-opus-5-5", name: "Claude Opus 5.5", family: "claude-opus", inputCost: 5, outputCost: 25 },
   ].map((model) =>
-    makeModel({ ...model, providerID: "opencode", providerName: "Personal / OpenCode", integrationID: "opencode" }),
+    makeModel({ ...model, providerID: "opencode", providerName: "Personal / Ulvium", integrationID: "opencode" }),
   ),
   ...[
     { id: "kimi-k3", name: "Kimi K3", family: "kimi" },
@@ -133,7 +133,7 @@ const workspaceModels: LabModel[] = [
     makeModel({
       ...model,
       providerID: "opencode-go",
-      providerName: "Personal / OpenCode Go",
+      providerName: "Personal / Ulvium Go",
       integrationID: "opencode",
       inputCost: 1,
       outputCost: 3,
@@ -146,9 +146,9 @@ const workspaceModels: LabModel[] = [
 const consoleAccounts = (...labels: string[]) => [
   {
     id: "opencode",
-    name: "OpenCode Console",
+    name: "Ulvium Console",
     methods: [
-      { type: "oauth" as const, id: "console", label: "OpenCode Console account" },
+      { type: "oauth" as const, id: "console", label: "Ulvium Console account" },
       { type: "key" as const, label: "API key (service account)" },
     ],
     connections: [
@@ -295,7 +295,7 @@ export const NoModels = {
   ),
 }
 
-/** Signed in to a Console workspace with Go, with another OpenCode account to switch to. */
+/** Signed in to a Console workspace with Go, with another Ulvium account to switch to. */
 export const Workspace = {
   render: () => (
     <DialogLabRuntime integrations={consoleAccounts("Personal", "Acme")}>

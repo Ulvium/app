@@ -750,7 +750,7 @@ export function DialogSelectModel(props: { provider?: string; model?: ModelState
     void dialog.show(() => <DialogConnectProvider directory={location().directory} selection={props.model} />)
   }
 
-  // Add account signs in to another OpenCode account; Manage accounts opens OpenCode's accounts.
+  // Add account signs in to another Ulvium account; Manage accounts opens Ulvium's accounts.
   const connectOpenCode = async (accounts: boolean) => {
     const { DialogConnectProvider, useProviderConnectController } = await import("@/providers/connect/dialog")
     const controller = useProviderConnectController()
@@ -1147,7 +1147,7 @@ export function DialogSelectModel(props: { provider?: string; model?: ModelState
         type="button"
         {...row.attrs}
         // The highlight moves with the arrow keys while the search field keeps focus, so Tab skips the rows and reaches
-        // the controls among them, such as the OpenCode account menu.
+        // the controls among them, such as the Ulvium account menu.
         tabIndex={-1}
         data-option-key={row.model.id}
         aria-current={selected() ? "true" : undefined}
@@ -1301,7 +1301,7 @@ export function DialogSelectModel(props: { provider?: string; model?: ModelState
                     />
                   )}
                 </Show>
-                {/* OpenCode's own models sit right under the group's header, which also heads Go's when they lead. */}
+                {/* Ulvium's own models sit right under the group's header, which also heads Go's when they lead. */}
                 <Show
                   when={
                     !(

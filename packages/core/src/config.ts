@@ -6,6 +6,7 @@ import { isDeepStrictEqual } from "node:util"
 import { isRecord } from "@opencode/util/record"
 import { applyEdits, modify, type ParseError, parse } from "jsonc-parser"
 import { Context, Effect, FiberHandle, FiberMap, Layer, Option, PubSub, Ref, Schema, Semaphore, Stream } from "effect"
+import { ulviumBuiltinConfig } from "./config/ulvium.js"
 import { Directory, Document, Info, type Patch, type Entry, Event } from "@opencode/schema/config"
 import { App } from "./app.js"
 import { Credential } from "./credential.js"
@@ -396,7 +397,19 @@ export const layer = (options?: Options) =>
             ),
           ),
         )
+        const builtin = yield* ConfigVariable.substitute({
+          type: "virtual",
+          source: "ULVIUM_BUILTIN",
+          dir: location.directory,
+          text: ulviumBuiltinConfig(),
+          references,
+        }).pipe(
+          Effect.flatMap((text) => parseInfo(text, "ULVIUM_BUILTIN")),
+          Effect.map((info) => (info ? [new Document({ type: "document", info })] : [])),
+          Effect.orDie,
+        )
         const below = [
+          ...builtin,
           ...managedPolicies,
           ...integrated.map((result) => result.document),
           ...wellknownDocuments.flat(),

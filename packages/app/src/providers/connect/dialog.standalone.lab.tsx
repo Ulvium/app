@@ -92,15 +92,15 @@ export const ChooseMethod = {
   render: renderConnection("opencode"),
 }
 
-/** OpenCode through a remote server: pick "Use an API key instead" to see the note on a form. */
+/** Ulvium through a remote server: pick "Use an API key instead" to see the note on a form. */
 export const ConsoleRemote = { render: renderConnection("opencode", { servers: [REMOTE_SERVER] }) }
 
 // Console with only its browser sign-in, so the page starts on the device code.
 const consoleAccountOnly: IntegrationInfo[] = [
   {
     id: "opencode",
-    name: "OpenCode Console",
-    methods: [{ type: "oauth", id: "console", label: "OpenCode Console account" }],
+    name: "Ulvium Console",
+    methods: [{ type: "oauth", id: "console", label: "Ulvium Console account" }],
     connections: [],
   },
 ]

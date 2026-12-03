@@ -25,11 +25,11 @@ const google: Groups = [
 
 const workspace: Groups = [
   {
-    provider: { id: "opencode-go", name: "Acme / OpenCode Go" },
+    provider: { id: "opencode-go", name: "Acme / Ulvium Go" },
     models: models("opencode-go", ["GLM-5 Go", "Kimi K3", "DeepSeek V4 Pro", "Qwen 4 Coder"]),
   },
   {
-    provider: { id: "opencode", name: "Acme / OpenCode Zen" },
+    provider: { id: "opencode", name: "Acme / Ulvium Zen" },
     models: models("opencode", ["Claude Opus 5.5", "Claude Sonnet 5", "GPT-5.6", "Gemini 3 Pro", "Big Pickle"]),
   },
 ]
@@ -73,12 +73,12 @@ export const SingleProvider = { render: () => <PickerLab providerName="Google" g
 
 /** A Console workspace: one section per provider, named without the workspace prefix. */
 export const ConsoleWorkspace = {
-  render: () => <PickerLab providerName="OpenCode" groups={workspace} workspace={{ prefix: "Acme / " }} />,
+  render: () => <PickerLab providerName="Ulvium" groups={workspace} workspace={{ prefix: "Acme / " }} />,
 }
 
 /** A Console sign-in through a remote server names the server it is stored on. */
 export const ConsoleRemote = {
   render: () => (
-    <PickerLab providerName="OpenCode" groups={workspace} workspace={{ prefix: "Acme / " }} server="Dev box" />
+    <PickerLab providerName="Ulvium" groups={workspace} workspace={{ prefix: "Acme / " }} server="Dev box" />
   ),
 }

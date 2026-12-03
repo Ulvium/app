@@ -113,8 +113,8 @@ export const LAB_PROJECTS = [
 ]
 
 const defaultProviders = [
-  { id: "opencode-go", name: "OpenCode Go", package: "opencode-go", activation: "enabled" },
-  { id: "opencode", name: "OpenCode Zen", package: "opencode", activation: "enabled" },
+  { id: "opencode-go", name: "Ulvium Go", package: "opencode-go", activation: "enabled" },
+  { id: "opencode", name: "Ulvium Zen", package: "opencode", activation: "enabled" },
   { id: "anthropic", name: "Anthropic", package: "anthropic", activation: "enabled" },
 ]
 
@@ -220,17 +220,17 @@ const fixtureIntegrations = [
   },
   {
     id: "opencode",
-    name: "OpenCode Console",
+    name: "Ulvium Console",
     methods: [
-      { type: "oauth", id: "console", label: "OpenCode Console account" },
+      { type: "oauth", id: "console", label: "Ulvium Console account" },
       { type: "key", label: "API key (service account)" },
     ],
     connections: [],
   },
   {
     id: "opencode-go",
-    name: "OpenCode Go",
-    methods: [{ type: "oauth", id: "go", label: "Sign in with OpenCode" }],
+    name: "Ulvium Go",
+    methods: [{ type: "oauth", id: "go", label: "Sign in with Ulvium" }],
     connections: [],
   },
   {
@@ -413,7 +413,7 @@ function jsonResponse<T>(body: T, status = 200) {
 }
 
 function errorResponse(tag: string, message: string, status: number) {
-  // SAFETY: the server's HTTP wire body for a tagged error, decoded at the OpenCode client boundary.
+  // SAFETY: the server's HTTP wire body for a tagged error, decoded at the Ulvium client boundary.
   // oxlint-disable-next-line anti-slop-effect/no-manual-tagged-construction -- see SAFETY above
   return jsonResponse({ _tag: tag, message }, status)
 }

@@ -3,29 +3,29 @@ import path from "node:path"
 export type Channel = "local" | "dev" | "beta" | "prod"
 
 const appNames: Record<Channel, string> = {
-  local: "OpenCode Dev",
-  dev: "OpenCode Dev",
-  beta: "OpenCode Beta",
-  prod: "OpenCode",
+  local: "Ulvium Dev",
+  dev: "Ulvium Dev",
+  beta: "Ulvium Beta",
+  prod: "Ulvium",
 }
 
 const appIDs: Record<Channel, string> = {
-  local: "ai.opencode.desktop.dev",
-  dev: "ai.opencode.desktop.dev",
-  beta: "ai.opencode.desktop.beta",
-  prod: "ai.opencode.desktop",
+  local: "com.ulvium.desktop.dev",
+  dev: "com.ulvium.desktop.dev",
+  beta: "com.ulvium.desktop.beta",
+  prod: "com.ulvium.desktop",
 }
 
 // Unpackaged dev runs keep the dev profile directory (`appID`), but use a separate Windows
 // AppUserModelID: Electron writes a Start Menu `Electron.lnk` with the active AUMID on the first
-// toast, which would otherwise shadow the installed OpenCode Dev shortcut and route its toast
+// toast, which would otherwise shadow the installed Ulvium Dev shortcut and route its toast
 // clicks to bare `electron.exe`.
-const LOCAL_APP_USER_MODEL_ID = "ai.opencode.desktop.local"
+const LOCAL_APP_USER_MODEL_ID = "com.ulvium.desktop.local"
 
 export function resolveIdentity(channel: Channel, packaged: boolean) {
   return {
-    appName: packaged ? appNames[channel] : "OpenCode Dev",
-    appID: packaged ? appIDs[channel] : "ai.opencode.desktop.dev",
+    appName: packaged ? appNames[channel] : "Ulvium Dev",
+    appID: packaged ? appIDs[channel] : "com.ulvium.desktop.dev",
     appUserModelID: packaged ? appIDs[channel] : LOCAL_APP_USER_MODEL_ID,
   }
 }

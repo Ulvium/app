@@ -298,7 +298,7 @@ function ProviderPicker(props: { directory?: string; onSelect: (provider: string
     filter: "",
   })
 
-  // MCP servers are connected and managed from the MCP dialog, not here. OpenCode Go connects through OpenCode, so
+  // MCP servers are connected and managed from the MCP dialog, not here. Ulvium Go connects through Ulvium, so
   // it's only listed for people who already saved a Go key.
   const all = createMemo(() => {
     const query = store.filter.trim().toLowerCase()
@@ -491,6 +491,10 @@ function ProviderSteps(props: { provider: string; controller: ProviderDialogCont
   const platform = usePlatform()
   const sdk = useServerSDK()
   const isConsole = props.provider === CONSOLE_INTEGRATION
+  // Ulvium connects with a Mullvad-style account number, not an API key, and is
+  // privacy-first: its connect screen says the number is the only key and that
+  // nothing the person does is logged.
+  const isUlvium = props.provider === "ulvium"
   const onRemote = authServerName(sdk.server) !== undefined
   const view = props.controller.view
   const connect = () => view().connect ?? NO_CONNECT
@@ -972,11 +976,23 @@ function ProviderSteps(props: { provider: string; controller: ProviderDialogCont
 
     return (
       <form onSubmit={(event) => submitEntry(event, "apiKey")} class={STEP_CLASS}>
-        <p>{language.t("provider.connect.apiKey.description", { provider: name() })}</p>
+        <p>
+          {isUlvium
+            ? language.t("provider.connect.ulvium.description")
+            : language.t("provider.connect.apiKey.description", { provider: name() })}
+        </p>
         <EntryField
           name="apiKey"
-          label={language.t("provider.connect.apiKey.label", { provider: name() })}
-          placeholder={language.t("provider.connect.apiKey.placeholder")}
+          label={
+            isUlvium
+              ? language.t("provider.connect.ulvium.label")
+              : language.t("provider.connect.apiKey.label", { provider: name() })
+          }
+          placeholder={
+            isUlvium
+              ? language.t("provider.connect.ulvium.placeholder")
+              : language.t("provider.connect.apiKey.placeholder")
+          }
           ref={(el) => (apiKey = el)}
         />
         <StepActions>
@@ -998,7 +1014,7 @@ function ProviderSteps(props: { provider: string; controller: ProviderDialogCont
     if (index !== undefined) props.controller.input({ type: "method.selected", index })
   }
 
-  // OpenCode's first screen: the account sign-in brings the workspace, Go and usage; an API key only brings models.
+  // Ulvium's first screen: the account sign-in brings the workspace, Go and usage; an API key only brings models.
   function ConsoleStart(input: { body: Extract<ProviderDialogBody, { kind: "console-start" }> }) {
     return (
       <div data-component="console-start" class={`${STEP_CLASS} pt-2`}>

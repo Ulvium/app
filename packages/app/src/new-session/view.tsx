@@ -102,13 +102,10 @@ export function NewSessionView(props: {
         />
         <div class="absolute inset-x-0 top-[25.375%] flex justify-center px-6">
           <div class={NEW_SESSION_CONTENT_WIDTH}>
-            <NewSessionWordmark
-              ref={setLogo}
-              state={wordmark}
-              onEvent={dispatchWordmark}
-              play
-              sound={settings.sounds.interfaceEnabled}
-            />
+            {/* Ulvium shows no wordmark on the home screen; it stays mounted, hidden, so the layout and refs are unchanged. */}
+            <div class="invisible pointer-events-none" aria-hidden="true">
+              <NewSessionWordmark ref={setLogo} state={wordmark} onEvent={dispatchWordmark} play={false} />
+            </div>
             <div class="mt-8 flex flex-col gap-3">
               <div data-slot="new-session-composer" class="flex flex-col gap-1">
                 <div class="relative z-10">

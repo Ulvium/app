@@ -55,7 +55,7 @@ export function consoleModelGroup<T extends ModelItem>(items: readonly T[]) {
 }
 
 /**
- * Provider sections for a model list, with Console workspace providers nested under one OpenCode Console section and
+ * Provider sections for a model list, with Console workspace providers nested under one Ulvium Console section and
  * free models in a section of their own, last.
  */
 export function ProviderModelSections<T extends ModelItem>(props: {

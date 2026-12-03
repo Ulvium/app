@@ -9,8 +9,7 @@ export const Mark = (props: { class?: string }) => {
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
-      <path data-slot="logo-logo-mark-shadow" d="M12 16H4V8H12V16Z" fill="var(--icon-weak-base)" />
-      <path data-slot="logo-logo-mark-o" d="M12 4H4V16H12V4ZM16 20H0V0H16V20Z" fill="var(--icon-strong-base)" />
+      <path data-slot="logo-logo-mark-o" transform="translate(-2 0.3) scale(0.625)" d="M4 2l7 6v10.5a5 5 0 0010 0V8l7-6v16.5a12 12 0 01-24 0z" fill="var(--icon-strong-base)" />
     </svg>
   )
 }
@@ -25,8 +24,7 @@ export const Splash = (props: Pick<ComponentProps<"svg">, "ref" | "class">) => {
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
-      <path d="M60 80H20V40H60V80Z" fill="var(--icon-base)" />
-      <path d="M60 20H20V80H60V20ZM80 100H0V0H80V100Z" fill="var(--icon-strong-base)" />
+      <path transform="translate(-10 1.5) scale(3.125)" d="M4 2l7 6v10.5a5 5 0 0010 0V8l7-6v16.5a12 12 0 01-24 0z" fill="var(--icon-strong-base)" />
     </svg>
   )
 }
@@ -40,22 +38,22 @@ export const Logo = (props: { class?: string }) => {
       classList={{ [props.class ?? ""]: !!props.class }}
     >
       <g>
-        <path d="M18 30H6V18H18V30Z" fill="var(--icon-weak-base)" />
-        <path d="M18 12H6V30H18V12ZM24 36H0V6H24V36Z" fill="var(--icon-base)" />
-        <path d="M48 30H36V18H48V30Z" fill="var(--icon-weak-base)" />
-        <path d="M36 30H48V12H36V30ZM54 36H36V42H30V6H54V36Z" fill="var(--icon-base)" />
-        <path d="M84 24V30H66V24H84Z" fill="var(--icon-weak-base)" />
-        <path d="M84 24H66V30H84V36H60V6H84V24ZM66 18H78V12H66V18Z" fill="var(--icon-base)" />
-        <path d="M108 36H96V18H108V36Z" fill="var(--icon-weak-base)" />
-        <path d="M108 12H96V36H90V6H108V12ZM114 36H108V12H114V36Z" fill="var(--icon-base)" />
-        <path d="M144 30H126V18H144V30Z" fill="var(--icon-weak-base)" />
-        <path d="M144 12H126V30H144V36H120V6H144V12Z" fill="var(--icon-strong-base)" />
-        <path d="M168 30H156V18H168V30Z" fill="var(--icon-weak-base)" />
-        <path d="M168 12H156V30H168V12ZM174 36H150V6H174V36Z" fill="var(--icon-strong-base)" />
-        <path d="M198 30H186V18H198V30Z" fill="var(--icon-weak-base)" />
-        <path d="M198 12H186V30H198V12ZM204 36H180V6H198V0H204V36Z" fill="var(--icon-strong-base)" />
-        <path d="M234 24V30H216V24H234Z" fill="var(--icon-weak-base)" />
-        <path d="M216 12V18H228V12H216ZM234 24H216V30H234V36H210V6H234V24Z" fill="var(--icon-strong-base)" />
+        <path d="M0 0Z" fill="var(--icon-weak-base)" />
+        <path d="M0 6 L6 6 L6 12 L0 12ZM6 12 L12 12 L12 18 L6 18ZM12 18 L18 18 L18 24 L12 24ZM6 24 L12 24 L12 30 L6 30ZM0 30 L6 30 L6 36 L0 36Z" fill="var(--icon-base)" />
+        <path d="M36 18 L48 18 L48 30 L36 30Z" fill="var(--icon-weak-base)" />
+        <path d="M30 6 L36 6 L36 30 L48 30 L48 6 L54 6 L54 36 L30 36Z" fill="var(--icon-strong-base)" />
+        <path d="M66 24 L78 24 L78 30 L66 30Z" fill="var(--icon-weak-base)" />
+        <path d="M60 6 L66 6 L66 30 L84 30 L84 36 L60 36Z" fill="var(--icon-strong-base)" />
+        <path d="M99 18 L105 18 L105 24 L99 24Z" fill="var(--icon-weak-base)" />
+        <path d="M90 6 L96 6 L96 24 L99 24 L99 30 L105 30 L105 24 L108 24 L108 6 L114 6 L114 24 L111 24 L111 30 L108 30 L108 36 L96 36 L96 30 L93 30 L93 24 L90 24Z" fill="var(--icon-strong-base)" />
+        <path d="M0 0Z" fill="var(--icon-weak-base)" />
+        <path d="M120 6 L144 6 L144 12 L135 12 L135 30 L144 30 L144 36 L120 36 L120 30 L129 30 L129 12 L120 12Z" fill="var(--icon-strong-base)" />
+        <path d="M156 18 L168 18 L168 30 L156 30Z" fill="var(--icon-weak-base)" />
+        <path d="M150 6 L156 6 L156 30 L168 30 L168 6 L174 6 L174 36 L150 36Z" fill="var(--icon-strong-base)" />
+        <path d="M186 24 L189 24 L189 36 L186 36Z" fill="var(--icon-weak-base)" />
+        <path d="M180 6 L204 6 L204 36 L198 36 L198 12 L195 12 L195 24 L189 24 L189 12 L186 12 L186 36 L180 36Z" fill="var(--icon-strong-base)" />
+        <path d="M0 0Z" fill="var(--icon-weak-base)" />
+        <path d="M210 6 L234 6 L234 36 L210 36ZM216 12 L216 18 L228 18 L228 12Z" fill="var(--icon-base)" />
       </g>
     </svg>
   )
