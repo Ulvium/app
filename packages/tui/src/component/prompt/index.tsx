@@ -1921,7 +1921,7 @@ export function Prompt(props: PromptProps) {
                 agent={agentLabel()}
                 auto={local.permission.mode === "autoaccept"}
                 model={promptDisplay().modelLabel}
-                provider={promptDisplay().providerLabel}
+                provider={promptDisplay().providerLabel === "Ulvium" ? "" : promptDisplay().providerLabel}
                 variant={promptDisplay().variant}
                 speed={promptDisplay().speed}
                 limit={limit()}

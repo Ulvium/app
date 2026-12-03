@@ -1,0 +1,180 @@
+[data-component="account-chip"] {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 7px;
+  height: 24px;
+  max-width: 220px;
+  margin-inline-end: 10px;
+  padding: 0 10px 0 9px;
+  border: 1px solid var(--v2-border-border-base, rgba(255, 255, 255, 0.1));
+  border-radius: 999px;
+  background: transparent;
+  color: var(--v2-text-text-base);
+  font-size: 12px;
+  font-weight: 530;
+  line-height: 16px;
+  letter-spacing: -0.02px;
+  white-space: nowrap;
+  cursor: default;
+  -webkit-app-region: no-drag;
+  transition:
+    background-color 150ms,
+    border-color 150ms;
+}
+
+[data-component="account-chip"]:hover,
+[data-component="account-chip"][data-expanded] {
+  background: var(--v2-background-bg-deep, rgba(255, 255, 255, 0.05));
+  border-color: rgba(255, 122, 26, 0.45);
+}
+
+[data-component="account-chip"]:focus-visible {
+  outline: 2px solid #ff7a1a;
+  outline-offset: 2px;
+}
+
+[data-component="account-chip"][data-state="signed-out"] {
+  padding: 0 12px;
+  border-color: transparent;
+  background: #ff7a1a;
+  color: #140a02;
+}
+
+[data-component="account-chip"][data-state="signed-out"]:hover {
+  background: #ff8c38;
+}
+
+[data-slot="account-dot"] {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ff7a1a;
+}
+
+[data-component="account-chip"][data-state="limited"] [data-slot="account-dot"] {
+  background: var(--v2-state-fg-danger, #e5484d);
+}
+
+[data-slot="account-percent"] {
+  color: var(--v2-text-text-faint);
+}
+
+[data-slot="account-popover"] {
+  width: 264px;
+}
+
+[data-slot="account-head"] {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 10px 10px;
+}
+
+[data-slot="account-title"] {
+  color: var(--v2-text-text-base);
+  font-size: 13px;
+  font-weight: 560;
+  line-height: 18px;
+}
+
+[data-slot="account-number"] {
+  color: var(--v2-text-text-faint);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+[data-slot="account-window"] {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 2px 10px 10px;
+}
+
+[data-slot="account-window-line"] {
+  display: flex;
+  justify-content: space-between;
+  color: var(--v2-text-text-muted);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+[data-slot="account-window-line"] [data-limited] {
+  color: var(--v2-state-fg-danger, #e5484d);
+}
+
+[data-slot="account-track"] {
+  height: 4px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--v2-background-bg-deep, rgba(255, 255, 255, 0.08));
+}
+
+[data-slot="account-track"] i {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: #ff7a1a;
+  transition: width 300ms ease-out;
+}
+
+[data-slot="account-track"][data-limited] i {
+  background: var(--v2-state-fg-danger, #e5484d);
+}
+
+[data-slot="account-reset"],
+[data-slot="account-note"] {
+  color: var(--v2-text-text-faint);
+  font-size: 11px;
+  line-height: 16px;
+}
+
+[data-slot="account-note"] {
+  padding: 0 10px 10px;
+}
+
+[data-component="account-panel"] {
+  display: flex;
+  flex-direction: column;
+  margin: 0 2px 8px;
+  padding: 4px 2px 6px;
+  border: 1px solid var(--v2-border-border-base, rgba(255, 255, 255, 0.08));
+  border-radius: 10px;
+  -webkit-app-region: no-drag;
+}
+
+[data-component="account-panel"] [data-slot="account-note"] {
+  padding: 8px 10px 8px;
+}
+
+[data-slot="account-sign-in"] {
+  height: 28px;
+  margin: 0 8px 4px;
+  border-radius: 6px;
+  background: #ff7a1a;
+  color: #140a02;
+  font-size: 12px;
+  font-weight: 560;
+}
+
+[data-slot="account-sign-in"]:hover {
+  background: #ff8c38;
+}
+
+[data-slot="account-actions"] {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px 2px;
+}
+
+[data-slot="account-actions"] button {
+  color: var(--v2-text-text-muted);
+  font-size: 11px;
+  line-height: 16px;
+  transition: color 150ms;
+}
+
+[data-slot="account-actions"] button:hover {
+  color: var(--v2-text-text-base);
+}

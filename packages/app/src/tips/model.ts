@@ -56,35 +56,10 @@ export function createTipToasts() {
       .catch(() => undefined)
   })
 
-  const tips: Tip[] = [
-    {
-      id: "browse",
-      title: "tips.browse.title",
-      description: "tips.browse.description",
-      when: () =>
-        !location()
-          ?.mcp.server.list()
-          ?.some((item) => item.name === "browse"),
-      action: {
-        label: "tips.browse.install",
-        run: () => platform.openExternal(
-            "https://chromewebstore.google.com/detail/mfnicocicmmlkpjnaffgihfjhdgjkdjg?utm_source=opencode-desktop&utm_campaign=tip-browse",
-          ),
-      },
-    },
-    {
-      id: "hex",
-      title: "tips.hex.title",
-      description: "tips.hex.description",
-      when: () => !touch() && hexInstalled() === false,
-      action: {
-        label: "tips.hex.install",
-        // anoma.ly/hex 404s with a query string; the trailing slash is required.
-        run: () =>
-          platform.openExternal("https://anoma.ly/hex/?utm_source=opencode-desktop&utm_campaign=tip-hex"),
-      },
-    },
-  ]
+  // Upstream showed tips that advertised other products here. Ulvium shows none.
+  const tips: Tip[] = []
+  void touch
+  void hexInstalled
 
   const [history, setHistory, , loaded] = persisted({ ...Persist.global("tips.queue"), sync: true }, History, {
     current: "",

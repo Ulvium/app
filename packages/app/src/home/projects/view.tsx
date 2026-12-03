@@ -1,4 +1,6 @@
 import { createMemo, For, type JSX, onCleanup, Show, splitProps } from "solid-js"
+import { ImportChat } from "@/home/import-chat"
+import { AccountServer } from "@/shell/account/account"
 import { createStore } from "solid-js/store"
 import { createResizeObserver } from "@solid-primitives/resize-observer"
 import { Popover } from "@kobalte/core/popover"
@@ -429,6 +431,21 @@ export function HomeUtilityNav(props: {
         <Icon name="help" />
         <span class={HOME_PROJECT_NAV_LABEL}>{props.language.t("sidebar.help")}</span>
       </HomeProjectNavButton>
+      <AccountServer>
+        <ImportChat
+          labelClass={HOME_PROJECT_NAV_LABEL}
+          button={(button) => (
+            <HomeProjectNavButton
+              type="button"
+              data-action="home-import-chat"
+              class="text-v2-text-text-faint [&>[data-slot=icon-svg]]:text-v2-icon-icon-muted"
+              onClick={button.onClick}
+            >
+              {button.children}
+            </HomeProjectNavButton>
+          )}
+        />
+      </AccountServer>
     </div>
   )
 }

@@ -26,6 +26,7 @@ import { useLanguage } from "@/runtime/i18n/language"
 import { useWorkspaceLocation } from "@/workspaces/location"
 import { createProviderTip, ProviderTip } from "@/providers/connect/tip"
 import { SignInNotice } from "@/providers/connect/sign-in-notice"
+import { AccountChip } from "@/shell/account/account"
 import { NEW_SESSION_CONTENT_WIDTH } from "@/new-session/layout"
 import { Persist, persisted } from "@/runtime/persistence/storage"
 import { Persistence } from "@/runtime/persistence/schema"
@@ -113,6 +114,12 @@ export function NewSessionView(props: {
                   <Composer model={props.composer} />
                 </div>
                 <SignInNotice directory={() => undefined} onDone={props.composer.restoreFocus} />
+                {/* With tabs across the top the titlebar already shows the account; with the sidebar it may be closed. */}
+                <Show when={settings.appearance.tabLayout() !== "horizontal"}>
+                  <div class="flex justify-end">
+                    <AccountChip signedInOnly />
+                  </div>
+                </Show>
                 <Show when={props.project.selected()}>
                   {(project) => (
                     <NewSessionLocation

@@ -1062,10 +1062,27 @@ function App() {
         name: "provider.connect",
         title: "Connect an integration",
         suggested: !connected(),
-        slash: { name: "connect", aliases: ["login", "auth"] },
+        slash: { name: "connect" },
         run: () => {
           dialog.replace(() => (
             <DialogIntegration onConnected={(integrationID) => openAfterSignIn(local, dialog, integrationID)} />
+          ))
+        },
+        category: "Integration",
+      },
+      {
+        name: "ulvium.login",
+        title: "Sign in to Ulvium",
+        suggested: !connected(),
+        slash: { name: "login", aliases: ["auth", "signin"] },
+        run: () => {
+          // Straight to Ulvium's own sign-in, or to the signed-in account, with no list of other services first.
+          dialog.replace(() => (
+            <DialogIntegration
+              integrationID="ulvium"
+              autoConnect
+              onConnected={(integrationID) => openAfterSignIn(local, dialog, integrationID)}
+            />
           ))
         },
         category: "Integration",

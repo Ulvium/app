@@ -1,15 +1,11 @@
 export * as UsageLimits from "./usage-limits.js"
 
-import { Model } from "@opencode/schema/model"
-import { Money } from "@opencode/schema/money"
-import { Provider } from "@opencode/schema/provider"
 import { UsageLimits } from "@opencode/schema/usage-limits"
 import { makeLocationNode } from "@opencode/util/effect/app-node"
 import { httpClient } from "@opencode/util/effect/app-node-platform"
 import { Context, Duration, Effect, Layer, Schema } from "effect"
 import { HttpClient, HttpClientRequest, HttpClientResponse } from "effect/http"
-import { ConsoleAccess } from "./console-access.js"
-import type { Credential } from "./credential.js"
+import { ULVIUM_PROVIDER_ID, ulviumApiURL } from "./config/ulvium.js"
 import { Integration } from "./integration.js"
 
 export const Info = UsageLimits.Info
@@ -33,32 +29,43 @@ export const layer = Layer.effect(
     const http = yield* HttpClient.HttpClient
 
     const get = Effect.fn("UsageLimits.get")(function* () {
-      const connection = yield* integrations.connection.active(Integration.ID.make("opencode"))
+      const connection = yield* integrations.connection.active(Integration.ID.make(ULVIUM_PROVIDER_ID))
       if (!connection) return undefined
       const credential = yield* integrations.connection
         .resolve(connection)
         .pipe(Effect.mapError((error) => new UnavailableError({ message: error.message })))
-      if (!credential || credential.type === "external") return undefined
-      const workspaceID = credential.metadata?.orgID
-      if (typeof workspaceID !== "string") return undefined
-      const server = ConsoleAccess.server(credential)
-      const [budgets, go] = yield* Effect.all(
-        [readBudgets(http, server, credential), readGo(http, server, credential, workspaceID)],
-        { concurrency: 2 },
-      ).pipe(
+      const token = process.env.ULVIUM_API_KEY
+        ? process.env.ULVIUM_API_KEY
+        : !credential || credential.type === "external"
+          ? undefined
+          : credential.type === "oauth"
+            ? credential.access
+            : credential.key
+      if (!token) return undefined
+      const body = yield* readUlvium(http, token).pipe(
         Effect.timeoutOrElse({
           duration: Duration.seconds(15),
-          orElse: () => Effect.fail(new UnavailableError({ message: "Ulvium Console usage limits timed out" })),
+          orElse: () => Effect.fail(new UnavailableError({ message: "Ulvium usage timed out" })),
         }),
       )
+      if (!body) return undefined
+      const now = Date.now()
+      const window = (value: typeof UlviumWindow.Type) => ({
+        percent: Math.min(100, Math.max(0, value.percent)),
+        limited: value.percent >= 100,
+        resetsAt: value.resets_at ? Date.parse(value.resets_at) : now,
+      })
+      const weekly = window(body.weekly)
       return {
+        // The account as the app may show it: the last four characters of the account number, and the plan's name.
         workspace: {
-          id: workspaceID,
-          ...(typeof credential.metadata?.orgName === "string" ? { name: credential.metadata.orgName } : {}),
-          usageURL: `${server}/${workspaceID}/activity/overview`,
+          id: body.account?.hint ?? "",
+          name: body.plan.name,
+          usageURL: `${ulviumApiURL().replace(/\/v1\/?$/, "").replace("//api.", "//")}/account`,
         },
-        ...(go === undefined ? {} : { go }),
-        budgets,
+        // Ulvium has a 5-hour and a weekly window; the schema's third window repeats the weekly one and is not shown.
+        go: { rolling: window(body.five_hour), weekly, monthly: weekly },
+        budgets: [],
       }
     })
 
@@ -72,117 +79,32 @@ export const node = makeLocationNode({
   deps: [Integration.node, httpClient],
 })
 
-// One budget as `GET /api/policies/current-budgets` describes it.
-const ConsoleBudget = Schema.Struct({
-  ruleID: Schema.String,
-  limitDollars: Schema.Finite,
-  spentDollars: Schema.Finite,
-  scope: UsageLimits.Budget.fields.scope,
-  per: UsageLimits.Budget.fields.per,
-  coverage: UsageLimits.Budget.fields.coverage,
-  models: Schema.Array(
-    Schema.Struct({
-      providerID: Schema.String,
-      modelID: Schema.String,
-      name: Schema.String,
-      spentDollars: Schema.optional(Schema.Finite),
-    }),
-  ),
-  vendors: Schema.Array(Schema.Struct({ id: Schema.String, name: Schema.String })),
-  inputPriceAtLeast: Schema.optional(Schema.Finite),
-  picked: Schema.Boolean,
-  shared: Schema.Boolean,
-  resetsAt: Schema.DateFromString,
+const UlviumWindow = Schema.Struct({ percent: Schema.Finite, resets_at: Schema.NullOr(Schema.String) })
+const UlviumUsage = Schema.Struct({
+  account: Schema.optional(Schema.Struct({ hint: Schema.NullOr(Schema.String) })),
+  plan: Schema.Struct({ name: Schema.String }),
+  five_hour: UlviumWindow,
+  weekly: UlviumWindow,
 })
 
-const GoMeter = Schema.Struct({
-  status: Schema.Literals(["ok", "rate-limited"]),
-  percent: Schema.Finite,
-  resetsAt: Schema.DateFromString,
-})
-const GoUsage = Schema.Struct({ usage: Schema.Struct({ rolling: GoMeter, weekly: GoMeter, monthly: GoMeter }) })
-
-/** Every budget covering the member. Console refuses a service account's key with 403, and it has no budgets. */
-function readBudgets(http: HttpClient.HttpClient, server: string, credential: Credential.Key | Credential.OAuth) {
-  return ConsoleAccess.request(http, {
-    url: `${server}/api/policies/current-budgets`,
-    headers: ConsoleAccess.headers(credential),
-  }).pipe(
-    Effect.flatMap((response) =>
-      response.status === 403
-        ? Effect.succeed([])
-        : HttpClientResponse.filterStatusOk(response).pipe(
-            Effect.flatMap(HttpClientResponse.schemaBodyJson(Schema.Array(ConsoleBudget))),
-            Effect.map((budgets) =>
-              budgets.map((budget) => ({
-                id: budget.ruleID,
-                limit: Money.USD.make(budget.limitDollars),
-                spent: Money.USD.make(budget.spentDollars),
-                scope: budget.scope,
-                per: budget.per,
-                coverage: budget.coverage,
-                models: budget.models.map((model) => ({
-                  providerID: Provider.ID.make(model.providerID),
-                  modelID: Model.ID.make(model.modelID),
-                  name: model.name,
-                  ...(model.spentDollars === undefined ? {} : { spent: Money.USD.make(model.spentDollars) }),
-                })),
-                vendors: budget.vendors.map((vendor) => vendor.name),
-                ...(budget.inputPriceAtLeast === undefined
-                  ? {}
-                  : { inputPriceAtLeast: Money.USDPerMillionTokens.make(budget.inputPriceAtLeast) }),
-                picked: budget.picked,
-                shared: budget.shared,
-                resetsAt: budget.resetsAt.getTime(),
-              })),
-            ),
-          ),
-    ),
-    Effect.scoped,
-    Effect.mapError(
-      (error) => new UnavailableError({ message: `Ulvium Console budgets are unavailable: ${error.message}` }),
-    ),
-  )
-}
-
-/**
- * The Go allowance, from the inference API that shares the Console's origin. Go refuses (403) a workspace the member
- * doesn't subscribe to Go in, which has no allowance to show.
- */
-function readGo(
-  http: HttpClient.HttpClient,
-  server: string,
-  credential: Credential.Key | Credential.OAuth,
-  workspaceID: string,
-) {
+/** The account's plan and windows from the Ulvium gateway. A refused key (401) means signed out. */
+function readUlvium(http: HttpClient.HttpClient, token: string) {
   return HttpClient.withScope(http)
     .execute(
-      HttpClientRequest.get(`${new URL(server).origin}/zen/go/v1/usage`).pipe(
+      HttpClientRequest.get(`${ulviumApiURL().replace(/\/$/, "")}/usage`).pipe(
         HttpClientRequest.acceptJson,
-        HttpClientRequest.bearerToken(credential.type === "oauth" ? credential.access : credential.key),
-        HttpClientRequest.setHeader("x-opencode-org-id", workspaceID),
+        HttpClientRequest.bearerToken(token),
       ),
     )
     .pipe(
       Effect.flatMap((response) =>
-        response.status === 403
+        response.status === 401
           ? Effect.succeed(undefined)
           : HttpClientResponse.filterStatusOk(response).pipe(
-              Effect.flatMap(HttpClientResponse.schemaBodyJson(GoUsage)),
-              Effect.map((body) => ({
-                rolling: meter(body.usage.rolling),
-                weekly: meter(body.usage.weekly),
-                monthly: meter(body.usage.monthly),
-              })),
+              Effect.flatMap(HttpClientResponse.schemaBodyJson(UlviumUsage)),
             ),
       ),
       Effect.scoped,
-      Effect.mapError(
-        (error) => new UnavailableError({ message: `Ulvium Go usage is unavailable: ${error.message}` }),
-      ),
+      Effect.mapError((error) => new UnavailableError({ message: `Ulvium usage is unavailable: ${error.message}` })),
     )
-}
-
-function meter(value: typeof GoMeter.Type) {
-  return { percent: value.percent, limited: value.status === "rate-limited", resetsAt: value.resetsAt.getTime() }
 }
