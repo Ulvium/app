@@ -10,6 +10,7 @@ import { stripVTControlCharacters } from "node:util"
 import { RetainedImage } from "./retained-image"
 import { action, parseReleaseVersion, type Policy } from "./updater-action"
 import { errorMessage } from "../util/error"
+import * as UlviumUpdate from "./ulvium-update"
 
 export const methods = ["curl", "npm", "pnpm", "bun", "yarn", "vp", "brew", "winget"] as const
 
@@ -707,28 +708,79 @@ const make = Effect.gen(function* () {
     Effect.catch((error) => Effect.logWarning("update check failed", { error }).pipe(Effect.as(undefined))),
   )
 
-  // Ulvium never updates itself. Everything above talks to upstream release channels, which publish a
-  // different product, so none of it is reachable: checks find nothing and an install is refused.
-  // Updating means running the installer again (see `ulvium upgrade`).
-  const refused = () =>
-    Effect.fail(
-      new UpgradeError({
-        title: "Ulvium does not update itself",
-        detail: "Run the install command from https://ulvium.com/download again to get the newest version.",
-        retry: "Run the install command again.",
-      }),
-    )
-  void [run, check, apply, latest, upgrade, method, managed, removal]
+  // Ulvium updates from its own download host and nowhere else. Everything above talks to upstream release
+  // channels, which publish a different product, so none of it is reachable.
+  void [run, check, apply, latest, upgrade, method, managed, removal, inspect, install]
+
+  const ulviumLatest = Effect.fn("cli.updater.ulvium.latest")(function* () {
+    const version = yield* Effect.tryPromise({
+      try: (signal) => UlviumUpdate.latest(signal),
+      catch: (cause) =>
+        new UpgradeError(
+          {
+            title: "Could not check for Ulvium updates",
+            detail: errorDetail(cause),
+            retry: "Check your network, then run ulvium upgrade again.",
+          },
+          { cause },
+        ),
+    })
+    if (!parseReleaseVersion(version)) return yield* Effect.fail(new Error(`Invalid version: ${version}`))
+    return version
+  })
+
+  const ulviumApply = Effect.fn("cli.updater.ulvium.apply")(function* (version: string) {
+    yield* Effect.tryPromise({
+      try: () => UlviumUpdate.install(version, executable),
+      catch: (cause) =>
+        cause instanceof UpgradeError
+          ? cause
+          : new UpgradeError(
+              {
+                title: "Could not update Ulvium",
+                detail: errorDetail(cause),
+                command: UlviumUpdate.installCommand(),
+                retry: "Run the install command again to update.",
+              },
+              { cause },
+            ),
+    }).pipe(flock.withLock(`ulvium-update`))
+    yield* Ref.set(installedVersion, version)
+    yield* Effect.logInfo("updated Ulvium", { to: version })
+  })
+
+  const ulviumCheck = Effect.fn("cli.updater.ulvium.check")(function* () {
+    if (OPENCODE_LOCAL) return undefined
+    if (["1", "true"].includes(process.env.ULVIUM_DISABLE_UPDATE_CHECK?.toLowerCase() ?? "")) return undefined
+    const version = yield* ulviumLatest()
+    const current = yield* Ref.get(installedVersion)
+    if (!UlviumUpdate.newer(version, current)) {
+      // An earlier check may have installed the update while this client is still running.
+      return UlviumUpdate.newer(current, OPENCODE_VERSION) ? { type: "installed" as const, version: current } : undefined
+    }
+    if (!UlviumUpdate.replaceable(executable))
+      return {
+        type: "unavailable" as const,
+        message: `Ulvium ${version} is out. This copy belongs to the desktop app: download the new app from https://ulvium.com/download`,
+      }
+    return { type: "available" as const, version }
+  })
+
   return Service.of({
-    run: () => Effect.succeed(undefined),
-    check: () => Effect.succeed(undefined),
-    apply: refused,
+    // The background check only ever announces: installing waits for `/update` or `ulvium upgrade`.
+    run: () =>
+      ulviumCheck().pipe(
+        Effect.map((result) => (result?.type === "available" || result?.type === "installed" ? result : undefined)),
+        Effect.catch((error) => Effect.logWarning("update check failed", { error }).pipe(Effect.as(undefined))),
+      ),
+    check: ulviumCheck,
+    apply: ulviumApply,
     // No package manager installs Ulvium, so none is detected: otherwise `ulvium uninstall` could remove a
     // copy of the upstream product that happens to be installed on the same machine.
     method: () => Effect.succeed(undefined),
     managed: () => Effect.succeed(undefined),
-    latest: refused,
-    upgrade: refused,
+    latest: ulviumLatest,
+    upgrade: (_method, version) => ulviumApply(version),
     removal: () => undefined,
   })
 })

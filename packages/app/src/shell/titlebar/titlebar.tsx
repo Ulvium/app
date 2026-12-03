@@ -37,6 +37,7 @@ import { tabKey, useTabs, type Tab } from "@/shell/tabs/tabs"
 import type { ComposerState } from "@/composer/persistence"
 import "./titlebar.css"
 import { AccountChip, AccountPanel, AccountServer } from "@/shell/account/account"
+import { UpdateChip } from "@/shell/account/update"
 import { MobileDrawer, MobileDrawerContent, MobileDrawerLabel, MobileDrawerTrigger } from "@/shell/mobile-drawer"
 import { sessionTabTitle } from "./tab-title"
 import { SessionTabAvatarView } from "@/shell/layout/session-tab-avatar"
@@ -1146,6 +1147,7 @@ export function Titlebar(props: { verticalTabs?: { mount?: HTMLElement } }) {
                                       <AccountServer>
                                         <AccountPanel />
                                       </AccountServer>
+                                      <UpdateChip />
                                       <TitlebarItems items={titlebarItems} vertical />
                                     </div>
                                   </Portal>
@@ -1159,6 +1161,7 @@ export function Titlebar(props: { verticalTabs?: { mount?: HTMLElement } }) {
                         </Show>
                         <Show when={!props.verticalTabs}>
                           <div class="relative z-20 flex shrink-0 items-center justify-end gap-0 overflow-visible">
+                            <UpdateChip />
                             <AccountServer>
                               <AccountChip />
                             </AccountServer>

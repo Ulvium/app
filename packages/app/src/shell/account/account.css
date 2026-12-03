@@ -178,3 +178,14 @@
 [data-slot="account-actions"] button:hover {
   color: var(--v2-text-text-base);
 }
+
+[data-component="account-chip"][data-state="update"] {
+  padding: 0 11px;
+  border-color: rgba(255, 122, 26, 0.55);
+  color: #ffb347;
+}
+
+[data-component="account-panel"] + [data-component="account-chip"][data-state="update"] {
+  align-self: flex-start;
+  margin: 0 2px 8px;
+}

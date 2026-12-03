@@ -224,6 +224,8 @@ export default { path: file, version: ${JSON.stringify(opencodePty.version)}, sh
     define: {
       OPENCODE_VERSION: `'${Script.version}'`,
       OPENCODE_CLI_NAME: "'ulvium'",
+      // The folder this build goes into, e.g. cli-linux-x64-baseline-musl: the updater downloads the same one again.
+      ULVIUM_BUILD: `'${name}'`,
       OPENCODE_CHANNEL: `'${Script.channel}'`,
       OPENCODE_ARTIFACT: `'cli'`,
       ...(highlights ? { OPENCODE_RELEASE_HIGHLIGHTS: JSON.stringify(highlights) } : {}),
