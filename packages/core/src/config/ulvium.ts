@@ -20,7 +20,8 @@ export const ulviumApiURL = () => env("ULVIUM_API_URL", "https://api.ulvium.com/
 
 export function ulviumBuiltinConfig() {
   return JSON.stringify({
-    model: `${ULVIUM_PROVIDER_ID}/scout-1`,
+    // Alpha thinks before each step, which is what agent work needs; Scout is the quick one to switch to.
+    model: `${ULVIUM_PROVIDER_ID}/alpha-1`,
     update: "disable",
     // Only the Ulvium provider is offered. Later statements win over earlier ones.
     policies: [

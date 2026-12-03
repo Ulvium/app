@@ -50,12 +50,13 @@ export const layer = Layer.effect(
       )
       if (!body) return undefined
       const now = Date.now()
-      const window = (value: typeof UlviumWindow.Type) => ({
+      // A window nothing has been used in has no reset time yet: it would run its full length from now.
+      const window = (value: typeof UlviumWindow.Type, lengthMs: number) => ({
         percent: Math.min(100, Math.max(0, value.percent)),
         limited: value.percent >= 100,
-        resetsAt: value.resets_at ? Date.parse(value.resets_at) : now,
+        resetsAt: value.resets_at ? Date.parse(value.resets_at) : now + lengthMs,
       })
-      const weekly = window(body.weekly)
+      const weekly = window(body.weekly, 7 * 24 * 3_600_000)
       return {
         // The account as the app may show it: the last four characters of the account number, and the plan's name.
         workspace: {
@@ -64,7 +65,8 @@ export const layer = Layer.effect(
           usageURL: `${ulviumApiURL().replace(/\/v1\/?$/, "").replace("//api.", "//")}/account`,
         },
         // Ulvium has a 5-hour and a weekly window; the schema's third window repeats the weekly one and is not shown.
-        go: { rolling: window(body.five_hour), weekly, monthly: weekly },
+        // A plan with a weekly limit only repeats the weekly window as the rolling one, which readers take as "no 5-hour limit".
+        go: { rolling: body.five_hour_limit === false ? weekly : window(body.five_hour, 5 * 3_600_000), weekly, monthly: weekly },
         budgets: [],
       }
     })
@@ -83,6 +85,8 @@ const UlviumWindow = Schema.Struct({ percent: Schema.Finite, resets_at: Schema.N
 const UlviumUsage = Schema.Struct({
   account: Schema.optional(Schema.Struct({ hint: Schema.NullOr(Schema.String) })),
   plan: Schema.Struct({ name: Schema.String }),
+  // False on plans with a weekly limit only (Max).
+  five_hour_limit: Schema.optional(Schema.Boolean),
   five_hour: UlviumWindow,
   weekly: UlviumWindow,
 })

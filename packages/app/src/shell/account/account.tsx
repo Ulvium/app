@@ -213,10 +213,10 @@ function useAccount() {
 
     if (!go) return []
 
-    return [
-      { label: "5-hour limit", ...go.rolling },
-      { label: "Weekly limit", ...go.weekly },
-    ]
+    // Max has a weekly limit only: its rolling window repeats the weekly one.
+    const weeklyOnly = go.rolling.resetsAt === go.weekly.resetsAt && go.rolling.percent === go.weekly.percent
+
+    return [...(weeklyOnly ? [] : [{ label: "5-hour limit", ...go.rolling }]), { label: "Weekly limit", ...go.weekly }]
   })
 
   const plan = () => limits()?.workspace.name ?? ""

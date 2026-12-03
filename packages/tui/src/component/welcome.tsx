@@ -50,7 +50,9 @@ export function Welcome() {
     const go = limits()?.go
     const name = limits()?.workspace.name
     if (!go || name === "No plan" || name === "Credits only") return ""
-    return `5-hour ${Math.round(go.rolling.percent)}% · weekly ${Math.round(go.weekly.percent)}%`
+    // Max has a weekly limit only: its rolling window repeats the weekly one.
+    const weeklyOnly = go.rolling.resetsAt === go.weekly.resetsAt && go.rolling.percent === go.weekly.percent
+    return `${weeklyOnly ? "" : `5-hour ${Math.round(go.rolling.percent)}% · `}weekly ${Math.round(go.weekly.percent)}%`
   }
 
   const palette = () => shortcuts.get("command.palette.show")
