@@ -4,10 +4,10 @@
   "version": "2.4.4",
   "type": "module",
   "license": "MIT",
-  "homepage": "https://opencode.ai",
+  "homepage": "https://ulvium.com",
   "author": {
-    "name": "OpenCode",
-    "email": "hello@opencode.ai"
+    "name": "Ulvium",
+    "email": "hello@ulvium.com"
   },
   "scripts": {
     "typecheck": "bun check --no-script -b",

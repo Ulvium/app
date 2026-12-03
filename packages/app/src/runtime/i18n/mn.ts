@@ -286,7 +286,7 @@ export const dict = {
   "error.chain.responseBody": "Хариу өгөх байгууллага:\n{{body}}",
   "error.chain.didYouMean": "Та: {{suggestions}} гэсэн үг үү",
   "error.chain.modelNotFound": "Загвар олдсонгүй: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Өөрийн тохиргооны (opencode.json) үйлчилгээ үзүүлэгч/загварын нэрийг шалгана уу",
+  "error.chain.checkConfig": "Өөрийн тохиргооны (ulvium.json) үйлчилгээ үзүүлэгч/загварын нэрийг шалгана уу",
   "error.chain.mcpFailed":
     'MCP сервер "{{name}}" амжилтгүй боллоо. Ulvium нь MCP баталгаажуулалтыг хараахан дэмждэггүйг анхаарна уу.',
   "error.chain.providerAuthFailed":
@@ -564,7 +564,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP-үүд",
   "settings.extensions.tab.skills": "Ур чадварууд",
   "settings.extensions.availableAll": "Бүх төсөлд ашиглах боломжтой",
-  "settings.extensions.manageConfig": "opencode.json дотор удирдах",
+  "settings.extensions.manageConfig": "ulvium.json дотор удирдах",
   "settings.extensions.addSkills": "Ур чадвар хэрхэн нэмэх вэ",
   "project.settings.extensions.description": "Энэ төсөлд ашиглах боломжтой өргөтгөлүүдийг харах",
   "project.settings.extensions.tab.lsps": "LSP-үүд",
@@ -676,7 +676,7 @@ export const dict = {
   "settings.about.otherContributor.other": "өөр {{count}}",
   "settings.about.firstPublished": "Анх АНУ-ын Миссури мужид хэвлэгдсэн",
   "settings.about.firstIllustrated": "Анх Английн Лондон хотод зурагласан",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, нээлттэй эхийн кодчиллын агент",
   "settings.about.trademark": "Ulvium нь Anomaly Innovations, Inc.-ийн бүртгэлтэй барааны тэмдэг юм.",
   "settings.about.typeset": "Inter болон OpenMono үсгийн хэвээр өрсөн",
@@ -728,8 +728,8 @@ export const dict = {
   "server.connect.address.invalid": "Хүчинтэй HTTP эсвэл HTTPS серверийн хаягийг оруулна уу.",
   "server.connect.failed": "Холбогдож чадсангүй. Серверийн хаяг ба нууц үгийг шалгаад дахин оролдоно уу.",
   "server.connect.scan": "QR кодыг сканнердах",
-  "server.connect.scan.description": "Камераа opencode pair-ийн харуулсан QR код руу чиглүүлнэ үү.",
-  "server.connect.scan.invalid": "Энэ Ulvium холболтын код биш. opencode pair-ийн харуулсан кодыг уншуулна уу.",
+  "server.connect.scan.description": "Камераа ulvium pair-ийн харуулсан QR код руу чиглүүлнэ үү.",
+  "server.connect.scan.invalid": "Энэ Ulvium холболтын код биш. ulvium pair-ийн харуулсан кодыг уншуулна уу.",
   "server.connect.camera": "Камер холбох",
   "server.connect.camera.starting": "Камер нээж байна…",
   "server.connect.mixedContent":
@@ -773,8 +773,8 @@ export const dict = {
   "project.settings.icon.description": "Зөвлөж байна: 128×128 пиксел. Зураг оруулахын тулд дарж эсвэл чирнэ үү.",
   "project.settings.color.description": "Өөрчлөн зураг тогтоогоогүй үед төсөлд зориулсан дүрсэнд ашиглана",
   "project.settings.worktree.startup.description": "Шинэ ажлын мод үүсгэсний дараа нэг удаа ажиллана",
-  "project.settings.worktree.startup.hint.base": "Үндсэн ажиллах модыг заахын тулд $OPENCODE_WORKTREE_BASE-ийг ашигла.",
-  "project.settings.worktree.startup.hint.new": "Шинэ ажиллах модны хувьд $OPENCODE_WORKTREE_PATH-г ашиглана уу.",
+  "project.settings.worktree.startup.hint.base": "Үндсэн ажиллах модыг заахын тулд $ULVIUM_WORKTREE_BASE-ийг ашигла.",
+  "project.settings.worktree.startup.hint.new": "Шинэ ажиллах модны хувьд $ULVIUM_WORKTREE_PATH-г ашиглана уу.",
   "project.settings.extensions.empty.mcps.title": "Одоогоор MCP байхгүй",
   "project.settings.extensions.empty.mcps.description": "Ulvium-д зориулсан MCP-ууд энд гарч ирнэ",
   "project.settings.extensions.empty.plugins.title": "Одоогоор нэмэлтүүд байхгүй",
@@ -1069,22 +1069,22 @@ export const dict = {
   "server.connect.link": "Хослуулах холбоос",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "opencode pair-ээс эсвэл серверийн компьютер дээрх Тохиргоо → Хослуулах хэсгээс бүтэн хослуулах холбоосыг буулгана уу.",
+    "ulvium pair-ээс эсвэл серверийн компьютер дээрх Тохиргоо → Хослуулах хэсгээс бүтэн хослуулах холбоосыг буулгана уу.",
   "server.connect.password.prompt": "Хослуулах холбоос алга уу?",
   "server.connect.password.use": "Нууц үг ашиглах",
   "server.connect.password.hint":
-    "Үүнийг харахын тулд серверийн компьютер дээр opencode service get password ажиллуулна уу.",
+    "Үүнийг харахын тулд серверийн компьютер дээр ulvium service get password ажиллуулна уу.",
   "server.connect.link.prompt": "Хослуулах холбоос байгаа юу?",
   "server.connect.link.use": "Хослуулах холбоос ашиглах",
   "server.connect.pair.link":
     "Хослуулах холбоос болон QR код авахын тулд энэ командыг серверийн компьютер дээр ажиллуулна уу.",
   "server.connect.scan.failed": "Энэ хөтөч QR кодыг уншиж чадсангүй. Холболтын мэдээллээ гараар оруулна уу.",
   "server.connect.link.expired":
-    "Энэ хослуулах холбоосын хугацаа дууссан эсвэл аль хэдийн ашиглагдсан. Шинийг авахын тулд opencode pair ажиллуулна уу.",
+    "Энэ хослуулах холбоосын хугацаа дууссан эсвэл аль хэдийн ашиглагдсан. Шинийг авахын тулд ulvium pair ажиллуулна уу.",
   "server.connect.link.unreachable":
     "{{url}}-д хүрч чадсангүй. Энэ төхөөрөмж серверт хүрч чадаж байгааг шалгаад дахин оролдоно уу.",
   "server.connect.link.legacy":
-    "Энэ хослуулах код Ulvium-ийн хуучин хувилбарынх байна. Сервер дээрх Ulvium-ийг шинэчлээд opencode pair-ийг дахин ажиллуулна уу.",
+    "Энэ хослуулах код Ulvium-ийн хуучин хувилбарынх байна. Сервер дээрх Ulvium-ийг шинэчлээд ulvium pair-ийг дахин ажиллуулна уу.",
   "server.connect.camera.native": "Энэ хуудас HTTP-ээр камер ашиглах боломжгүй. Дээрх хослуулах холбоосыг буулгана уу.",
   "dialog.server.signedOut":
     "Энэ серверт хийсэн таны нэвтрэлт хүчингүй болсон. Шинэ хослуулах холбоос буулгах эсвэл серверийн нууц үгийг оруулна уу.",
@@ -1291,7 +1291,7 @@ export const dict = {
   "settings.plugins.part.server": "Сервер",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Унтраалга нь зөвхөн нэмэлтийн ширээний аппын UI-г унтраана. Серверийн хэсгийг унтраахын тулд глобал opencode.json дахь plugins-д "-<id>" нэмнэ үү, TUI хэсгийг унтраахын тулд cli.json дахь plugins-д "-" болон TUI нэмэлтийн ID-г нэмнэ үү.',
+    'Унтраалга нь зөвхөн нэмэлтийн ширээний аппын UI-г унтраана. Серверийн хэсгийг унтраахын тулд глобал ulvium.json дахь plugins-д "-<id>" нэмнэ үү, TUI хэсгийг унтраахын тулд cli.json дахь plugins-д "-" болон TUI нэмэлтийн ID-г нэмнэ үү.',
   "settings.about.copyVersionFailed": "Хувилбарыг хуулж чадсангүй",
   "settings.about.notices.title": "Гуравдагч талын мэдэгдлүүд",
   "settings.about.notices.description": "Ulvium дараах нээлттэй эхийн програм хангамжийг агуулдаг.",

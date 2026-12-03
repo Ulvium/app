@@ -12,7 +12,7 @@ export const registry = {
   media_blob: "Store new session media once in a deduplicated blob table instead of inline in every message row.",
   artifacts: "Enable experimental artifacts backed by pluggable providers.",
   console_watches:
-    "Watch Slack threads, GitHub pull requests, issues, commits and Actions runs, and the workspace's MCP servers' events through OpenCode Console, and wake sessions when they change.",
+    "Watch Slack threads, GitHub pull requests, issues, commits and Actions runs, and the workspace's MCP servers' events through Ulvium Console, and wake sessions when they change.",
   model_speeds:
     "Offer a model's faster and slower service tiers (fast, flex…) as speeds of that model: one entry in the model picker with a speed selector, instead of a separate entry per tier such as gpt-5.5-fast.",
   full_codemode: "Enable the full Code Mode work in progress.",
@@ -24,7 +24,7 @@ export const registry = {
   project_overlay:
     "Load a personal config dir for each project from ~/.config/opencode/project/<project-id>/, read like an extra .opencode dir that ranks above the repo's own.",
   opencode_api:
-    'Let Code Mode scripts call the OpenCode HTTP API with fetch("opencode:///api/..."), in-process and already signed in, with calls checked as the equivalent opencode api shell command. On by default in local and dev builds and unavailable in releases.',
+    'Let Code Mode scripts call the Ulvium HTTP API with fetch("opencode:///api/..."), in-process and already signed in, with calls checked as the equivalent Ulvium api shell command. On by default in local and dev builds and unavailable in releases.',
   mcp_resilience:
     "Keep MCP tools available through dropped connections and reconnect on demand, using saved tool listings during startup.",
   mcp_skills:

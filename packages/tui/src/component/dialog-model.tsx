@@ -128,7 +128,15 @@ function DialogConnectedModels(props: {
             providerName: provider?.name ?? model.providerID,
             title: model.name,
             releaseDate: model.time.released,
-            description: newDesigns() ? undefined : favorite ? "(Favorite)" : undefined,
+            description:
+              // Alpha 1 costs more per token than Scout 1.
+              model.providerID === "ulvium" && model.id === "alpha-1"
+                ? "uses more of your allowance"
+                : newDesigns()
+                  ? undefined
+                  : favorite
+                    ? "(Favorite)"
+                    : undefined,
             category: connected() ? (freeGroup(model) ? "Free" : (provider?.name ?? model.providerID)) : undefined,
             footer: trailing(model, favorite),
             // Search results name the provider inline. The trailing slot keeps the favorite marker instead of

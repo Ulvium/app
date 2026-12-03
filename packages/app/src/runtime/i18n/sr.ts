@@ -165,7 +165,7 @@ export const dict = {
   "provider.connect.status.waiting": "Чека се ауторизација",
   "provider.connect.status.failed": "Ауторизација није успела: {{error}}",
   "provider.connect.apiKey.description":
-    "Унесите свој {{provider}} API кључ да бисте повезали свој налог и користили {{provider}} моделе у OpenCode.",
+    "Унесите свој {{provider}} API кључ да бисте повезали свој налог и користили {{provider}} моделе у Ulvium.",
   "provider.connect.apiKey.label": "{{provider}} API кључ",
   "provider.connect.apiKey.placeholder": "API кључ",
   "provider.connect.apiKey.required": "API кључ је неопходан",
@@ -299,7 +299,7 @@ export const dict = {
   "error.chain.responseBody": "Тело одговора:\n{{body}}",
   "error.chain.didYouMean": "Да ли сте мислили: {{suggestions}}",
   "error.chain.modelNotFound": "Модел није пронађен: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Проверите имена добављача/модела конфигурације (opencode.json).",
+  "error.chain.checkConfig": "Проверите имена добављача/модела конфигурације (ulvium.json).",
   "error.chain.mcpFailed":
     "MCP сервер „{{name}}“ није успео. Напомена, Ulvium још увек не подржава MCP аутентификацију.",
   "error.chain.providerAuthFailed": "аутентификација добављача није успела ({{provider}}): {{message}}",
@@ -685,7 +685,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} других",
   "settings.about.firstPublished": "Први пут објављено у Мисурију, САД",
   "settings.about.firstIllustrated": "Први пут илустрован у Лондону, Енглеска",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, агент за кодирање отвореног кода",
   "settings.about.trademark": "Ulvium је регистровани заштитни знак Anomaly Innovations, Inc.",
   "settings.about.typeset": "Откуцано у Inter и OpenMono",
@@ -737,8 +737,8 @@ export const dict = {
   "server.connect.address.invalid": "Унесите важећу HTTP или HTTPS адресу сервера.",
   "server.connect.failed": "Није могуће повезати се. Проверите адресу сервера и лозинку, па покушајте поново.",
   "server.connect.scan": "Скенирај QR код",
-  "server.connect.scan.description": "Усмерите камеру на QR код који приказује opencode pair.",
-  "server.connect.scan.invalid": "Ово није Ulvium код за повезивање. Скенирајте код који приказује opencode pair.",
+  "server.connect.scan.description": "Усмерите камеру на QR код који приказује ulvium pair.",
+  "server.connect.scan.invalid": "Ово није Ulvium код за повезивање. Скенирајте код који приказује ulvium pair.",
   "server.connect.camera": "Камера за упаривање",
   "server.connect.camera.starting": "Отварање камере…",
   "server.connect.mixedContent":
@@ -782,8 +782,8 @@ export const dict = {
   "project.settings.icon.description": "Препоручено: 128×128пx. Кликните или превуците за отпремање слике.",
   "project.settings.color.description": "Користи се за иконицу пројекта кад није постављена прилагођена слика",
   "project.settings.worktree.startup.description": "Покреће се једном након стварања новог радног стабла",
-  "project.settings.worktree.startup.hint.base": "Користите $OPENCODE_WORKTREE_BASE за основно радно стабло.",
-  "project.settings.worktree.startup.hint.new": "Користите $OPENCODE_WORKTREE_PATH за ново радно стабло.",
+  "project.settings.worktree.startup.hint.base": "Користите $ULVIUM_WORKTREE_BASE за основно радно стабло.",
+  "project.settings.worktree.startup.hint.new": "Користите $ULVIUM_WORKTREE_PATH за ново радно стабло.",
   "project.settings.extensions.empty.mcps.title": "Још нема MCP-ова",
   "project.settings.extensions.empty.mcps.description": "MCP-ови доступни у Ulvium биће приказани овде",
   "project.settings.extensions.empty.plugins.title": "Још нема додатака",
@@ -1076,20 +1076,20 @@ export const dict = {
   "server.connect.link": "Веза за упаривање",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Налепите целу везу за упаривање из opencode pair или из Подешавања → Упаривање на рачунару сервера.",
+    "Налепите целу везу за упаривање из ulvium pair или из Подешавања → Упаривање на рачунару сервера.",
   "server.connect.password.prompt": "Немате везу за упаривање?",
   "server.connect.password.use": "Користи лозинку",
-  "server.connect.password.hint": "Да бисте је видели, покрените opencode service get password на рачунару сервера.",
+  "server.connect.password.hint": "Да бисте је видели, покрените ulvium service get password на рачунару сервера.",
   "server.connect.link.prompt": "Имате везу за упаривање?",
   "server.connect.link.use": "Користи везу за упаривање",
   "server.connect.pair.link": "Покрените ову команду на рачунару сервера да бисте добили везу за упаривање и QR код.",
   "server.connect.scan.failed": "Овај прегледач није могао да прочита QR код. Ручно унесите податке за повезивање.",
   "server.connect.link.expired":
-    "Ова веза за упаривање је истекла или је већ искоришћена. Покрените opencode pair да бисте добили нову.",
+    "Ова веза за упаривање је истекла или је већ искоришћена. Покрените ulvium pair да бисте добили нову.",
   "server.connect.link.unreachable":
     "Није могуће приступити {{url}}. Проверите да ли овај уређај може да приступи серверу, па покушајте поново.",
   "server.connect.link.legacy":
-    "Овај код за упаривање је из старије верзије OpenCode. Ажурирајте Ulvium на серверу, па поново покрените opencode pair.",
+    "Овај код за упаривање је из старије верзије Ulvium. Ажурирајте Ulvium на серверу, па поново покрените ulvium pair.",
   "server.connect.camera.native":
     "Ова страница не може да користи камеру преко HTTP. Налепите везу за упаривање изнад.",
   "dialog.server.signedOut":
@@ -1305,7 +1305,7 @@ export const dict = {
   "settings.plugins.part.server": "Сервер",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Прекидачи искључују само десктоп интерфејс додатка. Додајте "-<id>" у plugins у глобалном opencode.json да бисте искључили његов серверски део, или "-" и ID његовог TUI додатка у plugins у cli.json да бисте искључили његов TUI део.',
+    'Прекидачи искључују само десктоп интерфејс додатка. Додајте "-<id>" у plugins у глобалном ulvium.json да бисте искључили његов серверски део, или "-" и ID његовог TUI додатка у plugins у cli.json да бисте искључили његов TUI део.',
   "settings.about.copyVersionFailed": "Копирање верзије није успело",
   "settings.about.notices.title": "Обавештења трећих страна",
   "settings.about.notices.description": "Ulvium садржи следећи софтвер отвореног кода.",

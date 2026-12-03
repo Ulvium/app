@@ -151,7 +151,7 @@ export const dict = {
   "provider.connect.status.waiting": "Se așteaptă autorizarea",
   "provider.connect.status.failed": "Autorizare eșuată: {{error}}",
   "provider.connect.apiKey.description":
-    "Introdu cheia API {{provider}} pentru a-ți conecta contul și a folosi modelele {{provider}} în OpenCode.",
+    "Introdu cheia API {{provider}} pentru a-ți conecta contul și a folosi modelele {{provider}} în Ulvium.",
   "provider.connect.apiKey.label": "Cheie API {{provider}}",
   "provider.connect.apiKey.placeholder": "Cheie API",
   "provider.connect.apiKey.required": "Cheia API este obligatorie",
@@ -285,7 +285,7 @@ export const dict = {
   "error.chain.responseBody": "Răspuns:\n{{body}}",
   "error.chain.didYouMean": "Ai vrut să scrii: {{suggestions}}",
   "error.chain.modelNotFound": "Modelul nu a fost găsit: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Verifică numele provider/model în config (opencode.json)",
+  "error.chain.checkConfig": "Verifică numele provider/model în config (ulvium.json)",
   "error.chain.mcpFailed": 'Serverul MCP "{{name}}" a eșuat. Atenție, Ulvium nu suportă încă autentificarea MCP.',
   "error.chain.providerAuthFailed": "Autentificarea providerului a eșuat ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -399,7 +399,7 @@ export const dict = {
   "settings.general.row.colorScheme.title": "Scheamă de culori",
   "settings.general.row.colorScheme.description": "Alege dacă Ulvium urmează sistemul, tema deschisă sau închisă",
   "settings.general.row.theme.title": "Temă",
-  "settings.general.row.theme.description": "Personalizează tema OpenCode.",
+  "settings.general.row.theme.description": "Personalizează tema Ulvium.",
   "settings.general.row.font.title": "Font cod",
   "settings.general.row.font.description": "Personalizează fontul folosit în blocurile de cod",
   "settings.general.row.terminalFont.title": "Font terminal",
@@ -596,7 +596,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP-uri",
   "settings.extensions.tab.skills": "Abilități",
   "settings.extensions.availableAll": "Disponibil pentru toate proiectele",
-  "settings.extensions.manageConfig": "Gestionează în opencode.json",
+  "settings.extensions.manageConfig": "Gestionează în ulvium.json",
   "settings.extensions.addSkills": "Cum se adaugă abilități",
   "project.settings.extensions.description": "Vezi extensiile disponibile pentru acest proiect",
   "project.settings.extensions.tab.lsps": "LSP-uri",
@@ -678,7 +678,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} de alți colaboratori",
   "settings.about.firstPublished": "Prima dată publicată în Missouri, SUA",
   "settings.about.firstIllustrated": "Ilustrat pentru prima dată la Londra, Anglia",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, agentul de codare open source",
   "settings.about.trademark": "Ulvium este o marcă înregistrată a Anomaly Innovations, Inc.",
   "settings.about.typeset": "Compoziție în Inter și OpenMono",
@@ -724,8 +724,8 @@ export const dict = {
   "server.connect.address.invalid": "Introduceți o adresă validă de server HTTP sau HTTPS.",
   "server.connect.failed": "Nu s-a putut conecta. Verificați adresa serverului și parola, apoi încercați din nou.",
   "server.connect.scan": "Scanează codul QR",
-  "server.connect.scan.description": "Îndreptați camera către codul QR afișat de opencode pair.",
-  "server.connect.scan.invalid": "Acesta nu este un cod de asociere OpenCode. Scanați codul afișat de opencode pair.",
+  "server.connect.scan.description": "Îndreptați camera către codul QR afișat de ulvium pair.",
+  "server.connect.scan.invalid": "Acesta nu este un cod de asociere Ulvium. Scanați codul afișat de ulvium pair.",
   "server.connect.camera": "Împerecherea camerei",
   "server.connect.camera.starting": "Deschiderea camerei…",
   "server.connect.mixedContent":
@@ -766,8 +766,8 @@ export const dict = {
   "project.settings.color.description":
     "Folosit pentru pictograma proiectului când nu este setată nicio imagine personalizată",
   "project.settings.worktree.startup.description": "Rulează o dată după crearea unui nou arbore de lucru",
-  "project.settings.worktree.startup.hint.base": "Utilizați $OPENCODE_WORKTREE_BASE pentru arborele de lucru de bază.",
-  "project.settings.worktree.startup.hint.new": "Utilizați $OPENCODE_WORKTREE_PATH pentru noul arbore de lucru.",
+  "project.settings.worktree.startup.hint.base": "Utilizați $ULVIUM_WORKTREE_BASE pentru arborele de lucru de bază.",
+  "project.settings.worktree.startup.hint.new": "Utilizați $ULVIUM_WORKTREE_PATH pentru noul arbore de lucru.",
   "project.settings.extensions.empty.mcps.title": "Nu MCPs încă",
   "project.settings.extensions.empty.mcps.description": "MCPs disponibil pentru Ulvium va apărea aici",
   "project.settings.extensions.empty.plugins.title": "Nu există încă pluginuri",
@@ -1081,21 +1081,21 @@ export const dict = {
   "server.connect.link": "Link de asociere",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Lipește linkul de asociere complet din opencode pair sau din Setări → Asociere de pe computerul serverului.",
+    "Lipește linkul de asociere complet din ulvium pair sau din Setări → Asociere de pe computerul serverului.",
   "server.connect.password.prompt": "Nu ai link de asociere?",
   "server.connect.password.use": "Folosește parola",
-  "server.connect.password.hint": "Pentru a o vedea, rulează opencode service get password pe computerul serverului.",
+  "server.connect.password.hint": "Pentru a o vedea, rulează ulvium service get password pe computerul serverului.",
   "server.connect.link.prompt": "Ai un link de asociere?",
   "server.connect.link.use": "Folosește linkul de asociere",
   "server.connect.pair.link":
     "Rulează această comandă pe computerul serverului pentru a obține un link de asociere și un cod QR.",
   "server.connect.scan.failed": "Acest browser nu a putut citi codul QR. Introdu manual detaliile conexiunii.",
   "server.connect.link.expired":
-    "Acest link de asociere a expirat sau a fost deja folosit. Rulează opencode pair pentru a obține unul nou.",
+    "Acest link de asociere a expirat sau a fost deja folosit. Rulează ulvium pair pentru a obține unul nou.",
   "server.connect.link.unreachable":
     "{{url}} nu a putut fi accesat. Verifică dacă acest dispozitiv poate accesa serverul, apoi încearcă din nou.",
   "server.connect.link.legacy":
-    "Acest cod de asociere provine dintr-o versiune mai veche de OpenCode. Actualizează Ulvium pe server, apoi rulează din nou opencode pair.",
+    "Acest cod de asociere provine dintr-o versiune mai veche de Ulvium. Actualizează Ulvium pe server, apoi rulează din nou ulvium pair.",
   "server.connect.camera.native":
     "Această pagină nu poate folosi camera prin HTTP. Lipește linkul de asociere mai sus.",
   "dialog.server.signedOut":
@@ -1311,7 +1311,7 @@ export const dict = {
   "settings.plugins.part.server": "Server",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Comutatoarele dezactivează doar interfața desktop a unui plugin. Adaugă "-<id>" la plugins în opencode.json global pentru a-i dezactiva partea de server, sau "-" urmat de ID-ul pluginului TUI la plugins în cli.json pentru a-i dezactiva partea TUI.',
+    'Comutatoarele dezactivează doar interfața desktop a unui plugin. Adaugă "-<id>" la plugins în ulvium.json global pentru a-i dezactiva partea de server, sau "-" urmat de ID-ul pluginului TUI la plugins în cli.json pentru a-i dezactiva partea TUI.',
   "settings.about.copyVersionFailed": "Nu s-a putut copia versiunea",
   "settings.about.notices.title": "Notificări privind terțe părți",
   "settings.about.notices.description": "Ulvium include următorul software open source.",

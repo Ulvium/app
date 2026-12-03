@@ -152,7 +152,7 @@ export const dict = {
   "provider.connect.status.waiting": "Në pritje të autorizimit",
   "provider.connect.status.failed": "Autorizimi dështoi: {{error}}",
   "provider.connect.apiKey.description":
-    "Futni çelësin API të {{provider}} për të lidhur llogarinë dhe për të përdorur modelet {{provider}} në OpenCode.",
+    "Futni çelësin API të {{provider}} për të lidhur llogarinë dhe për të përdorur modelet {{provider}} në Ulvium.",
   "provider.connect.apiKey.label": "{{provider}} Tasti API",
   "provider.connect.apiKey.placeholder": "Tasti API",
   "provider.connect.apiKey.required": "Kërkohet çelësi API",
@@ -287,7 +287,7 @@ export const dict = {
   "error.chain.responseBody": "Trupi i përgjigjes:\n{{body}}",
   "error.chain.didYouMean": "A do të thuash: {{suggestions}}",
   "error.chain.modelNotFound": "Modeli nuk u gjet: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Kontrolloni emrat e ofruesit/modelit tuaj të konfigurimit (opencode.json).",
+  "error.chain.checkConfig": "Kontrolloni emrat e ofruesit/modelit tuaj të konfigurimit (ulvium.json).",
   "error.chain.mcpFailed": 'Serveri MCP "{{name}}" dështoi. Shënim, Ulvium nuk e mbështet ende vërtetimin MCP.',
   "error.chain.providerAuthFailed": "Autentifikimi i ofruesit dështoi ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -400,7 +400,7 @@ export const dict = {
   "settings.general.row.colorScheme.description":
     "Zgjidhni nëse Ulvium ndjek temën e sistemit, të lehtë ose të errët",
   "settings.general.row.theme.title": "Tema",
-  "settings.general.row.theme.description": "Personalizojeni se si është tema e OpenCode.",
+  "settings.general.row.theme.description": "Personalizojeni se si është tema e Ulvium.",
   "settings.general.row.font.title": "Fonti i kodit",
   "settings.general.row.font.description": "Personalizoni fontin e përdorur në blloqet e kodit",
   "settings.general.row.terminalFont.title": "Fonti i Terminalit",
@@ -592,7 +592,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP-të",
   "settings.extensions.tab.skills": "Aftësitë",
   "settings.extensions.availableAll": "Në dispozicion për të gjitha projektet",
-  "settings.extensions.manageConfig": "Menaxho në opencode.json",
+  "settings.extensions.manageConfig": "Menaxho në ulvium.json",
   "settings.extensions.addSkills": "Si të shtoni aftësi",
   "project.settings.extensions.description": "Shikoni zgjerimet e disponueshme për këtë projekt",
   "project.settings.extensions.tab.lsps": "LSP-të",
@@ -672,7 +672,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} të tjerët",
   "settings.about.firstPublished": "Botuar për herë të parë në Misuri, SHBA",
   "settings.about.firstIllustrated": "Ilustruar për herë të parë në Londër, Angli",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, agjenti kodues me burim të hapur",
   "settings.about.trademark": "Ulvium është një markë e regjistruar e Anomaly Innovations, Inc.",
   "settings.about.typeset": "Llojet në Inter dhe OpenMono",
@@ -716,8 +716,8 @@ export const dict = {
   "server.connect.failed":
     "Nuk mund të lidhej. Kontrolloni adresën dhe fjalëkalimin e serverit, më pas provoni përsëri.",
   "server.connect.scan": "Skanoni kodin QR",
-  "server.connect.scan.description": "Drejtoje kamerën drejt kodit QR të treguar nga opencode pair.",
-  "server.connect.scan.invalid": "Ky nuk është një kod çiftimi OpenCode. Skanoni kodin e treguar nga opencode pair.",
+  "server.connect.scan.description": "Drejtoje kamerën drejt kodit QR të treguar nga ulvium pair.",
+  "server.connect.scan.invalid": "Ky nuk është një kod çiftimi Ulvium. Skanoni kodin e treguar nga ulvium pair.",
   "server.connect.camera": "Çiftimi i kamerës",
   "server.connect.camera.starting": "Hapja e kamerës…",
   "server.connect.mixedContent":
@@ -758,8 +758,8 @@ export const dict = {
   "project.settings.color.description":
     "Përdoret për ikonën e projektit kur nuk është vendosur asnjë imazh i personalizuar",
   "project.settings.worktree.startup.description": "Ekzekutohet një herë pas krijimit të një peme të re pune",
-  "project.settings.worktree.startup.hint.base": "Përdorni $OPENCODE_WORKTREE_BASE për pemën bazë të punës.",
-  "project.settings.worktree.startup.hint.new": "Përdorni $OPENCODE_WORKTREE_PATH për pemën e re të punës.",
+  "project.settings.worktree.startup.hint.base": "Përdorni $ULVIUM_WORKTREE_BASE për pemën bazë të punës.",
+  "project.settings.worktree.startup.hint.new": "Përdorni $ULVIUM_WORKTREE_PATH për pemën e re të punës.",
   "project.settings.extensions.empty.mcps.title": "Nuk ka ende MCPs",
   "project.settings.extensions.empty.mcps.description": "MCPs i disponueshëm për Ulvium do të shfaqet këtu",
   "project.settings.extensions.empty.plugins.title": "Nuk ka ende shtojca",
@@ -1065,21 +1065,21 @@ export const dict = {
   "server.connect.link": "Lidhja e çiftimit",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Ngjitni lidhjen e plotë të çiftimit nga opencode pair, ose nga Cilësimet → Çiftimi në kompjuterin e serverit.",
+    "Ngjitni lidhjen e plotë të çiftimit nga ulvium pair, ose nga Cilësimet → Çiftimi në kompjuterin e serverit.",
   "server.connect.password.prompt": "Nuk keni lidhje çiftimi?",
   "server.connect.password.use": "Përdor fjalëkalimin",
-  "server.connect.password.hint": "Për ta parë, ekzekutoni opencode service get password në kompjuterin e serverit.",
+  "server.connect.password.hint": "Për ta parë, ekzekutoni ulvium service get password në kompjuterin e serverit.",
   "server.connect.link.prompt": "Keni një lidhje çiftimi?",
   "server.connect.link.use": "Përdor lidhjen e çiftimit",
   "server.connect.pair.link":
     "Ekzekutoni këtë komandë në kompjuterin e serverit për të marrë një lidhje çiftimi dhe kod QR.",
   "server.connect.scan.failed": "Ky shfletues nuk mundi ta lexonte kodin QR. Futni manualisht detajet e lidhjes.",
   "server.connect.link.expired":
-    "Kjo lidhje çiftimi ka skaduar ose është përdorur tashmë. Ekzekutoni opencode pair për të marrë një të re.",
+    "Kjo lidhje çiftimi ka skaduar ose është përdorur tashmë. Ekzekutoni ulvium pair për të marrë një të re.",
   "server.connect.link.unreachable":
     "{{url}} nuk u arrit. Kontrolloni që kjo pajisje mund të arrijë serverin, pastaj provoni sërish.",
   "server.connect.link.legacy":
-    "Ky kod çiftimi është nga një version më i vjetër i OpenCode. Përditësoni Ulvium në server, pastaj ekzekutoni sërish opencode pair.",
+    "Ky kod çiftimi është nga një version më i vjetër i Ulvium. Përditësoni Ulvium në server, pastaj ekzekutoni sërish ulvium pair.",
   "server.connect.camera.native":
     "Kjo faqe nuk mund të përdorë kamerën përmes HTTP. Ngjitni lidhjen e çiftimit më lart.",
   "dialog.server.signedOut":
@@ -1285,7 +1285,7 @@ export const dict = {
   "settings.plugins.part.server": "Serveri",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Çelësat çaktivizojnë vetëm ndërfaqen desktop të një shtojce. Shtoni "-<id>" te plugins në opencode.json global për të çaktivizuar pjesën e saj të serverit, ose "-" dhe ID-në e shtojcës TUI te plugins në cli.json për të çaktivizuar pjesën TUI.',
+    'Çelësat çaktivizojnë vetëm ndërfaqen desktop të një shtojce. Shtoni "-<id>" te plugins në ulvium.json global për të çaktivizuar pjesën e saj të serverit, ose "-" dhe ID-në e shtojcës TUI te plugins në cli.json për të çaktivizuar pjesën TUI.',
   "settings.about.copyVersionFailed": "Kopjimi i versionit dështoi",
   "settings.about.notices.title": "Njoftimet e palëve të treta",
   "settings.about.notices.description": "Ulvium përfshin softuerin me burim të hapur të mëposhtëm.",

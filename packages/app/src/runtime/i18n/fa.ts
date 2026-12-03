@@ -295,7 +295,7 @@ export const dict = {
   "error.chain.responseBody": "بدنه پاسخگویی:\n{{body}}",
   "error.chain.didYouMean": "آیا منظورتان این بود: {{suggestions}}",
   "error.chain.modelNotFound": "مدل پیدا نشد: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "نام ارائه دهنده/مدل پیکربندی (opencode.json) خود را بررسی کنید",
+  "error.chain.checkConfig": "نام ارائه دهنده/مدل پیکربندی (ulvium.json) خود را بررسی کنید",
   "error.chain.mcpFailed":
     'سرور MCP "{{name}}" ناموفق بود. توجه داشته باشید، Ulvium هنوز از احراز هویت MCP پشتیبانی نمی کند.',
   "error.chain.providerAuthFailed": "احراز هویت ارائه دهنده ناموفق بود ({{provider}}): {{message}}",
@@ -568,7 +568,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCPها",
   "settings.extensions.tab.skills": "مهارت‌ها",
   "settings.extensions.availableAll": "در دسترس همه پروژه‌ها",
-  "settings.extensions.manageConfig": "مدیریت در opencode.json",
+  "settings.extensions.manageConfig": "مدیریت در ulvium.json",
   "settings.extensions.addSkills": "نحوه افزودن مهارت‌ها",
   "project.settings.extensions.description": "مشاهده افزونه‌های موجود برای این پروژه",
   "project.settings.extensions.tab.lsps": "LSPها",
@@ -685,7 +685,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} نفر دیگر",
   "settings.about.firstPublished": "نخستین انتشار در \u2068Missouri, USA\u2069",
   "settings.about.firstIllustrated": "نخستین تصویرسازی در \u2068London, England\u2069",
-  "settings.about.website": "\u2068www.opencode.ai\u2069",
+  "settings.about.website": "\u2068ulvium.com\u2069",
   "settings.about.description": "\u2068OpenCode\u2069، عامل کدنویسی متن‌باز",
   "settings.about.trademark": "\u2068OpenCode\u2069 علامت تجاری ثبت‌شدهٔ \u2068Anomaly Innovations, Inc.\u2069 است",
   "settings.about.typeset": "حروف‌چینی با \u2068Inter\u2069 و \u2068OpenMono\u2069",
@@ -728,8 +728,8 @@ export const dict = {
   "server.connect.address.invalid": "یک نشانی معتبر سرور HTTP یا HTTPS وارد کنید.",
   "server.connect.failed": "اتصال ممکن نشد. نشانی سرور و گذرواژه را بررسی کنید و دوباره تلاش کنید.",
   "server.connect.scan": "پویش کد QR",
-  "server.connect.scan.description": "دوربین را به‌سمت کد QR نمایش‌داده‌شده توسط opencode pair بگیرید.",
-  "server.connect.scan.invalid": "این کد جفت‌سازی Ulvium نیست. کدی را پویش کنید که opencode pair نشان می‌دهد.",
+  "server.connect.scan.description": "دوربین را به‌سمت کد QR نمایش‌داده‌شده توسط ulvium pair بگیرید.",
+  "server.connect.scan.invalid": "این کد جفت‌سازی Ulvium نیست. کدی را پویش کنید که ulvium pair نشان می‌دهد.",
   "server.connect.camera": "دوربین جفت‌سازی",
   "server.connect.camera.starting": "در حال باز کردن دوربین…",
   "server.connect.mixedContent":
@@ -768,8 +768,8 @@ export const dict = {
   "project.settings.icon.description": "پیشنهادی: ۱۲۸×۱۲۸ پیکسل. برای بارگذاری تصویر کلیک کنید یا آن را بکشید.",
   "project.settings.color.description": "وقتی تصویر سفارشی تنظیم نشده باشد، برای نماد پروژه استفاده می‌شود",
   "project.settings.worktree.startup.description": "پس از ایجاد درخت‌کار جدید یک بار اجرا می‌شود",
-  "project.settings.worktree.startup.hint.base": "برای درخت‌کار پایه از $OPENCODE_WORKTREE_BASE استفاده کنید.",
-  "project.settings.worktree.startup.hint.new": "برای درخت‌کار جدید از $OPENCODE_WORKTREE_PATH استفاده کنید.",
+  "project.settings.worktree.startup.hint.base": "برای درخت‌کار پایه از $ULVIUM_WORKTREE_BASE استفاده کنید.",
+  "project.settings.worktree.startup.hint.new": "برای درخت‌کار جدید از $ULVIUM_WORKTREE_PATH استفاده کنید.",
   "project.settings.extensions.empty.mcps.title": "هنوز MCPای وجود ندارد",
   "project.settings.extensions.empty.mcps.description": "MCPهای در دسترس Ulvium اینجا ظاهر می‌شوند",
   "project.settings.extensions.empty.plugins.title": "هنوز افزونه‌ای وجود ندارد",
@@ -1057,20 +1057,20 @@ export const dict = {
   "server.connect.link": "پیوند جفت‌سازی",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "پیوند کامل جفت‌سازی را از opencode pair یا از «تنظیمات ← جفت‌سازی» در رایانه سرور بچسبانید.",
+    "پیوند کامل جفت‌سازی را از ulvium pair یا از «تنظیمات ← جفت‌سازی» در رایانه سرور بچسبانید.",
   "server.connect.password.prompt": "پیوند جفت‌سازی ندارید؟",
   "server.connect.password.use": "استفاده از گذرواژه",
-  "server.connect.password.hint": "برای دیدن آن، در رایانه سرور opencode service get password را اجرا کنید.",
+  "server.connect.password.hint": "برای دیدن آن، در رایانه سرور ulvium service get password را اجرا کنید.",
   "server.connect.link.prompt": "پیوند جفت‌سازی دارید؟",
   "server.connect.link.use": "استفاده از پیوند جفت‌سازی",
   "server.connect.pair.link": "این دستور را در رایانه سرور اجرا کنید تا پیوند جفت‌سازی و کد QR بگیرید.",
   "server.connect.scan.failed": "این مرورگر نتوانست کد QR را بخواند. جزئیات اتصال را دستی وارد کنید.",
   "server.connect.link.expired":
-    "این پیوند جفت‌سازی منقضی شده یا قبلاً استفاده شده است. برای دریافت پیوند جدید opencode pair را اجرا کنید.",
+    "این پیوند جفت‌سازی منقضی شده یا قبلاً استفاده شده است. برای دریافت پیوند جدید ulvium pair را اجرا کنید.",
   "server.connect.link.unreachable":
     "دسترسی به ⁨{{url}}⁩ ممکن نشد. مطمئن شوید این دستگاه به سرور دسترسی دارد و دوباره تلاش کنید.",
   "server.connect.link.legacy":
-    "این کد جفت‌سازی از نسخه قدیمی‌تر Ulvium است. Ulvium را روی سرور به‌روزرسانی کنید و دوباره opencode pair را اجرا کنید.",
+    "این کد جفت‌سازی از نسخه قدیمی‌تر Ulvium است. Ulvium را روی سرور به‌روزرسانی کنید و دوباره ulvium pair را اجرا کنید.",
   "server.connect.camera.native":
     "این صفحه نمی‌تواند از طریق HTTP از دوربین استفاده کند. پیوند جفت‌سازی را در بالا بچسبانید.",
   "dialog.server.signedOut":
@@ -1275,7 +1275,7 @@ export const dict = {
   "settings.plugins.part.server": "سرور",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    "کلیدها فقط رابط دسکتاپ افزونه را خاموش می‌کنند. برای خاموش کردن بخش سرور آن، «-<id>» را به plugins در opencode.json سراسری خود اضافه کنید؛ یا برای خاموش کردن بخش TUI آن، «-» و شناسه افزونه TUI را به plugins در cli.json اضافه کنید.",
+    "کلیدها فقط رابط دسکتاپ افزونه را خاموش می‌کنند. برای خاموش کردن بخش سرور آن، «-<id>» را به plugins در ulvium.json سراسری خود اضافه کنید؛ یا برای خاموش کردن بخش TUI آن، «-» و شناسه افزونه TUI را به plugins در cli.json اضافه کنید.",
   "settings.about.copyVersionFailed": "کپی نسخه ناموفق بود",
   "settings.about.notices.title": "اطلاعیه‌های شخص ثالث",
   "settings.about.notices.description": "Ulvium شامل نرم‌افزارهای متن‌باز زیر است.",

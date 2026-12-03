@@ -177,7 +177,7 @@ export const dict = {
   "provider.connect.status.waiting": "Čaká sa na autorizáciu",
   "provider.connect.status.failed": "Autorizácia zlyhala: {{error}}",
   "provider.connect.apiKey.description":
-    "Zadajte svoj API kľúč {{provider}}, aby ste prepojili svoj účet a mohli používať modely {{provider}} v OpenCode.",
+    "Zadajte svoj API kľúč {{provider}}, aby ste prepojili svoj účet a mohli používať modely {{provider}} v Ulvium.",
   "provider.connect.apiKey.label": "API kľúč {{provider}}",
   "provider.connect.apiKey.placeholder": "API kľúč",
   "provider.connect.apiKey.required": "API kľúč je povinný",
@@ -311,7 +311,7 @@ export const dict = {
   "error.chain.responseBody": "Telo odpovede:\n{{body}}",
   "error.chain.didYouMean": "Mysleli ste: {{suggestions}}",
   "error.chain.modelNotFound": "Model nenájdený: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Skontrolujte názvy poskytovateľa/modelu v konfigurácii (opencode.json)",
+  "error.chain.checkConfig": "Skontrolujte názvy poskytovateľa/modelu v konfigurácii (ulvium.json)",
   "error.chain.mcpFailed": "MCP server „{{name}}“ zlyhal. Poznámka: Ulvium zatiaľ nepodporuje MCP autentifikáciu.",
   "error.chain.providerAuthFailed": "Autentifikácia poskytovateľa zlyhala ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -424,7 +424,7 @@ export const dict = {
   "settings.general.row.colorScheme.description":
     "Vyberte, či má Ulvium nasledovať systémovú, svetlú alebo tmavú tému",
   "settings.general.row.theme.title": "Téma",
-  "settings.general.row.theme.description": "Prispôsobte tému OpenCode.",
+  "settings.general.row.theme.description": "Prispôsobte tému Ulvium.",
   "settings.general.row.font.title": "Písmo kódu",
   "settings.general.row.font.description": "Prispôsobte písmo používané v blokoch kódu",
   "settings.general.row.terminalFont.title": "Písmo terminálu",
@@ -587,7 +587,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP",
   "settings.extensions.tab.skills": "Zručnosti",
   "settings.extensions.availableAll": "Dostupné pre všetky projekty",
-  "settings.extensions.manageConfig": "Spravujte v opencode.json",
+  "settings.extensions.manageConfig": "Spravujte v ulvium.json",
   "settings.extensions.addSkills": "Ako pridať zručnosti",
   "project.settings.extensions.description": "Zobraziť rozšírenia dostupné pre tento projekt",
   "project.settings.extensions.tab.lsps": "LSP",
@@ -698,7 +698,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} ďalších",
   "settings.about.firstPublished": "Prvýkrát publikované v Missouri, USA",
   "settings.about.firstIllustrated": "Prvýkrát ilustrovaný v Londýne, Anglicko",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, kódovací agent s otvoreným zdrojovým kódom",
   "settings.about.trademark": "Ulvium je registrovaná ochranná známka spoločnosti Anomaly Innovations, Inc.",
   "settings.about.typeset": "typová súprava v Inter a OpenMono",
@@ -749,8 +749,8 @@ export const dict = {
   "server.connect.address.invalid": "Zadajte platnú adresu servera s protokolom HTTP alebo HTTPS.",
   "server.connect.failed": "Nepodarilo sa pripojiť. Skontrolujte adresu servera a heslo a skúste znova.",
   "server.connect.scan": "Naskenujte QR kód",
-  "server.connect.scan.description": "Namierte kameru na QR kód zobrazený pomocou opencode pair.",
-  "server.connect.scan.invalid": "Toto nie je párovací kód OpenCode. Naskenujte kód zobrazený pomocou opencode pair.",
+  "server.connect.scan.description": "Namierte kameru na QR kód zobrazený pomocou ulvium pair.",
+  "server.connect.scan.invalid": "Toto nie je párovací kód Ulvium. Naskenujte kód zobrazený pomocou ulvium pair.",
   "server.connect.camera": "Párovacia kamera",
   "server.connect.camera.starting": "Otvorenie kamery…",
   "server.connect.mixedContent":
@@ -795,8 +795,8 @@ export const dict = {
   "project.settings.icon.description": "Odporúčané: 128×128 px. Kliknite alebo presuňte sem obrázok na nahranie.",
   "project.settings.color.description": "Používa sa pre ikonu projektu, ak nie je nastavený vlastný obrázok.",
   "project.settings.worktree.startup.description": "Spustí sa raz po vytvorení nového worktree",
-  "project.settings.worktree.startup.hint.base": "Použite $OPENCODE_WORKTREE_BASE pre základné worktree.",
-  "project.settings.worktree.startup.hint.new": "Použite $OPENCODE_WORKTREE_PATH pre nové worktree.",
+  "project.settings.worktree.startup.hint.base": "Použite $ULVIUM_WORKTREE_BASE pre základné worktree.",
+  "project.settings.worktree.startup.hint.new": "Použite $ULVIUM_WORKTREE_PATH pre nové worktree.",
   "project.settings.extensions.empty.mcps.title": "Zatiaľ žiadne MCP",
   "project.settings.extensions.empty.mcps.description": "MCP dostupné v Ulvium sa tu zobrazia",
   "project.settings.extensions.empty.plugins.title": "Zatiaľ žiadne pluginy",
@@ -1090,21 +1090,21 @@ export const dict = {
   "server.connect.link": "Párovací odkaz",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Vložte celý párovací odkaz z opencode pair alebo z Nastavenia → Párovanie na počítači so serverom.",
+    "Vložte celý párovací odkaz z ulvium pair alebo z Nastavenia → Párovanie na počítači so serverom.",
   "server.connect.password.prompt": "Nemáte párovací odkaz?",
   "server.connect.password.use": "Použiť heslo",
   "server.connect.password.hint":
-    "Ak ho chcete zobraziť, spustite na počítači so serverom opencode service get password.",
+    "Ak ho chcete zobraziť, spustite na počítači so serverom ulvium service get password.",
   "server.connect.link.prompt": "Máte párovací odkaz?",
   "server.connect.link.use": "Použiť párovací odkaz",
   "server.connect.pair.link": "Spustite tento príkaz na počítači so serverom a získate párovací odkaz a QR kód.",
   "server.connect.scan.failed": "Tento prehliadač nedokázal prečítať QR kód. Zadajte údaje na pripojenie ručne.",
   "server.connect.link.expired":
-    "Platnosť tohto párovacieho odkazu vypršala alebo už bol použitý. Spustite opencode pair a získajte nový.",
+    "Platnosť tohto párovacieho odkazu vypršala alebo už bol použitý. Spustite ulvium pair a získajte nový.",
   "server.connect.link.unreachable":
     "Adresa {{url}} nie je dostupná. Skontrolujte, či sa toto zariadenie dostane k serveru, a skúste to znova.",
   "server.connect.link.legacy":
-    "Tento párovací kód pochádza zo staršej verzie OpenCode. Aktualizujte Ulvium na serveri a potom znova spustite opencode pair.",
+    "Tento párovací kód pochádza zo staršej verzie Ulvium. Aktualizujte Ulvium na serveri a potom znova spustite ulvium pair.",
   "server.connect.camera.native": "Táto stránka nemôže cez HTTP používať kameru. Vložte párovací odkaz vyššie.",
   "dialog.server.signedOut":
     "Vaše prihlásenie k tomuto serveru už nie je platné. Vložte nový párovací odkaz alebo zadajte heslo servera.",
@@ -1327,7 +1327,7 @@ export const dict = {
   "settings.plugins.part.server": "Server",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Prepínače vypínajú iba desktopové rozhranie pluginu. Ak chcete vypnúť jeho serverovú časť, pridajte "-<id>" do plugins v globálnom opencode.json; ak chcete vypnúť jeho TUI časť, pridajte "-" a ID jeho TUI pluginu do plugins v cli.json.',
+    'Prepínače vypínajú iba desktopové rozhranie pluginu. Ak chcete vypnúť jeho serverovú časť, pridajte "-<id>" do plugins v globálnom ulvium.json; ak chcete vypnúť jeho TUI časť, pridajte "-" a ID jeho TUI pluginu do plugins v cli.json.',
   "settings.about.copyVersionFailed": "Verziu sa nepodarilo skopírovať",
   "settings.about.notices.title": "Oznámenia tretích strán",
   "settings.about.notices.description": "Ulvium obsahuje nasledujúci softvér s otvoreným zdrojovým kódom.",

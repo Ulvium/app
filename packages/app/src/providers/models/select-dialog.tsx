@@ -32,6 +32,10 @@ import { SearchHighlight, SearchList, type SearchListHandle, type SearchListRow 
 import { Tooltip } from "@opencode/ui/tooltip"
 import { TextInput } from "@opencode/ui/text-input"
 import { ModelTooltip } from "./tooltip"
+
+// Alpha 1 costs more per token than Scout 1, so the same work takes a bigger share of a plan or of credits.
+const usesMore = (model: { id: string; provider: { id: string } }) =>
+  model.provider.id === "ulvium" && model.id === "alpha-1"
 import { ModelDetails } from "./details"
 import { useLanguage } from "@/runtime/i18n/language"
 import { ExternalLink } from "@/runtime/platform/external-link"
@@ -232,6 +236,9 @@ const ModelList: Component<{
                   </Show>
                   <Show when={item.latest}>
                     <Badge class="shrink-0">{language.t("model.tag.latest")}</Badge>
+                  </Show>
+                  <Show when={usesMore(item)}>
+                    <Badge class="shrink-0">Uses more of your allowance</Badge>
                   </Show>
                   <Show when={usage(item)}>{(value) => <ModelUsageTag usage={value()} />}</Show>
                 </div>
@@ -1198,6 +1205,9 @@ export function DialogSelectModel(props: { provider?: string; model?: ModelState
           </Show>
           <Show when={item().latest}>
             <Badge class="shrink-0">{language.t("model.tag.latest")}</Badge>
+          </Show>
+          <Show when={usesMore(item())}>
+            <Badge class="shrink-0">Uses more of your allowance</Badge>
           </Show>
         </span>
         {/* The active row shows its variant instead; its flyout leads with the budget. */}

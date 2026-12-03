@@ -3,7 +3,7 @@ import { define } from "@opencode/plugin/effect/plugin"
 import { Integration } from "../../integration.js"
 import type { Provider } from "../../provider.js"
 
-const referer = { "HTTP-Referer": "https://opencode.ai/", "X-Title": "opencode" }
+const referer = { "HTTP-Referer": "https://ulvium.com/", "X-Title": "Ulvium" }
 
 /** A provider whose endpoints expect OpenCode's attribution headers. */
 interface Attribution {
@@ -37,7 +37,7 @@ const attribution = {
   nvidia: {
     id: "opencode.provider.nvidia",
     match: { package: "@opencode/ai/providers/openai-compatible", baseURL: "https://integrate.api.nvidia.com/v1" },
-    headers: { ...referer, "X-BILLING-INVOKE-ORIGIN": "OpenCode" },
+    headers: { ...referer, "X-BILLING-INVOKE-ORIGIN": "Ulvium" },
     userWins: ["X-BILLING-INVOKE-ORIGIN"],
   },
   cerebras: {

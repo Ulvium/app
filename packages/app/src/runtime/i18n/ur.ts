@@ -296,7 +296,7 @@ export const dict = {
   "error.chain.responseBody": "جواب کا متن:\n\u2068{{body}}\u2069",
   "error.chain.didYouMean": "کیا آپ کا مطلب ہے: \u2068{{suggestions}}\u2069؟",
   "error.chain.modelNotFound": "ماڈل نہیں ملا: \u2068{{provider}}\u2069/\u2068{{model}}\u2069",
-  "error.chain.checkConfig": "اپنی تشکیل (opencode.json) فراہم کنندہ/ماڈل کے نام چیک کریں۔",
+  "error.chain.checkConfig": "اپنی تشکیل (ulvium.json) فراہم کنندہ/ماڈل کے نام چیک کریں۔",
   "error.chain.mcpFailed":
     'MCP سرور "\u2068{{name}}\u2069" ناکام ہو گیا۔ نوٹ، Ulvium ابھی تک MCP تصدیق کو سپورٹ نہیں کرتا ہے۔',
   "error.chain.providerAuthFailed":
@@ -574,7 +574,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCPs",
   "settings.extensions.tab.skills": "مہارتیں",
   "settings.extensions.availableAll": "تمام پروجیکٹس کے لیے دستیاب",
-  "settings.extensions.manageConfig": "opencode.json میں نظم کریں",
+  "settings.extensions.manageConfig": "ulvium.json میں نظم کریں",
   "settings.extensions.addSkills": "مہارتیں شامل کرنے کا طریقہ",
   "project.settings.extensions.description": "اس پروجیکٹ کے لیے دستیاب ایکسٹینشنز دیکھیں",
   "project.settings.extensions.tab.lsps": "LSPs",
@@ -683,7 +683,7 @@ export const dict = {
   "settings.about.otherContributor.other": "\u2068{{count}}\u2069 دیگر",
   "settings.about.firstPublished": "پہلی بار میزوری، امریکہ میں شائع ہوا",
   "settings.about.firstIllustrated": "پہلی بار لندن، انگلینڈ میں مصور کیا گیا",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium، اوپن سورس کوڈنگ ایجنٹ",
   "settings.about.trademark": "Ulvium، Anomaly Innovations, Inc. کا رجسٹرڈ ٹریڈ مارک ہے۔",
   "settings.about.typeset": "Inter اور OpenMono میں ٹائپ سیٹ",
@@ -783,8 +783,8 @@ export const dict = {
   "project.settings.icon.description": "تجویز کردہ: 128×128px۔ تصویر اپ لوڈ کرنے کے لیے کلک کریں یا گھسیٹیں۔",
   "project.settings.color.description": "پروجیکٹ آئیکن کے لیے استعمال کیا جاتا ہے جب کوئی حسب ضرورت تصویر سیٹ نہ ہو۔",
   "project.settings.worktree.startup.description": "نیا ورک ٹری بنانے کے بعد ایک بار چلتا ہے۔",
-  "project.settings.worktree.startup.hint.base": "بیس ورک ٹری کے لیے $OPENCODE_WORKTREE_BASE استعمال کریں۔",
-  "project.settings.worktree.startup.hint.new": "نئے ورک ٹری کے لیے $OPENCODE_WORKTREE_PATH استعمال کریں۔",
+  "project.settings.worktree.startup.hint.base": "بیس ورک ٹری کے لیے $ULVIUM_WORKTREE_BASE استعمال کریں۔",
+  "project.settings.worktree.startup.hint.new": "نئے ورک ٹری کے لیے $ULVIUM_WORKTREE_PATH استعمال کریں۔",
   "project.settings.extensions.empty.mcps.title": "ابھی تک کوئی MCPs نہیں ہیں۔",
   "project.settings.extensions.empty.mcps.description": "Ulvium کو دستیاب MCPs یہاں ظاہر ہوں گے۔",
   "project.settings.extensions.empty.plugins.title": "ابھی تک کوئی پلگ ان نہیں ہے۔",
@@ -1076,20 +1076,20 @@ export const dict = {
   "server.connect.link": "جوڑنے کا لنک",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "opencode pair سے، یا سرور والے کمپیوٹر پر ترتیبات ← Pairing سے، جوڑنے کا مکمل لنک چسپاں کریں۔",
+    "ulvium pair سے، یا سرور والے کمپیوٹر پر ترتیبات ← Pairing سے، جوڑنے کا مکمل لنک چسپاں کریں۔",
   "server.connect.password.prompt": "جوڑنے کا لنک نہیں ہے؟",
   "server.connect.password.use": "پاس ورڈ استعمال کریں",
-  "server.connect.password.hint": "اسے دیکھنے کے لیے سرور والے کمپیوٹر پر opencode service get password چلائیں۔",
+  "server.connect.password.hint": "اسے دیکھنے کے لیے سرور والے کمپیوٹر پر ulvium service get password چلائیں۔",
   "server.connect.link.prompt": "جوڑنے کا لنک موجود ہے؟",
   "server.connect.link.use": "جوڑنے کا لنک استعمال کریں",
   "server.connect.pair.link": "جوڑنے کا لنک اور QR کوڈ حاصل کرنے کے لیے سرور والے کمپیوٹر پر یہ کمانڈ چلائیں۔",
   "server.connect.scan.failed": "یہ براؤزر QR کوڈ نہیں پڑھ سکا۔ اپنے کنکشن کی تفصیلات دستی طور پر درج کریں۔",
   "server.connect.link.expired":
-    "جوڑنے کے اس لنک کی میعاد ختم ہو گئی ہے یا یہ پہلے ہی استعمال ہو چکا ہے۔ نیا لنک حاصل کرنے کے لیے opencode pair چلائیں۔",
+    "جوڑنے کے اس لنک کی میعاد ختم ہو گئی ہے یا یہ پہلے ہی استعمال ہو چکا ہے۔ نیا لنک حاصل کرنے کے لیے ulvium pair چلائیں۔",
   "server.connect.link.unreachable":
     "⁨{{url}}⁩ تک رسائی نہیں ہو سکی۔ چیک کریں کہ یہ ڈیوائس سرور تک پہنچ سکتی ہے، پھر دوبارہ کوشش کریں۔",
   "server.connect.link.legacy":
-    "جوڑنے کا یہ کوڈ Ulvium کے پرانے ورژن کا ہے۔ سرور پر Ulvium اپ ڈیٹ کریں، پھر دوبارہ opencode pair چلائیں۔",
+    "جوڑنے کا یہ کوڈ Ulvium کے پرانے ورژن کا ہے۔ سرور پر Ulvium اپ ڈیٹ کریں، پھر دوبارہ ulvium pair چلائیں۔",
   "server.connect.camera.native": "یہ صفحہ HTTP پر کیمرہ استعمال نہیں کر سکتا۔ اوپر جوڑنے کا لنک چسپاں کریں۔",
   "dialog.server.signedOut":
     "اس سرور کے لیے آپ کا سائن ان اب درست نہیں رہا۔ جوڑنے کا نیا لنک چسپاں کریں، یا سرور کا پاس ورڈ درج کریں۔",
@@ -1294,7 +1294,7 @@ export const dict = {
   "settings.plugins.part.server": "سرور",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'سوئچز صرف پلگ ان کا ڈیسک ٹاپ UI بند کرتے ہیں۔ اس کا سرور حصہ بند کرنے کے لیے اپنی عالمی opencode.json میں plugins میں "-<id>" شامل کریں، یا اس کا TUI حصہ بند کرنے کے لیے cli.json میں plugins میں "-" اور اس کے TUI پلگ ان کی ID شامل کریں۔',
+    'سوئچز صرف پلگ ان کا ڈیسک ٹاپ UI بند کرتے ہیں۔ اس کا سرور حصہ بند کرنے کے لیے اپنی عالمی ulvium.json میں plugins میں "-<id>" شامل کریں، یا اس کا TUI حصہ بند کرنے کے لیے cli.json میں plugins میں "-" اور اس کے TUI پلگ ان کی ID شامل کریں۔',
   "settings.about.copyVersionFailed": "ورژن کاپی کرنے میں ناکام",
   "settings.about.notices.title": "فریق ثالث کے نوٹسز",
   "settings.about.notices.description": "Ulvium میں درج ذیل اوپن سورس سافٹ ویئر شامل ہے۔",

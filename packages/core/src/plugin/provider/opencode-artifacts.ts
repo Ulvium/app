@@ -83,16 +83,16 @@ export const make = Effect.fnUntraced(function* (ctx: Context, http: HttpClient.
           Effect.flatMap((slug) =>
             typeof slug === "string"
               ? Effect.succeed(slug)
-              : Effect.fail(new Error(`No OpenCode Console artifact for ${id}`)),
+              : Effect.fail(new Error(`No Ulvium Console artifact for ${id}`)),
           ),
         )
 
     editor.add({
       id: providerID,
-      name: "OpenCode Console",
+      name: "Ulvium Console",
       capabilities: ["static"],
       prompt:
-        "Artifacts are private pages the workspace's members open and comment on inside OpenCode Console. Each needs an index.html." +
+        "Artifacts are private pages the workspace's members open and comment on inside Ulvium Console. Each needs an index.html." +
         (wakes ? " Comments wake this session." : ""),
       create: (input) =>
         Effect.gen(function* () {
@@ -180,7 +180,7 @@ const sender = Effect.fnUntraced(function* (
 ) {
   const credential = yield* ctx.integration.connection.resolve(connection)
   if (!credential || credential.type === "external")
-    return yield* Effect.fail(new Error("OpenCode Console is not connected"))
+    return yield* Effect.fail(new Error("Ulvium Console is not connected"))
   return (method: "GET" | "POST" | "PUT" | "DELETE", path: string, body?: Uint8Array | object) =>
     ConsoleAccess.request(http, {
       url: `${ConsoleAccess.server(credential)}${path}`,
@@ -196,12 +196,12 @@ const sender = Effect.fnUntraced(function* (
                 Effect.fail(
                   new Error(
                     problem?.owner !== undefined
-                      ? `${problem.owner} already shared an OpenCode Console artifact named ${slug}; give this one another title`
+                      ? `${problem.owner} already shared an Ulvium Console artifact named ${slug}; give this one another title`
                       : response.status === 404
                         ? method === "GET"
-                          ? `OpenCode Console has no artifact named ${slug}`
-                          : "Artifacts are off for this OpenCode Console workspace"
-                        : (problem?.message ?? `OpenCode Console answered ${response.status}`),
+                          ? `Ulvium Console has no artifact named ${slug}`
+                          : "Artifacts are off for this Ulvium Console workspace"
+                        : (problem?.message ?? `Ulvium Console answered ${response.status}`),
                   ),
                 ),
               ),

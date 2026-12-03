@@ -152,7 +152,7 @@ export const dict = {
   "provider.connect.status.waiting": "Се чека овластување",
   "provider.connect.status.failed": "Овластувањето не успеа: {{error}}",
   "provider.connect.apiKey.description":
-    "Внесете го вашиот клуч {{provider}} API за да ја поврзете вашата сметка и да користите {{provider}} модели во OpenCode.",
+    "Внесете го вашиот клуч {{provider}} API за да ја поврзете вашата сметка и да користите {{provider}} модели во Ulvium.",
   "provider.connect.apiKey.label": "{{provider}} API клуч",
   "provider.connect.apiKey.placeholder": "клуч API",
   "provider.connect.apiKey.required": "Потребен е клуч API",
@@ -286,7 +286,7 @@ export const dict = {
   "error.chain.responseBody": "Тело за одговор:\n{{body}}",
   "error.chain.didYouMean": "Дали сакаше да каже: {{suggestions}}",
   "error.chain.modelNotFound": "Моделот не е пронајден: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Проверете ги имињата на давателот/моделот за конфигурација (opencode.json).",
+  "error.chain.checkConfig": "Проверете ги имињата на давателот/моделот за конфигурација (ulvium.json).",
   "error.chain.mcpFailed":
     "MCP серверот „{{name}}“ не успеа. Забелешка, Ulvium сè уште не поддржува автентикација MCP.",
   "error.chain.providerAuthFailed": "Неуспешна автентикација на провајдерот ({{provider}}): {{message}}",
@@ -563,7 +563,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCPs",
   "settings.extensions.tab.skills": "Вештини",
   "settings.extensions.availableAll": "Достапно за сите проекти",
-  "settings.extensions.manageConfig": "Управувајте во opencode.json",
+  "settings.extensions.manageConfig": "Управувајте во ulvium.json",
   "settings.extensions.addSkills": "Како да додадете вештини",
   "project.settings.extensions.description": "Погледнете ги наставките достапни за овој проект",
   "project.settings.extensions.tab.lsps": "LSPs",
@@ -674,7 +674,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} други",
   "settings.about.firstPublished": "Прво објавено во Мисури, САД",
   "settings.about.firstIllustrated": "Прво илустрирано во Лондон, Англија",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, агент за кодирање со отворен код",
   "settings.about.trademark": "Ulvium е регистрирана трговска марка на Anomaly Innovations, Inc.",
   "settings.about.typeset": "Типови во Inter и OpenMono",
@@ -728,8 +728,8 @@ export const dict = {
   "server.connect.failed":
     "Не можеше да се поврзе. Проверете ја адресата на серверот и лозинката, потоа обидете се повторно.",
   "server.connect.scan": "Скенирај QR код",
-  "server.connect.scan.description": "Насочете ја вашата камера кон QR кодот прикажан од opencode pair.",
-  "server.connect.scan.invalid": "Ова не е Ulvium паринг код. Скенирајте го кодот прикажан од opencode pair.",
+  "server.connect.scan.description": "Насочете ја вашата камера кон QR кодот прикажан од ulvium pair.",
+  "server.connect.scan.invalid": "Ова не е Ulvium паринг код. Скенирајте го кодот прикажан од ulvium pair.",
   "server.connect.camera": "Парирање со камера",
   "server.connect.camera.starting": "Отворање на камерата…",
   "server.connect.mixedContent":
@@ -774,8 +774,8 @@ export const dict = {
   "project.settings.icon.description": "Препорачано: 128×128px. Кликнете или влечете за да отпочнете слика.",
   "project.settings.color.description": "Се користи за иконата на проектот кога не е поставена сопствена слика",
   "project.settings.worktree.startup.description": "Се извршува еднаш по создавањето на нов worktree",
-  "project.settings.worktree.startup.hint.base": "Користете $OPENCODE_WORKTREE_BASE за базниот worktree.",
-  "project.settings.worktree.startup.hint.new": "Користете $OPENCODE_WORKTREE_PATH за новиот worktree.",
+  "project.settings.worktree.startup.hint.base": "Користете $ULVIUM_WORKTREE_BASE за базниот worktree.",
+  "project.settings.worktree.startup.hint.new": "Користете $ULVIUM_WORKTREE_PATH за новиот worktree.",
   "project.settings.extensions.empty.mcps.title": "Сè уште нема MCPs",
   "project.settings.extensions.empty.mcps.description": "MCPs достапни за Ulvium ќе се појават тука",
   "project.settings.extensions.empty.plugins.title": "Сè уште нема приклучоци",
@@ -1068,10 +1068,10 @@ export const dict = {
   "server.connect.link": "Врска за спарување",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Залепете ја целата врска за спарување од opencode pair или од Поставки → Спарување на компјутерот на серверот.",
+    "Залепете ја целата врска за спарување од ulvium pair или од Поставки → Спарување на компјутерот на серверот.",
   "server.connect.password.prompt": "Немате врска за спарување?",
   "server.connect.password.use": "Користи лозинка",
-  "server.connect.password.hint": "За да ја видите, извршете opencode service get password на компјутерот на серверот.",
+  "server.connect.password.hint": "За да ја видите, извршете ulvium service get password на компјутерот на серверот.",
   "server.connect.link.prompt": "Имате врска за спарување?",
   "server.connect.link.use": "Користи врска за спарување",
   "server.connect.pair.link":
@@ -1079,11 +1079,11 @@ export const dict = {
   "server.connect.scan.failed":
     "Овој прелистувач не можеше да го прочита QR кодот. Внесете ги деталите за поврзување рачно.",
   "server.connect.link.expired":
-    "Оваа врска за спарување истече или е веќе искористена. Извршете opencode pair за да добиете нова.",
+    "Оваа врска за спарување истече или е веќе искористена. Извршете ulvium pair за да добиете нова.",
   "server.connect.link.unreachable":
     "{{url}} не е достапен. Проверете дали овој уред може да го достигне серверот, а потоа обидете се повторно.",
   "server.connect.link.legacy":
-    "Овој код за спарување е од постара верзија на OpenCode. Ажурирајте го Ulvium на серверот, а потоа повторно извршете opencode pair.",
+    "Овој код за спарување е од постара верзија на Ulvium. Ажурирајте го Ulvium на серверот, а потоа повторно извршете ulvium pair.",
   "server.connect.camera.native":
     "Оваа страница не може да ја користи камерата преку HTTP. Залепете ја врската за спарување погоре.",
   "dialog.server.signedOut":
@@ -1290,7 +1290,7 @@ export const dict = {
   "settings.plugins.part.server": "Сервер",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Прекинувачите го исклучуваат само десктоп интерфејсот на приклучокот. Додајте "-<id>" во plugins во глобалниот opencode.json за да го исклучите серверскиот дел, или "-" и ID на неговиот TUI приклучок во plugins во cli.json за да го исклучите TUI делот.',
+    'Прекинувачите го исклучуваат само десктоп интерфејсот на приклучокот. Додајте "-<id>" во plugins во глобалниот ulvium.json за да го исклучите серверскиот дел, или "-" и ID на неговиот TUI приклучок во plugins во cli.json за да го исклучите TUI делот.',
   "settings.about.copyVersionFailed": "Верзијата не можеше да се копира",
   "settings.about.notices.title": "Известувања за трети страни",
   "settings.about.notices.description": "Ulvium го вклучува следниов софтвер со отворен код.",

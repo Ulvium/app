@@ -24,9 +24,9 @@ export const dict = {
   "server.connect.failed":
     "No se pudo conectar. Verifique la dirección y la contraseña del servidor y vuelva a intentarlo.",
   "server.connect.scan": "Escanea el código QR",
-  "server.connect.scan.description": "Apunte su cámara al código QR mostrado por opencode pair.",
+  "server.connect.scan.description": "Apunte su cámara al código QR mostrado por ulvium pair.",
   "server.connect.scan.invalid":
-    "Este no es un código de emparejamiento OpenCode. Escanea el código mostrado por opencode pair.",
+    "Este no es un código de emparejamiento Ulvium. Escanea el código mostrado por ulvium pair.",
   "server.connect.camera": "Emparejamiento de cámara",
   "server.connect.camera.starting": "Abriendo cámara...",
   "server.connect.mixedContent":
@@ -62,13 +62,13 @@ export const dict = {
     "Seleccione el proveedor de búsqueda que utilizan los agentes para buscar en la web",
   "settings.projects.search.placeholder": "Buscar proyectos",
   "project.settings.name.title": "Nombre del proyecto",
-  "project.settings.name.description": "El nombre que se muestra para este proyecto en todo OpenCode.",
+  "project.settings.name.description": "El nombre que se muestra para este proyecto en todo Ulvium.",
   "project.settings.icon.description": "Recomendado: 128×128px. Haga clic o arrastre para cargar una imagen.",
   "project.settings.color.description":
     "Se utiliza para el icono del proyecto cuando no se establece ninguna imagen personalizada.",
   "project.settings.worktree.startup.description": "Se ejecuta una vez después de crear un nuevo espacio de trabajo.",
-  "project.settings.worktree.startup.hint.base": "Utilice $OPENCODE_WORKTREE_BASE para el espacio de trabajo base.",
-  "project.settings.worktree.startup.hint.new": "Utilice $OPENCODE_WORKTREE_PATH para el nuevo espacio de trabajo.",
+  "project.settings.worktree.startup.hint.base": "Utilice $ULVIUM_WORKTREE_BASE para el espacio de trabajo base.",
+  "project.settings.worktree.startup.hint.new": "Utilice $ULVIUM_WORKTREE_PATH para el nuevo espacio de trabajo.",
   "project.settings.extensions.empty.mcps.title": "Aún no hay MCPs",
   "project.settings.extensions.empty.mcps.description": "MCPs disponible para Ulvium aparecerá aquí",
   "project.settings.extensions.empty.plugins.title": "Aún no hay complementos",
@@ -155,7 +155,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} más",
   "settings.about.firstPublished": "Publicado por primera vez en Misuri, EE. UU.",
   "settings.about.firstIllustrated": "Ilustrado por primera vez en Londres, Inglaterra",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, el agente de programación de código abierto",
   "settings.about.trademark": "Ulvium es una marca registrada de Anomaly Innovations, Inc.",
   "settings.about.typeset": "Compuesto con Inter e OpenMono",
@@ -382,7 +382,7 @@ export const dict = {
   "provider.connect.status.waiting": "Esperando autorización",
   "provider.connect.status.failed": "Autorización fallida: {{error}}",
   "provider.connect.apiKey.description":
-    "Introduce tu clave API de {{provider}} para conectar tu cuenta y usar modelos de {{provider}} en OpenCode.",
+    "Introduce tu clave API de {{provider}} para conectar tu cuenta y usar modelos de {{provider}} en Ulvium.",
   "provider.connect.apiKey.label": "Clave API de {{provider}}",
   "provider.connect.apiKey.placeholder": "Clave API",
   "provider.connect.apiKey.required": "La clave API es obligatoria",
@@ -528,7 +528,7 @@ export const dict = {
   "error.chain.responseBody": "Cuerpo de la respuesta:\n{{body}}",
   "error.chain.didYouMean": "¿Quizá quisiste decir {{suggestions}}?",
   "error.chain.modelNotFound": "Modelo no encontrado: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Comprueba los nombres de proveedor/modelo en tu configuración (opencode.json)",
+  "error.chain.checkConfig": "Comprueba los nombres de proveedor/modelo en tu configuración (ulvium.json)",
   "error.chain.mcpFailed": 'El servidor MCP "{{name}}" falló. Nota: Ulvium aún no admite la autenticación MCP.',
   "error.chain.providerAuthFailed": "Autenticación de proveedor fallida ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -630,7 +630,7 @@ export const dict = {
   "settings.general.row.colorScheme.title": "Esquema de color",
   "settings.general.row.colorScheme.description": "Elige si Ulvium sigue el tema del sistema, claro u oscuro",
   "settings.general.row.theme.title": "Tema",
-  "settings.general.row.theme.description": "Personaliza el tema de OpenCode.",
+  "settings.general.row.theme.description": "Personaliza el tema de Ulvium.",
   "settings.general.row.font.title": "Fuente de código",
   "settings.general.row.font.description": "Personaliza la fuente usada en bloques de código",
   "settings.general.row.terminalFont.title": "Fuente del terminal",
@@ -843,7 +843,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP",
   "settings.extensions.tab.skills": "Habilidades",
   "settings.extensions.availableAll": "Disponible para todos los proyectos",
-  "settings.extensions.manageConfig": "Administrar en opencode.json",
+  "settings.extensions.manageConfig": "Administrar en ulvium.json",
   "settings.extensions.addSkills": "Cómo agregar habilidades",
   "project.settings.extensions.description": "Ver extensiones disponibles para este proyecto",
   "project.settings.extensions.tab.lsps": "LSP",
@@ -1150,10 +1150,10 @@ export const dict = {
   "server.connect.link": "Enlace de emparejamiento",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Pega el enlace de emparejamiento completo de opencode pair o de Ajustes → Emparejamiento en el equipo del servidor.",
+    "Pega el enlace de emparejamiento completo de ulvium pair o de Ajustes → Emparejamiento en el equipo del servidor.",
   "server.connect.password.prompt": "¿No tienes enlace de emparejamiento?",
   "server.connect.password.use": "Usar contraseña",
-  "server.connect.password.hint": "Para verla, ejecuta opencode service get password en el equipo del servidor.",
+  "server.connect.password.hint": "Para verla, ejecuta ulvium service get password en el equipo del servidor.",
   "server.connect.link.prompt": "¿Tienes un enlace de emparejamiento?",
   "server.connect.link.use": "Usar enlace de emparejamiento",
   "server.connect.pair.link":
@@ -1161,11 +1161,11 @@ export const dict = {
   "server.connect.scan.failed":
     "Este navegador no pudo leer el código QR. Introduce los datos de conexión manualmente.",
   "server.connect.link.expired":
-    "Este enlace de emparejamiento caducó o ya se usó. Ejecuta opencode pair para obtener uno nuevo.",
+    "Este enlace de emparejamiento caducó o ya se usó. Ejecuta ulvium pair para obtener uno nuevo.",
   "server.connect.link.unreachable":
     "No se pudo acceder a {{url}}. Comprueba que este dispositivo puede acceder al servidor e inténtalo de nuevo.",
   "server.connect.link.legacy":
-    "Este código de emparejamiento es de una versión anterior de OpenCode. Actualiza Ulvium en el servidor y vuelve a ejecutar opencode pair.",
+    "Este código de emparejamiento es de una versión anterior de Ulvium. Actualiza Ulvium en el servidor y vuelve a ejecutar ulvium pair.",
   "server.connect.camera.native":
     "Esta página no puede usar la cámara a través de HTTP. Pega el enlace de emparejamiento arriba.",
   "dialog.server.signedOut":
@@ -1371,7 +1371,7 @@ export const dict = {
   "settings.plugins.part.server": "Servidor",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Los interruptores solo desactivan la interfaz de escritorio de un plugin. Añade "-<id>" a plugins en tu opencode.json global para desactivar su parte de servidor, o "-" seguido del ID de su plugin de TUI a plugins en cli.json para desactivar su parte de TUI.',
+    'Los interruptores solo desactivan la interfaz de escritorio de un plugin. Añade "-<id>" a plugins en tu ulvium.json global para desactivar su parte de servidor, o "-" seguido del ID de su plugin de TUI a plugins en cli.json para desactivar su parte de TUI.',
   "settings.about.copyVersionFailed": "No se pudo copiar la versión",
   "settings.about.notices.title": "Avisos de terceros",
   "settings.about.notices.description": "Ulvium incluye el siguiente software de código abierto.",

@@ -294,7 +294,7 @@ export const dict = {
   "error.chain.responseBody": "တုံ့ပြန်မှုကိုယ်ထည်-\n{{body}}",
   "error.chain.didYouMean": "ဆိုလိုတာက {{suggestions}}",
   "error.chain.modelNotFound": "မော်ဒယ်ကို ရှာမတွေ့ပါ- {{provider}}/{{model}}",
-  "error.chain.checkConfig": "သင်၏ config (opencode.json) ဝန်ဆောင်မှုပေးသူ/မော်ဒယ်အမည်များကို စစ်ဆေးပါ။",
+  "error.chain.checkConfig": "သင်၏ config (ulvium.json) ဝန်ဆောင်မှုပေးသူ/မော်ဒယ်အမည်များကို စစ်ဆေးပါ။",
   "error.chain.mcpFailed":
     'MCP ဆာဗာ "{{name}}" မအောင်မြင်ပါ။ မှတ်ချက်၊ Ulvium သည် MCP စစ်မှန်ကြောင်းအထောက်အထားမခိုင်လုံသေးပါ။',
   "error.chain.providerAuthFailed": "ပံ့ပိုးသူ စစ်မှန်ကြောင်း အထောက်အထား မအောင်မြင်ပါ ({{provider}}): {{message}}",
@@ -413,7 +413,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCPs",
   "settings.extensions.tab.skills": "ကျွမ်းကျင်မှုများ",
   "settings.extensions.availableAll": "ပရောဂျက်အားလုံးတွင် အသုံးပြုနိုင်သည်",
-  "settings.extensions.manageConfig": "opencode.json တွင် စီမံပါ",
+  "settings.extensions.manageConfig": "ulvium.json တွင် စီမံပါ",
   "settings.extensions.addSkills": "ကျွမ်းကျင်မှုများ ထည့်နည်း",
   "project.settings.extensions.description": "ဤပရောဂျက်အတွက် ရနိုင်သော တိုးချဲ့မှုများကို ကြည့်ပါ",
   "project.settings.extensions.tab.lsps": "LSPs",
@@ -682,7 +682,7 @@ export const dict = {
   "settings.about.otherContributor.other": "အခြား {{count}} ခု",
   "settings.about.firstPublished": "အမေရိကန်နိုင်ငံ၊ Missouri တွင် ပထမဆုံးထုတ်ဝေသည်။",
   "settings.about.firstIllustrated": "အင်္ဂလန်နိုင်ငံ လန်ဒန်မြို့မှာ ပထမဆုံး သရုပ်ဖော်ခဲ့ပါတယ်။",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium၊ ပွင့်လင်းရင်းမြစ် ကုဒ်နံပါတ် အေးဂျင့်",
   "settings.about.trademark": "Ulvium သည် Anomaly Innovations, Inc ၏ မှတ်ပုံတင်ထားသော ကုန်အမှတ်တံဆိပ်တစ်ခုဖြစ်သည်။",
   "settings.about.typeset": "Inter နှင့် OpenMono တွင် အမျိုးအစားအစုံ",
@@ -737,7 +737,7 @@ export const dict = {
   "server.connect.address.invalid": "မှန်ကန်သော HTTP သို့မဟုတ် HTTPS server လိပ်စာကို ထည့်ပါ။",
   "server.connect.failed": "ချိတ်ဆက်၍ မရပါ။ Server လိပ်စာနှင့် စကားဝှက်ကို စစ်ဆေးပြီး ပြန်ကြိုးစားပါ။",
   "server.connect.scan": "QR ကုဒ် စကင်",
-  "server.connect.scan.description": "opencode pair မှ ပြသထားသော QR ကုဒ်ကို သင်၏ ကင်မရာဖြင့် ညွှန်ပါ။",
+  "server.connect.scan.description": "ulvium pair မှ ပြသထားသော QR ကုဒ်ကို သင်၏ ကင်မရာဖြင့် ညွှန်ပါ။",
   "server.connect.scan.invalid":
     "ဒါသည် Ulvium အစုံပေါင်းကုဒ်မဟုတ်ပါ။ Ulvium pairing မှ ဖော်ပြထားသောကုဒ်ကို စကင်လုပ်ပါ။",
   "server.connect.camera": "ကင်မရာကို အစုံပေါင်းခြင်း",
@@ -782,8 +782,8 @@ export const dict = {
   "project.settings.icon.description": "အကြံပြု: 128×128px။ ပုံကို အပ်လုပ်ရန် နှိပ်ပါ သို့မဟုတ် ဆွဲထည့်ပါ။",
   "project.settings.color.description": "စိတ်ကြိုက်ပုံမရှိသောအခါ ပရောဂျက် နာ မင်္ငံအတွက် သုံးသည်",
   "project.settings.worktree.startup.description": "အလုပ်သစ်တစ်ခု ဖန်တီးပြီးနောက် တစ်ကြိမ် ဖျတ်လုပ်သည်",
-  "project.settings.worktree.startup.hint.base": "အခြေခံ worktree အတွက် $OPENCODE_WORKTREE_BASE ကို အသုံးပြုပါ။",
-  "project.settings.worktree.startup.hint.new": "အသစ် worktree အတွက် $OPENCODE_WORKTREE_PATH ကို အသုံးပြုပါ။",
+  "project.settings.worktree.startup.hint.base": "အခြေခံ worktree အတွက် $ULVIUM_WORKTREE_BASE ကို အသုံးပြုပါ။",
+  "project.settings.worktree.startup.hint.new": "အသစ် worktree အတွက် $ULVIUM_WORKTREE_PATH ကို အသုံးပြုပါ။",
   "project.settings.extensions.empty.mcps.title": "ထိုအချိန်တွင် MCP မရှိသေးပါ။",
   "project.settings.extensions.empty.mcps.description": "Ulvium အတွက် ရနိုင်သည့် MCP များသည် ဤနေရာတွင် ပြသမည်။",
   "project.settings.extensions.empty.plugins.title": "ထိုအချိန်တွင် plugin မရှိသေးပါ။",
@@ -1070,20 +1070,20 @@ export const dict = {
   "server.connect.link": "Pairing လင့်ခ်",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "opencode pair မှ သို့မဟုတ် ဆာဗာကွန်ပျူတာရှိ ဆက်တင်များ → Pairing မှ pairing လင့်ခ်အပြည့်အစုံကို ကူးထည့်ပါ။",
+    "ulvium pair မှ သို့မဟုတ် ဆာဗာကွန်ပျူတာရှိ ဆက်တင်များ → Pairing မှ pairing လင့်ခ်အပြည့်အစုံကို ကူးထည့်ပါ။",
   "server.connect.password.prompt": "Pairing လင့်ခ် မရှိဘူးလား။",
   "server.connect.password.use": "စကားဝှက် အသုံးပြုရန်",
-  "server.connect.password.hint": "၎င်းကို ကြည့်ရန် ဆာဗာကွန်ပျူတာတွင် opencode service get password ကို လုပ်ဆောင်ပါ။",
+  "server.connect.password.hint": "၎င်းကို ကြည့်ရန် ဆာဗာကွန်ပျူတာတွင် ulvium service get password ကို လုပ်ဆောင်ပါ။",
   "server.connect.link.prompt": "Pairing လင့်ခ် ရှိပါသလား။",
   "server.connect.link.use": "Pairing လင့်ခ် အသုံးပြုရန်",
   "server.connect.pair.link": "Pairing လင့်ခ်နှင့် QR ကုဒ် ရယူရန် ဆာဗာကွန်ပျူတာတွင် ဤအမိန့်ကို လုပ်ဆောင်ပါ။",
   "server.connect.scan.failed": "ဤဘရောက်ဇာသည် QR ကုဒ်ကို ဖတ်၍ မရပါ။ ချိတ်ဆက်မှုအချက်အလက်များကို လက်ဖြင့် ထည့်ပါ။",
   "server.connect.link.expired":
-    "ဤ pairing လင့်ခ် သက်တမ်းကုန်သွားပြီ သို့မဟုတ် အသုံးပြုပြီးဖြစ်သည်။ အသစ်ရရန် opencode pair ကို လုပ်ဆောင်ပါ။",
+    "ဤ pairing လင့်ခ် သက်တမ်းကုန်သွားပြီ သို့မဟုတ် အသုံးပြုပြီးဖြစ်သည်။ အသစ်ရရန် ulvium pair ကို လုပ်ဆောင်ပါ။",
   "server.connect.link.unreachable":
     "{{url}} သို့ မရောက်နိုင်ပါ။ ဤစက်မှ ဆာဗာသို့ ရောက်နိုင်ကြောင်း စစ်ဆေးပြီး ထပ်ကြိုးစားပါ။",
   "server.connect.link.legacy":
-    "ဤ pairing ကုဒ်သည် Ulvium ဗားရှင်းဟောင်းမှ ဖြစ်သည်။ ဆာဗာတွင် Ulvium ကို အပ်ဒိတ်လုပ်ပြီး opencode pair ကို ထပ်မံ လုပ်ဆောင်ပါ။",
+    "ဤ pairing ကုဒ်သည် Ulvium ဗားရှင်းဟောင်းမှ ဖြစ်သည်။ ဆာဗာတွင် Ulvium ကို အပ်ဒိတ်လုပ်ပြီး ulvium pair ကို ထပ်မံ လုပ်ဆောင်ပါ။",
   "server.connect.camera.native":
     "ဤစာမျက်နှာသည် HTTP ပေါ်တွင် ကင်မရာကို အသုံးပြု၍ မရပါ။ အထက်တွင် pairing လင့်ခ်ကို ကူးထည့်ပါ။",
   "dialog.server.signedOut":
@@ -1291,7 +1291,7 @@ export const dict = {
   "settings.plugins.part.server": "ဆာဗာ",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'ခလုတ်များသည် ပလပ်အင်၏ desktop UI ကိုသာ ပိတ်သည်။ ၎င်း၏ ဆာဗာအပိုင်းကို ပိတ်ရန် သင်၏ global opencode.json ရှိ plugins တွင် "-<id>" ကို ထည့်ပါ၊ သို့မဟုတ် ၎င်း၏ TUI အပိုင်းကို ပိတ်ရန် cli.json ရှိ plugins တွင် "-" နှင့် ၎င်း၏ TUI ပလပ်အင် ID ကို ထည့်ပါ။',
+    'ခလုတ်များသည် ပလပ်အင်၏ desktop UI ကိုသာ ပိတ်သည်။ ၎င်း၏ ဆာဗာအပိုင်းကို ပိတ်ရန် သင်၏ global ulvium.json ရှိ plugins တွင် "-<id>" ကို ထည့်ပါ၊ သို့မဟုတ် ၎င်း၏ TUI အပိုင်းကို ပိတ်ရန် cli.json ရှိ plugins တွင် "-" နှင့် ၎င်း၏ TUI ပလပ်အင် ID ကို ထည့်ပါ။',
   "settings.about.copyVersionFailed": "ဗားရှင်းကို ကူးယူ၍ မရပါ",
   "settings.about.notices.title": "ပြင်ပအဖွဲ့ အသိပေးချက်များ",
   "settings.about.notices.description": "Ulvium တွင် အောက်ပါ open source ဆော့ဖ်ဝဲများ ပါဝင်သည်။",

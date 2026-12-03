@@ -298,7 +298,7 @@ export const dict = {
   "error.chain.responseBody": "ལན་འདེབས་ཕུང་པོ།:\n{{body}}",
   "error.chain.didYouMean": "ཁྱོད་ཀྱིས་: {{suggestions}} ཟེར་སླབ་དགོཔ་ཨིན་ན?",
   "error.chain.modelNotFound": "དཔེ་ཚད་འཚོལ་མ་ཐོབ།: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "ཁྱོད་ཀྱི་རིམ་སྒྲིག་ (opencode.json) བྱིན་མི་/དཔེ་ཚད་མིང་ཚུ་ཞིབ་དཔྱད་འབད།",
+  "error.chain.checkConfig": "ཁྱོད་ཀྱི་རིམ་སྒྲིག་ (ulvium.json) བྱིན་མི་/དཔེ་ཚད་མིང་ཚུ་ཞིབ་དཔྱད་འབད།",
   "error.chain.mcpFailed":
     'MCP སར་བར་ "{{name}}" འཐུས་ཤོར་བྱུང་ཡོདཔ། དྲན་འཛིན་ Ulvium གིས་ ད་ལྟོ་ཡང་ MCP བདེན་བཤད་ལུ་རྒྱབ་སྐྱོར་མི་འབད།',
   "error.chain.providerAuthFailed": "བྱིན་མི་བདེན་བཤད་འཐུས་ཤོར་བྱུང་ཡོདཔ།({{provider}}): {{message}}",
@@ -591,7 +591,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCPs",
   "settings.extensions.tab.skills": "རིག་རྩལ་ཚུ།",
   "settings.extensions.availableAll": "ལས་གཞི་ཆ་མཉམ་ལུ་འཐོབ་ཚུགས།",
-  "settings.extensions.manageConfig": "opencode.json ནང་འཛིན་སྐྱོང་འཐབ།",
+  "settings.extensions.manageConfig": "ulvium.json ནང་འཛིན་སྐྱོང་འཐབ།",
   "settings.extensions.addSkills": "རིག་རྩལ་ཚུ་ག་དེ་སྦེ་ཁ་སྐོང་རྐྱབ་ནི་ཨིན་ན།",
   "project.settings.extensions.description": "ལས་གཞི་འདི་ལུ་འཐོབ་ཚུགས་པའི་རྒྱ་བསྐྱེད་ཚུ་བལྟ།",
   "project.settings.extensions.tab.lsps": "LSPs",
@@ -683,7 +683,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} གཞན།",
   "settings.about.firstPublished": "འགོ་དང་པ་ ཡུ་ཨེས་ཨེ་གི་ མི་སོ་རི་ལུ་ དཔར་བསྐྲུན་འབད་ཡོདཔ།",
   "settings.about.firstIllustrated": "འགོ་དང་པ་ ཨིང་ལེནཌ་གི་ ལོན་ཌོན་ལུ་ པར་རིས་བཀོད་ཡོདཔ།",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, ཁ་ཕྱེ་ཡོད་པའི་ཐོན་ཁུངས་གསང་ཡིག་ལས་ཚབ་པ།",
   "settings.about.trademark": "Ulvium འདི་ Anomaly Innovations, Inc གི་ཐོ་བཀོད་ཚོང་རྟགས་ཅིག་ཨིན།",
   "settings.about.typeset": "ཨིན་ཊར་དང་ OpenMono ནང་ཡིག་དཔར་གཞི་སྒྲིག།",
@@ -727,9 +727,9 @@ export const dict = {
   "server.connect.address.invalid": "ནུས་ཅན་ HTTP ཡང་ན་ HTTPS སར་བར་ཁ་བྱང་ཅིག་བཙུགས།",
   "server.connect.failed": "མཐུད་མ་ཚུགས། སར་བར་ཁ་བྱང་དང་ཆོག་ཡིག་ཞིབ་དཔྱད་འབད་ཞིནམ་ལས་ ལོག་སྟེ་འབད་རྩོལ་བསྐྱེད།",
   "server.connect.scan": "QR གསང་གྲངས་པར་བཤུས་",
-  "server.connect.scan.description": "ཁྱོད་རའི་པར་ཆས་འདི་ opencode pair གིས་སྟོན་མི་ QR གསང་ཡིག་ལུ་སྟོན་དགོ།",
+  "server.connect.scan.description": "ཁྱོད་རའི་པར་ཆས་འདི་ ulvium pair གིས་སྟོན་མི་ QR གསང་ཡིག་ལུ་སྟོན་དགོ།",
   "server.connect.scan.invalid":
-    "འདི་ Ulvium ཆ་སྒྲིག་ཨང་རྟགས་ཅིག་མེན། opencode pair གིས་སྟོན་ཡོད་པའི་ཨང་རྟགས་འདི་པར་བཤུས་འབད།",
+    "འདི་ Ulvium ཆ་སྒྲིག་ཨང་རྟགས་ཅིག་མེན། ulvium pair གིས་སྟོན་ཡོད་པའི་ཨང་རྟགས་འདི་པར་བཤུས་འབད།",
   "server.connect.camera": "པར་ཆས་ཆ་སྒྲིག་འབད་དོ།",
   "server.connect.camera.starting": "པར་ཆས་ཁ་ཕྱེ་དོ...",
   "server.connect.mixedContent":
@@ -769,8 +769,8 @@ export const dict = {
   "project.settings.color.description":
     "སྲོལ་སྒྲིག་གཟུགས་བརྙན་གཞི་སྒྲིག་མ་འབད་བའི་སྐབས་ལས་འགུལ་ངོས་དཔར་གྱི་དོན་ལུ་ལག་ལེན་འཐབ་ཡོདཔ་ཨིན།",
   "project.settings.worktree.startup.description": "ལཱ་གི་ཤིང་གསརཔ་གསར་བསྐྲུན་འབད་བའི་ཤུལ་ལས་ཚར་གཅིག་གཡོག་བཀོལཝ་ཨིན།",
-  "project.settings.worktree.startup.hint.base": "གཞི་རྟེན་ལཱ་ཤིང་གི་དོན་ལུ་ $OPENCODE_WORKTREE_BASE ལག་ལེན་འཐབ།",
-  "project.settings.worktree.startup.hint.new": "ལཱ་གི་ཤིང་གསརཔ་གི་དོན་ལུ་ $OPENCODE_WORKTREE_PATH ལག་ལེན་འཐབ།",
+  "project.settings.worktree.startup.hint.base": "གཞི་རྟེན་ལཱ་ཤིང་གི་དོན་ལུ་ $ULVIUM_WORKTREE_BASE ལག་ལེན་འཐབ།",
+  "project.settings.worktree.startup.hint.new": "ལཱ་གི་ཤིང་གསརཔ་གི་དོན་ལུ་ $ULVIUM_WORKTREE_PATH ལག་ལེན་འཐབ།",
   "project.settings.extensions.empty.mcps.title": "ད་ལྟོ་ MCPs མེད།",
   "project.settings.extensions.empty.mcps.description": "MCPs ལུ་ཐོབ་ཚུགས་པའི་ Ulvium འདི་ན་འབྱུངམ་ཨིན།",
   "project.settings.extensions.empty.plugins.title": "ད་ལྟོ་པ་ལག་ཨིནསི་མེད།",
@@ -1083,10 +1083,10 @@ export const dict = {
   "server.connect.link": "ཆ་སྒྲིག་འབྲེལ་མཐུད།",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "opencode pair ལས་ ཡང་ན་ སར་བར་གྱི་གློག་རིག་གུ་ Settings → Pairing ལས་ ཆ་སྒྲིག་འབྲེལ་མཐུད་ཆ་ཚང་འདི་སྦྱར།",
+    "ulvium pair ལས་ ཡང་ན་ སར་བར་གྱི་གློག་རིག་གུ་ Settings → Pairing ལས་ ཆ་སྒྲིག་འབྲེལ་མཐུད་ཆ་ཚང་འདི་སྦྱར།",
   "server.connect.password.prompt": "ཆ་སྒྲིག་འབྲེལ་མཐུད་མེད་ག?",
   "server.connect.password.use": "ཆོག་ཡིག་ལག་ལེན་འཐབ།",
-  "server.connect.password.hint": "དེ་བལྟ་ནིའི་དོན་ལུ་ སར་བར་གྱི་གློག་རིག་གུ་ opencode service get password གཡོག་བཀོལ།",
+  "server.connect.password.hint": "དེ་བལྟ་ནིའི་དོན་ལུ་ སར་བར་གྱི་གློག་རིག་གུ་ ulvium service get password གཡོག་བཀོལ།",
   "server.connect.link.prompt": "ཆ་སྒྲིག་འབྲེལ་མཐུད་ཡོད་ག?",
   "server.connect.link.use": "ཆ་སྒྲིག་འབྲེལ་མཐུད་ལག་ལེན་འཐབ།",
   "server.connect.pair.link":
@@ -1094,11 +1094,11 @@ export const dict = {
   "server.connect.scan.failed":
     "བརའུ་ཟར་འདི་གིས་ QR ཨང་རྟགས་ལྷག་མ་ཚུགས། ཁྱོད་ཀྱི་མཐུད་ལམ་རྒྱས་བཤད་ཚུ་ ལག་ཐོག་ལས་བཙུགས།",
   "server.connect.link.expired":
-    "ཆ་སྒྲིག་འབྲེལ་མཐུད་འདི་ དུས་ཚོད་ཡོལ་ཡོདཔ་ ཡང་ན་ ཧེ་མ་ལས་ལག་ལེན་འཐབ་ཡོདཔ། གསརཔ་ཐོབ་ནིའི་དོན་ལུ་ opencode pair གཡོག་བཀོལ།",
+    "ཆ་སྒྲིག་འབྲེལ་མཐུད་འདི་ དུས་ཚོད་ཡོལ་ཡོདཔ་ ཡང་ན་ ཧེ་མ་ལས་ལག་ལེན་འཐབ་ཡོདཔ། གསརཔ་ཐོབ་ནིའི་དོན་ལུ་ ulvium pair གཡོག་བཀོལ།",
   "server.connect.link.unreachable":
     "{{url}} ལུ་ལྷོད་མ་ཚུགས། ཐབས་འཕྲུལ་འདི་གིས་ སར་བར་ལུ་ལྷོད་ཚུགསཔ་ཨིན་ན་ ཞིབ་དཔྱད་འབད་ཞིནམ་ལས་ ལོག་འབད་རྩོལ་བསྐྱེད།",
   "server.connect.link.legacy":
-    "ཆ་སྒྲིག་ཨང་རྟགས་འདི་ Ulvium གི་ཐོན་རིམ་རྙིངམ་ལས་ཨིན། སར་བར་གུ་ Ulvium དུས་མཐུན་བཟོ་ཞིནམ་ལས་ opencode pair ལོག་གཡོག་བཀོལ།",
+    "ཆ་སྒྲིག་ཨང་རྟགས་འདི་ Ulvium གི་ཐོན་རིམ་རྙིངམ་ལས་ཨིན། སར་བར་གུ་ Ulvium དུས་མཐུན་བཟོ་ཞིནམ་ལས་ ulvium pair ལོག་གཡོག་བཀོལ།",
   "server.connect.camera.native":
     "ཤོག་ལེབ་འདི་གིས་ HTTP གུ་ པར་ཆས་ལག་ལེན་འཐབ་མི་ཚུགས། གོང་གི་ཆ་སྒྲིག་འབྲེལ་མཐུད་འདི་སྦྱར།",
   "dialog.server.signedOut":
@@ -1307,7 +1307,7 @@ export const dict = {
   "settings.plugins.part.server": "སར་བར།",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'སོར་ལྡེ་ཚུ་གིས་ པ་ལག་ཨིན་གྱི་ ཌེཀསི་ཊོཔ་ UI རྐྱངམ་ཅིག་ ཁ་བསྡམསཔ་ཨིན། དེ་གི་སར་བར་ཆ་ཤས་ཁ་བསྡམས་ནིའི་དོན་ལུ་ ཁྱོད་ཀྱི་ སྤྱི་ཁྱབ་ opencode.json ནང་གི་ plugins ལུ་ "-<id>" ཁ་སྐོང་རྐྱབས། ཡང་ན་ དེ་གི་ TUI ཆ་ཤས་ཁ་བསྡམས་ནིའི་དོན་ལུ་ cli.json ནང་གི་ plugins ལུ་ "-" དང་ དེ་གི་ TUI པ་ལག་ཨིན་ ID ཁ་སྐོང་རྐྱབས།',
+    'སོར་ལྡེ་ཚུ་གིས་ པ་ལག་ཨིན་གྱི་ ཌེཀསི་ཊོཔ་ UI རྐྱངམ་ཅིག་ ཁ་བསྡམསཔ་ཨིན། དེ་གི་སར་བར་ཆ་ཤས་ཁ་བསྡམས་ནིའི་དོན་ལུ་ ཁྱོད་ཀྱི་ སྤྱི་ཁྱབ་ ulvium.json ནང་གི་ plugins ལུ་ "-<id>" ཁ་སྐོང་རྐྱབས། ཡང་ན་ དེ་གི་ TUI ཆ་ཤས་ཁ་བསྡམས་ནིའི་དོན་ལུ་ cli.json ནང་གི་ plugins ལུ་ "-" དང་ དེ་གི་ TUI པ་ལག་ཨིན་ ID ཁ་སྐོང་རྐྱབས།',
   "settings.about.copyVersionFailed": "ཐོན་རིམ་འདྲ་བཤུས་འབད་མ་ཚུགས།",
   "settings.about.notices.title": "ཕྱོགས་གསུམ་པའི་བརྡ་དོན་ཚུ།",
   "settings.about.notices.description": "Ulvium ནང་ འོག་གི་ཐོན་ཁུངས་ཁ་ཕྱེ་ཡོད་པའི་མཉེན་ཆས་ཚུ་ཚུདཔ་ཨིན།",

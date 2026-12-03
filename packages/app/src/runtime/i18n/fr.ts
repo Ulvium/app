@@ -24,9 +24,9 @@ export const dict = {
   "server.connect.failed":
     "Impossible de se connecter. Vérifiez l'adresse et le mot de passe du serveur, puis réessayez.",
   "server.connect.scan": "Scanner le code QR",
-  "server.connect.scan.description": "Pointez votre appareil photo vers le code QR affiché par opencode pair.",
+  "server.connect.scan.description": "Pointez votre appareil photo vers le code QR affiché par ulvium pair.",
   "server.connect.scan.invalid":
-    "Il ne s'agit pas d'un code d'appairage OpenCode. Scannez le code affiché par opencode pair.",
+    "Il ne s'agit pas d'un code d'appairage Ulvium. Scannez le code affiché par ulvium pair.",
   "server.connect.camera": "Caméra de couplage",
   "server.connect.camera.starting": "Ouverture de la caméra…",
   "server.connect.mixedContent":
@@ -68,8 +68,8 @@ export const dict = {
   "project.settings.color.description":
     "Utilisé pour l'icône du projet lorsqu'aucune image personnalisée n'est définie",
   "project.settings.worktree.startup.description": "S'exécute une fois après la création d'un nouvel espace de travail",
-  "project.settings.worktree.startup.hint.base": "Utilisez $OPENCODE_WORKTREE_BASE pour l'espace de travail de base.",
-  "project.settings.worktree.startup.hint.new": "Utilisez $OPENCODE_WORKTREE_PATH pour le nouvel espace de travail.",
+  "project.settings.worktree.startup.hint.base": "Utilisez $ULVIUM_WORKTREE_BASE pour l'espace de travail de base.",
+  "project.settings.worktree.startup.hint.new": "Utilisez $ULVIUM_WORKTREE_PATH pour le nouvel espace de travail.",
   "project.settings.extensions.empty.mcps.title": "Pas encore de MCPs",
   "project.settings.extensions.empty.mcps.description": "MCPs disponible pour Ulvium apparaîtra ici",
   "project.settings.extensions.empty.plugins.title": "Pas encore de plugin",
@@ -156,7 +156,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} autres",
   "settings.about.firstPublished": "Publié pour la première fois dans le Missouri, aux États-Unis",
   "settings.about.firstIllustrated": "Illustré pour la première fois à Londres, en Angleterre",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, l’agent de programmation open source",
   "settings.about.trademark": "Ulvium est une marque déposée d’Anomaly Innovations, Inc.",
   "settings.about.typeset": "Composé en Inter et OpenMono",
@@ -374,7 +374,7 @@ export const dict = {
   "provider.connect.status.waiting": "En attente d'autorisation",
   "provider.connect.status.failed": "Échec de l'autorisation : {{error}}",
   "provider.connect.apiKey.description":
-    "Entrez votre clé API {{provider}} pour connecter votre compte et utiliser les modèles {{provider}} dans OpenCode.",
+    "Entrez votre clé API {{provider}} pour connecter votre compte et utiliser les modèles {{provider}} dans Ulvium.",
   "provider.connect.apiKey.label": "Clé API {{provider}}",
   "provider.connect.apiKey.placeholder": "Clé API",
   "provider.connect.apiKey.required": "La clé API est requise",
@@ -502,7 +502,7 @@ export const dict = {
   "error.chain.responseBody": "Corps de la réponse :\n{{body}}",
   "error.chain.didYouMean": "Vouliez-vous dire : {{suggestions}}",
   "error.chain.modelNotFound": "Modèle introuvable : {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Vérifiez les noms de fournisseur et de modèle dans votre configuration (opencode.json)",
+  "error.chain.checkConfig": "Vérifiez les noms de fournisseur et de modèle dans votre configuration (ulvium.json)",
   "error.chain.mcpFailed":
     "Le serveur MCP \"{{name}}\" a échoué. Notez qu'Ulvium ne prend pas encore en charge l'authentification MCP.",
   "error.chain.providerAuthFailed": "Échec de l'authentification du fournisseur ({{provider}}) : {{message}}",
@@ -591,7 +591,7 @@ export const dict = {
   "settings.general.row.colorScheme.title": "Schéma de couleurs",
   "settings.general.row.colorScheme.description": "Choisissez si Ulvium suit le thème système, clair ou sombre",
   "settings.general.row.theme.title": "Thème",
-  "settings.general.row.theme.description": "Personnaliser le thème d'OpenCode.",
+  "settings.general.row.theme.description": "Personnaliser le thème d'Ulvium.",
   "settings.general.row.font.title": "Police de code",
   "settings.general.row.font.description": "Personnaliser la police utilisée dans les blocs de code",
   "settings.general.row.terminalFont.title": "Police du terminal",
@@ -797,7 +797,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP",
   "settings.extensions.tab.skills": "Compétences",
   "settings.extensions.availableAll": "Disponible pour tous les projets",
-  "settings.extensions.manageConfig": "Gérer dans opencode.json",
+  "settings.extensions.manageConfig": "Gérer dans ulvium.json",
   "settings.extensions.addSkills": "Comment ajouter des compétences",
   "project.settings.extensions.description": "Afficher les extensions disponibles pour ce projet",
   "project.settings.extensions.tab.lsps": "LSP",
@@ -1107,11 +1107,11 @@ export const dict = {
   "server.connect.link": "Lien d’appairage",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Collez le lien d’appairage complet fourni par opencode pair, ou depuis Paramètres → Appairage sur l’ordinateur du serveur.",
+    "Collez le lien d’appairage complet fourni par ulvium pair, ou depuis Paramètres → Appairage sur l’ordinateur du serveur.",
   "server.connect.password.prompt": "Pas de lien d’appairage ?",
   "server.connect.password.use": "Utiliser un mot de passe",
   "server.connect.password.hint":
-    "Pour l’afficher, exécutez opencode service get password sur l’ordinateur du serveur.",
+    "Pour l’afficher, exécutez ulvium service get password sur l’ordinateur du serveur.",
   "server.connect.link.prompt": "Vous avez un lien d’appairage ?",
   "server.connect.link.use": "Utiliser un lien d’appairage",
   "server.connect.pair.link":
@@ -1119,11 +1119,11 @@ export const dict = {
   "server.connect.scan.failed":
     "Ce navigateur n’a pas pu lire le code QR. Saisissez manuellement vos informations de connexion.",
   "server.connect.link.expired":
-    "Ce lien d’appairage a expiré ou a déjà été utilisé. Exécutez opencode pair pour en obtenir un nouveau.",
+    "Ce lien d’appairage a expiré ou a déjà été utilisé. Exécutez ulvium pair pour en obtenir un nouveau.",
   "server.connect.link.unreachable":
     "Impossible de joindre {{url}}. Vérifiez que cet appareil peut accéder au serveur, puis réessayez.",
   "server.connect.link.legacy":
-    "Ce code d’appairage provient d’une ancienne version d’OpenCode. Mettez à jour Ulvium sur le serveur, puis exécutez à nouveau opencode pair.",
+    "Ce code d’appairage provient d’une ancienne version d’Ulvium. Mettez à jour Ulvium sur le serveur, puis exécutez à nouveau ulvium pair.",
   "server.connect.camera.native":
     "Cette page ne peut pas utiliser la caméra via HTTP. Collez le lien d’appairage ci-dessus.",
   "dialog.server.signedOut":
@@ -1339,7 +1339,7 @@ export const dict = {
   "settings.plugins.part.server": "Serveur",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Les interrupteurs désactivent uniquement l’interface de bureau d’un plugin. Ajoutez "-<id>" à plugins dans votre opencode.json global pour désactiver sa partie serveur, ou "-" suivi de l’ID de son plugin TUI à plugins dans cli.json pour désactiver sa partie TUI.',
+    'Les interrupteurs désactivent uniquement l’interface de bureau d’un plugin. Ajoutez "-<id>" à plugins dans votre ulvium.json global pour désactiver sa partie serveur, ou "-" suivi de l’ID de son plugin TUI à plugins dans cli.json pour désactiver sa partie TUI.',
   "settings.about.copyVersionFailed": "Échec de la copie de la version",
   "settings.about.notices.title": "Mentions tierces",
   "settings.about.notices.description": "Ulvium inclut les logiciels open source suivants.",

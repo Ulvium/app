@@ -323,7 +323,7 @@ const matchesPlugin = Schema.is(BundleDefinition)
 
 /**
  * Whether a plugin's GUI may take an id. Built-ins win: a plugin cannot take a built-in's id, an id that nests under
- * one or that one nests under (tokens and stored keys resolve by dot-separated prefix), or the `opencode` namespace.
+ * one or that one nests under (tokens and stored keys resolve by dot-separated prefix), or the `ulvium` namespace.
  * Both hosts check it, each against its own built-ins.
  *
  * @param id - The server plugin's id.
@@ -413,7 +413,7 @@ export interface BridgePluginGui {
   readonly revision: string
   /** The bundle's CommonJS code. */
   readonly code: string
-  /** The plugin's options from `opencode.json`, its GUI's `ctx.options`. */
+  /** The plugin's options from `ulvium.json`, its GUI's `ctx.options`. */
   readonly options: PluginOptions
 }
 
@@ -572,7 +572,7 @@ export interface Bridge {
       readonly id: string
       /** Its base URL. */
       readonly url: string
-      /** The HTTP basic password; the user name is always `opencode`. */
+      /** The HTTP basic password; the user name is always `ulvium`. */
       readonly password?: string
     }[],
   ): void

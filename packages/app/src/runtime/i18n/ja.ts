@@ -292,7 +292,7 @@ export const dict = {
   "error.chain.responseBody": "レスポンス本文:\n{{body}}",
   "error.chain.didYouMean": "もしかして: {{suggestions}}",
   "error.chain.modelNotFound": "モデルが見つかりません: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "config (opencode.json) のプロバイダー/モデル名を確認してください",
+  "error.chain.checkConfig": "config (ulvium.json) のプロバイダー/モデル名を確認してください",
   "error.chain.mcpFailed": 'MCPサーバー "{{name}}" が失敗しました。注意: UlviumはまだMCP認証をサポートしていません。',
   "error.chain.providerAuthFailed": "プロバイダー認証に失敗しました ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -686,7 +686,7 @@ export const dict = {
   "settings.about.otherContributor.other": "他{{count}}人",
   "settings.about.firstPublished": "米国ミズーリ州で初公開",
   "settings.about.firstIllustrated": "イングランド、ロンドンで最初のイラスト",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "オープンソースのコーディングエージェントであるUlvium",
   "settings.about.trademark": "UlviumはAnomaly Innovations, Inc.の登録商標です。",
   "settings.about.typeset": "InterおよびOpenMonoのタイプセット",
@@ -739,9 +739,9 @@ export const dict = {
   "server.connect.address.invalid": "有効なHTTPまたはHTTPSサーバーアドレスを入力してください。",
   "server.connect.failed": "接続できませんでした。サーバーアドレスとパスワードを確認して、もう一度お試しください。",
   "server.connect.scan": "QRコードをスキャン",
-  "server.connect.scan.description": "opencode pair に表示されたQRコードにカメラを向けてください。",
+  "server.connect.scan.description": "ulvium pair に表示されたQRコードにカメラを向けてください。",
   "server.connect.scan.invalid":
-    "これはUlviumのペアリングコードではありません。opencode pair に表示されたコードをスキャンしてください。",
+    "これはUlviumのペアリングコードではありません。ulvium pair に表示されたコードをスキャンしてください。",
   "server.connect.camera": "ペアリング用カメラ",
   "server.connect.camera.starting": "カメラを開いています…",
   "server.connect.mixedContent":
@@ -784,8 +784,8 @@ export const dict = {
   "project.settings.icon.description": "推奨: 128×128px。クリックまたはドラッグして画像をアップロード",
   "project.settings.color.description": "カスタム画像が設定されていない場合のプロジェクトアイコンとして使用されます",
   "project.settings.worktree.startup.description": "新しいワークツリー作成後に一度実行されます",
-  "project.settings.worktree.startup.hint.base": "ベースワークツリーには $OPENCODE_WORKTREE_BASE を使用してください。",
-  "project.settings.worktree.startup.hint.new": "新しいワークツリーには $OPENCODE_WORKTREE_PATH を使用してください。",
+  "project.settings.worktree.startup.hint.base": "ベースワークツリーには $ULVIUM_WORKTREE_BASE を使用してください。",
+  "project.settings.worktree.startup.hint.new": "新しいワークツリーには $ULVIUM_WORKTREE_PATH を使用してください。",
   "project.settings.extensions.empty.mcps.title": "まだMCPはありません",
   "project.settings.extensions.empty.mcps.description": "Ulviumで利用可能なMCPはここに表示されます",
   "project.settings.extensions.empty.plugins.title": "まだプラグインはありません",
@@ -1071,22 +1071,22 @@ export const dict = {
   "server.connect.link": "ペアリングリンク",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "opencode pair、またはサーバーのコンピューターの「設定 → ペアリング」で表示されるペアリングリンクを完全な形で貼り付けてください。",
+    "ulvium pair、またはサーバーのコンピューターの「設定 → ペアリング」で表示されるペアリングリンクを完全な形で貼り付けてください。",
   "server.connect.password.prompt": "ペアリングリンクがありませんか？",
   "server.connect.password.use": "パスワードを使用",
   "server.connect.password.hint":
-    "パスワードを確認するには、サーバーのコンピューターで opencode service get password を実行してください。",
+    "パスワードを確認するには、サーバーのコンピューターで ulvium service get password を実行してください。",
   "server.connect.link.prompt": "ペアリングリンクをお持ちですか？",
   "server.connect.link.use": "ペアリングリンクを使用",
   "server.connect.pair.link":
     "サーバーのコンピューターでこのコマンドを実行して、ペアリングリンクとQRコードを取得してください。",
   "server.connect.scan.failed": "このブラウザーではQRコードを読み取れませんでした。接続情報を手動で入力してください。",
   "server.connect.link.expired":
-    "このペアリングリンクは期限切れか、すでに使用されています。opencode pair を実行して新しいリンクを取得してください。",
+    "このペアリングリンクは期限切れか、すでに使用されています。ulvium pair を実行して新しいリンクを取得してください。",
   "server.connect.link.unreachable":
     "{{url}}にアクセスできませんでした。このデバイスからサーバーにアクセスできることを確認して、再試行してください。",
   "server.connect.link.legacy":
-    "このペアリングコードは古いバージョンのUlviumのものです。サーバーのUlviumを更新してから、もう一度 opencode pair を実行してください。",
+    "このペアリングコードは古いバージョンのUlviumのものです。サーバーのUlviumを更新してから、もう一度 ulvium pair を実行してください。",
   "server.connect.camera.native":
     "このページではHTTP経由でカメラを使用できません。上にペアリングリンクを貼り付けてください。",
   "dialog.server.signedOut":
@@ -1292,7 +1292,7 @@ export const dict = {
   "settings.plugins.part.server": "サーバー",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'スイッチでオフになるのはプラグインのデスクトップUIのみです。サーバー部分をオフにするには、グローバルの opencode.json の plugins に "-<id>" を追加します。TUI部分をオフにするには、cli.json の plugins に "-" とそのTUIプラグインのIDを追加します。',
+    'スイッチでオフになるのはプラグインのデスクトップUIのみです。サーバー部分をオフにするには、グローバルの ulvium.json の plugins に "-<id>" を追加します。TUI部分をオフにするには、cli.json の plugins に "-" とそのTUIプラグインのIDを追加します。',
   "settings.about.copyVersionFailed": "バージョンをコピーできませんでした",
   "settings.about.notices.title": "サードパーティに関する通知",
   "settings.about.notices.description": "Ulviumには次のオープンソースソフトウェアが含まれています。",

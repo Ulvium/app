@@ -25,6 +25,8 @@ export function composerProviderName(
 
   if (!provider) return providerID
 
+  // Ulvium is the only provider this app offers, so its name in front of every model says nothing.
+  if (provider.id === "ulvium") return
   if (native(provider)) return
   const all = [...catalog.values()]
   const group = consoleProviderGroup(all)

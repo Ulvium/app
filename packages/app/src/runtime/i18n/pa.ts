@@ -295,7 +295,7 @@ export const dict = {
   "error.chain.responseBody": "جواب دا متن:\n\u2068{{body}}\u2069",
   "error.chain.didYouMean": "کی تہاڈا مطلب سی: \u2068{{suggestions}}\u2069",
   "error.chain.modelNotFound": "ماڈل نئیں لبیا: \u2068{{provider}}\u2069/\u2068{{model}}\u2069",
-  "error.chain.checkConfig": "اپنی کنفگ (opencode.json) وچ پرووائیڈر/ماڈل دے ناں چیک کرو",
+  "error.chain.checkConfig": "اپنی کنفگ (ulvium.json) وچ پرووائیڈر/ماڈل دے ناں چیک کرو",
   "error.chain.mcpFailed":
     'MCP سرور "\u2068{{name}}\u2069" ناکام ہو گیا۔ نوٹ، Ulvium ہلے تک MCP تصدیق دی حمایت نئیں کردا۔',
   "error.chain.providerAuthFailed":
@@ -574,7 +574,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCPs",
   "settings.extensions.tab.skills": "مہارتاں",
   "settings.extensions.availableAll": "سارے پروجیکٹاں لئی دستیاب",
-  "settings.extensions.manageConfig": "opencode.json چ سنبھالو",
+  "settings.extensions.manageConfig": "ulvium.json چ سنبھالو",
   "settings.extensions.addSkills": "مہارتاں شامل کرن دا طریقہ",
   "project.settings.extensions.description": "اس پروجیکٹ لئی دستیاب ایکسٹینشن ویکھو",
   "project.settings.extensions.tab.lsps": "LSPs",
@@ -683,7 +683,7 @@ export const dict = {
   "settings.about.otherContributor.other": "\u2068{{count}}\u2069 ہور",
   "settings.about.firstPublished": "پہلی واری میزوری، امریکہ وچ شائع ہویا",
   "settings.about.firstIllustrated": "پہلی واری لندن، انگلینڈ وچ تصویراں بݨیاں",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium، اوپن سورس کوڈنگ ایجنٹ",
   "settings.about.trademark": "Ulvium، Anomaly Innovations, Inc. دا رجسٹرڈ ٹریڈ مارک اے۔",
   "settings.about.typeset": "Inter تے OpenMono وچ ٹائپ سیٹ",
@@ -783,8 +783,8 @@ export const dict = {
   "project.settings.icon.description": "تجویز کردہ: 128×128px۔ تصویر اپ لوڈ کرنے لئی کلک کرو یا گھسیٹیں۔",
   "project.settings.color.description": "پروجیکٹ آئیکن لئی استعمال کیا جاتا ہے جب کوئی حسب ضرورت تصویر سیٹ نہ ہو۔",
   "project.settings.worktree.startup.description": "نیا ورک ٹری بنانے دے بعد ایک بار چلتا اے۔",
-  "project.settings.worktree.startup.hint.base": "بیس ورک ٹری لئی $OPENCODE_WORKTREE_BASE استعمال کرو۔",
-  "project.settings.worktree.startup.hint.new": "نئے ورک ٹری لئی $OPENCODE_WORKTREE_PATH استعمال کرو۔",
+  "project.settings.worktree.startup.hint.base": "بیس ورک ٹری لئی $ULVIUM_WORKTREE_BASE استعمال کرو۔",
+  "project.settings.worktree.startup.hint.new": "نئے ورک ٹری لئی $ULVIUM_WORKTREE_PATH استعمال کرو۔",
   "project.settings.extensions.empty.mcps.title": "ابھی تک کوئی MCPs نئیں نیں۔",
   "project.settings.extensions.empty.mcps.description": "Ulvium کو دستیاب MCPs یہاں ظاہر ہوں گے۔",
   "project.settings.extensions.empty.plugins.title": "ابھی تک کوئی پلگ ان نئیں اے۔",
@@ -1070,20 +1070,20 @@ export const dict = {
   "server.connect.link": "پیئرنگ لنک",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "opencode pair توں، یا سرور آلے کمپیوٹر تے ترتیبات ← Pairing توں پورا پیئرنگ لنک چپکاؤ۔",
+    "ulvium pair توں، یا سرور آلے کمپیوٹر تے ترتیبات ← Pairing توں پورا پیئرنگ لنک چپکاؤ۔",
   "server.connect.password.prompt": "پیئرنگ لنک نئیں؟",
   "server.connect.password.use": "پاس ورڈ ورتو",
-  "server.connect.password.hint": "ایہنوں ویکھن لئی سرور آلے کمپیوٹر تے opencode service get password چلاؤ۔",
+  "server.connect.password.hint": "ایہنوں ویکھن لئی سرور آلے کمپیوٹر تے ulvium service get password چلاؤ۔",
   "server.connect.link.prompt": "پیئرنگ لنک اے؟",
   "server.connect.link.use": "پیئرنگ لنک ورتو",
   "server.connect.pair.link": "پیئرنگ لنک تے QR کوڈ لین لئی سرور آلے کمپیوٹر تے ایہہ کمانڈ چلاؤ۔",
   "server.connect.scan.failed": "ایہہ براؤزر QR کوڈ نئیں پڑھ سکیا۔ اپنے کنکشن دیاں تفصیلاں ہتھ نال درج کرو۔",
   "server.connect.link.expired":
-    "ایس پیئرنگ لنک دی میعاد مُک گئی اے یا ایہہ پہلاں ای ورتیا جا چکیا اے۔ نواں لین لئی opencode pair چلاؤ۔",
+    "ایس پیئرنگ لنک دی میعاد مُک گئی اے یا ایہہ پہلاں ای ورتیا جا چکیا اے۔ نواں لین لئی ulvium pair چلاؤ۔",
   "server.connect.link.unreachable":
     "⁨{{url}}⁩ تک نئیں اپڑ سکے۔ چیک کرو کہ ایہہ ڈیوائس سرور تک اپڑ سکدی اے، فیر کوشش کرو۔",
   "server.connect.link.legacy":
-    "ایہہ پیئرنگ کوڈ Ulvium دے پرانے ورژن دا اے۔ سرور تے Ulvium اپ ڈیٹ کرو، فیر opencode pair دوبارہ چلاؤ۔",
+    "ایہہ پیئرنگ کوڈ Ulvium دے پرانے ورژن دا اے۔ سرور تے Ulvium اپ ڈیٹ کرو، فیر ulvium pair دوبارہ چلاؤ۔",
   "server.connect.camera.native": "ایہہ صفحہ HTTP تے کیمرہ نئیں ورت سکدا۔ اُتے پیئرنگ لنک چپکاؤ۔",
   "dialog.server.signedOut":
     "ایس سرور لئی تہاڈا سائن ان ہن درست نئیں۔ نواں پیئرنگ لنک چپکاؤ، یا سرور دا پاس ورڈ درج کرو۔",
@@ -1288,7 +1288,7 @@ export const dict = {
   "settings.plugins.part.server": "سرور",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'سوئچ صرف پلگ ان دا ڈیسک ٹاپ UI بند کردے نیں۔ ایہدا سرور حصہ بند کرن لئی اپنی گلوبل opencode.json وچ plugins وچ "-<id>" شامل کرو، یا ایہدا TUI حصہ بند کرن لئی cli.json وچ plugins وچ "-" تے ایہدے TUI پلگ ان دی ID شامل کرو۔',
+    'سوئچ صرف پلگ ان دا ڈیسک ٹاپ UI بند کردے نیں۔ ایہدا سرور حصہ بند کرن لئی اپنی گلوبل ulvium.json وچ plugins وچ "-<id>" شامل کرو، یا ایہدا TUI حصہ بند کرن لئی cli.json وچ plugins وچ "-" تے ایہدے TUI پلگ ان دی ID شامل کرو۔',
   "settings.about.copyVersionFailed": "ورژن کاپی نئیں ہو سکیا",
   "settings.about.notices.title": "تیجے فریق دے نوٹس",
   "settings.about.notices.description": "Ulvium وچ ایہہ اوپن سورس سافٹ ویئر شامل اے۔",

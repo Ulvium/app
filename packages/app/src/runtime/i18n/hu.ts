@@ -288,7 +288,7 @@ export const dict = {
   "error.chain.responseBody": "Válasz törzse:\n{{body}}",
   "error.chain.didYouMean": "Erre gondolt: {{suggestions}}?",
   "error.chain.modelNotFound": "A modell nem található: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Ellenőrizze a konfigurációs (opencode.json) szolgáltató/modell nevét",
+  "error.chain.checkConfig": "Ellenőrizze a konfigurációs (ulvium.json) szolgáltató/modell nevét",
   "error.chain.mcpFailed":
     'A "{{name}}" MCP szerver meghibásodott. Megjegyzés: a Ulvium még nem támogatja a MCP hitelesítést.',
   "error.chain.providerAuthFailed": "A szolgáltató hitelesítése nem sikerült ({{provider}}): {{message}}",
@@ -598,7 +598,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP-k",
   "settings.extensions.tab.skills": "Készségek",
   "settings.extensions.availableAll": "Minden projekt számára elérhető",
-  "settings.extensions.manageConfig": "Kezelés az opencode.json fájlban",
+  "settings.extensions.manageConfig": "Kezelés az ulvium.json fájlban",
   "settings.extensions.addSkills": "Készségek hozzáadása",
   "project.settings.extensions.description": "A projekthez elérhető bővítmények megtekintése",
   "project.settings.extensions.tab.lsps": "LSP-k",
@@ -671,7 +671,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} egyebek",
   "settings.about.firstPublished": "Először az Egyesült Államokban, Missouriban jelent meg",
   "settings.about.firstIllustrated": "Először Londonban, Angliában illusztrálták",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, a nyílt forráskódú kódoló ügynök",
   "settings.about.trademark": "A Ulvium a Anomaly Innovations, Inc. bejegyzett védjegye.",
   "settings.about.typeset": "Betűkészlet Inter és OpenMono nyelven",
@@ -716,8 +716,8 @@ export const dict = {
   "server.connect.address.invalid": "Adjon meg egy érvényes HTTP vagy HTTPS szervercímet.",
   "server.connect.failed": "Nem sikerült csatlakozni. Ellenőrizze a szerver címét és jelszavát, majd próbálja újra.",
   "server.connect.scan": "QR-kód beolvasása",
-  "server.connect.scan.description": "Irányítsa kameráját a opencode pair által mutatott QR kódra.",
-  "server.connect.scan.invalid": "Ez nem egy Ulvium párosítási kód. Olvassa be a opencode pair által mutatott kódot.",
+  "server.connect.scan.description": "Irányítsa kameráját a ulvium pair által mutatott QR kódra.",
+  "server.connect.scan.invalid": "Ez nem egy Ulvium párosítási kód. Olvassa be a ulvium pair által mutatott kódot.",
   "server.connect.camera": "Kamera párosítása",
   "server.connect.camera.starting": "Kamera nyitása…",
   "server.connect.mixedContent":
@@ -758,8 +758,8 @@ export const dict = {
   "project.settings.icon.description": "Javasolt: 128×128 képpont. Kattintson vagy húzza a képet a kép feltöltéséhez.",
   "project.settings.color.description": "A projekt ikonként használatos, ha nincs egyéni kép beállítva",
   "project.settings.worktree.startup.description": "Egyszer lefut egy új munkafa létrehozása után",
-  "project.settings.worktree.startup.hint.base": "Használja a $OPENCODE_WORKTREE_BASE-t az alapmunkafához.",
-  "project.settings.worktree.startup.hint.new": "Használja a $OPENCODE_WORKTREE_PATH-t az új munkafához.",
+  "project.settings.worktree.startup.hint.base": "Használja a $ULVIUM_WORKTREE_BASE-t az alapmunkafához.",
+  "project.settings.worktree.startup.hint.new": "Használja a $ULVIUM_WORKTREE_PATH-t az új munkafához.",
   "project.settings.extensions.empty.mcps.title": "Még nincs MCPs",
   "project.settings.extensions.empty.mcps.description": "A Ulvium számára elérhető MCPs itt jelenik meg",
   "project.settings.extensions.empty.plugins.title": "Még nincsenek bővítmények",
@@ -1062,21 +1062,21 @@ export const dict = {
   "server.connect.link": "Párosítási link",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Illessze be a teljes párosítási linket az opencode pair parancsból, vagy a szerver gépén a Beállítások → Párosítás menüből.",
+    "Illessze be a teljes párosítási linket az ulvium pair parancsból, vagy a szerver gépén a Beállítások → Párosítás menüből.",
   "server.connect.password.prompt": "Nincs párosítási linkje?",
   "server.connect.password.use": "Jelszó használata",
   "server.connect.password.hint":
-    "A megtekintéséhez futtassa az opencode service get password parancsot a szerver gépén.",
+    "A megtekintéséhez futtassa az ulvium service get password parancsot a szerver gépén.",
   "server.connect.link.prompt": "Van párosítási linkje?",
   "server.connect.link.use": "Párosítási link használata",
   "server.connect.pair.link": "Futtassa ezt a parancsot a szerver gépén a párosítási link és QR-kód lekéréséhez.",
   "server.connect.scan.failed": "Ez a böngésző nem tudta beolvasni a QR-kódot. Adja meg kézzel a kapcsolat adatait.",
   "server.connect.link.expired":
-    "Ez a párosítási link lejárt vagy már felhasználták. Új link kéréséhez futtassa az opencode pair parancsot.",
+    "Ez a párosítási link lejárt vagy már felhasználták. Új link kéréséhez futtassa az ulvium pair parancsot.",
   "server.connect.link.unreachable":
     "Nem érhető el: {{url}}. Ellenőrizze, hogy ez az eszköz eléri-e a szervert, majd próbálja újra.",
   "server.connect.link.legacy":
-    "Ez a párosítási kód az Ulvium egy régebbi verziójából származik. Frissítse az Ulvium-ot a szerveren, majd futtassa újra az opencode pair parancsot.",
+    "Ez a párosítási kód az Ulvium egy régebbi verziójából származik. Frissítse az Ulvium-ot a szerveren, majd futtassa újra az ulvium pair parancsot.",
   "server.connect.camera.native":
     "Ez az oldal HTTP-n keresztül nem használhatja a kamerát. Illessze be a párosítási linket fent.",
   "dialog.server.signedOut":
@@ -1284,7 +1284,7 @@ export const dict = {
   "settings.plugins.part.server": "Szerver",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'A kapcsolók csak a beépülő modul asztali felületét kapcsolják ki. A szerverrész kikapcsolásához adja hozzá a "-<id>" bejegyzést a plugins listához a globális opencode.json fájlban, a TUI-rész kikapcsolásához pedig a "-" előtagot és a TUI-beépülő modul azonosítóját a cli.json plugins listájához.',
+    'A kapcsolók csak a beépülő modul asztali felületét kapcsolják ki. A szerverrész kikapcsolásához adja hozzá a "-<id>" bejegyzést a plugins listához a globális ulvium.json fájlban, a TUI-rész kikapcsolásához pedig a "-" előtagot és a TUI-beépülő modul azonosítóját a cli.json plugins listájához.',
   "settings.about.copyVersionFailed": "Nem sikerült másolni a verziót",
   "settings.about.notices.title": "Harmadik féltől származó közlemények",
   "settings.about.notices.description": "Az Ulvium a következő nyílt forráskódú szoftvereket tartalmazza.",

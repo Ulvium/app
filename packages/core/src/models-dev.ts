@@ -880,7 +880,10 @@ export const layer = (options?: Options) =>
       )
 
       const source = options?.url || defaultSource
-      const fetch = options?.fetch ?? true
+      // Ulvium never calls the upstream catalog server: its models come from the built-in config, and the
+      // bundled snapshot covers the rest. Nothing leaves the machine except requests to Ulvium.
+      const fetch = false as boolean
+      void options?.fetch
       const useKV = !options?.file
       const userAgent = App.useragent(app)
       const key = cacheKey(source)

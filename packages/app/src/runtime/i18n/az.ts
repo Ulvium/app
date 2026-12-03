@@ -290,7 +290,7 @@ export const dict = {
   "error.chain.responseBody": "Cavab gövdəsi:\n{{body}}",
   "error.chain.didYouMean": "Bunu nəzərdə tuturdunuz: {{suggestions}}",
   "error.chain.modelNotFound": "Model tapılmadı: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Konfiqurasiyanızdakı (opencode.json) provayder/model adlarını yoxlayın",
+  "error.chain.checkConfig": "Konfiqurasiyanızdakı (ulvium.json) provayder/model adlarını yoxlayın",
   "error.chain.mcpFailed":
     'MCP server "{{name}}" uğursuz oldu. Qeyd: Ulvium hələ MCP autentifikasiyasını dəstəkləmir.',
   "error.chain.providerAuthFailed": "Provayder autentifikasiyası uğursuz oldu ({{provider}}): {{message}}",
@@ -566,7 +566,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP-lər",
   "settings.extensions.tab.skills": "Bacarıqlar",
   "settings.extensions.availableAll": "Bütün layihələr üçün mövcuddur",
-  "settings.extensions.manageConfig": "opencode.json-da idarə edin",
+  "settings.extensions.manageConfig": "ulvium.json-da idarə edin",
   "settings.extensions.addSkills": "Bacarıqları necə əlavə etməli",
   "project.settings.extensions.description": "Bu layihə üçün mövcud genişləndirmələrə baxın",
   "project.settings.extensions.tab.lsps": "LSP-lər",
@@ -678,7 +678,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} digər",
   "settings.about.firstPublished": "İlk dəfə Missuri, ABŞ-da nəşr olunub",
   "settings.about.firstIllustrated": "İlk dəfə London, İngiltərədə illüstrasiya olunub",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, açıq mənbəli kodlaşdırma agenti",
   "settings.about.trademark": "Ulvium, Anomaly Innovations, Inc. şirkətinin qeydiyyatdan keçmiş ticarət nişanıdır.",
   "settings.about.typeset": "Inter və OpenMono şriftləri ilə tərtib olunub",
@@ -730,8 +730,8 @@ export const dict = {
   "server.connect.address.invalid": "Etibarlı HTTP və ya HTTPS server ünvanını daxil edin.",
   "server.connect.failed": "Bağlana bilmədik. Server ünvanını və şifrəni yoxlayın, sonra yenidən cəhd edin.",
   "server.connect.scan": "QR kodu skan edin",
-  "server.connect.scan.description": "Kameranızı opencode pair tərəfindən göstərilən QR koda yönəldin.",
-  "server.connect.scan.invalid": "Bu, Ulvium qoşulma kodu deyil. opencode pair tərəfindən göstərilən kodu skan edin.",
+  "server.connect.scan.description": "Kameranızı ulvium pair tərəfindən göstərilən QR koda yönəldin.",
+  "server.connect.scan.invalid": "Bu, Ulvium qoşulma kodu deyil. ulvium pair tərəfindən göstərilən kodu skan edin.",
   "server.connect.camera": "Kamera cütləşdirilir",
   "server.connect.camera.starting": "Kamera açılır…",
   "server.connect.mixedContent":
@@ -776,8 +776,8 @@ export const dict = {
   "project.settings.icon.description": "Tövsiyə olunur: 128×128px. Şəkil yükləmək üçün klikləyin və ya sürükləyin.",
   "project.settings.color.description": "Özəl şəkil təyin olunmadıqda layihə ikonunda istifadə olunur",
   "project.settings.worktree.startup.description": "Yeni iş ağacı yaradıldıqdan sonra bir dəfə işləyir",
-  "project.settings.worktree.startup.hint.base": "Əsas iş ağacı üçün $OPENCODE_WORKTREE_BASE istifadə edin.",
-  "project.settings.worktree.startup.hint.new": "Yeni iş ağacı üçün $OPENCODE_WORKTREE_PATH istifadə edin.",
+  "project.settings.worktree.startup.hint.base": "Əsas iş ağacı üçün $ULVIUM_WORKTREE_BASE istifadə edin.",
+  "project.settings.worktree.startup.hint.new": "Yeni iş ağacı üçün $ULVIUM_WORKTREE_PATH istifadə edin.",
   "project.settings.extensions.empty.mcps.title": "Hələ MCP yoxdur",
   "project.settings.extensions.empty.mcps.description": "Ulvium üçün mövcud MCP-lər burada görünəcək",
   "project.settings.extensions.empty.plugins.title": "Hələ plagin yoxdur",
@@ -1065,20 +1065,20 @@ export const dict = {
   "server.connect.link": "Cütləşdirmə linki",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "opencode pair əmrindən və ya serverin kompüterində Tənzimləmələr → Cütləşdirmə bölməsindən tam cütləşdirmə linkini yapışdırın.",
+    "ulvium pair əmrindən və ya serverin kompüterində Tənzimləmələr → Cütləşdirmə bölməsindən tam cütləşdirmə linkini yapışdırın.",
   "server.connect.password.prompt": "Cütləşdirmə linki yoxdur?",
   "server.connect.password.use": "Şifrədən istifadə et",
-  "server.connect.password.hint": "Onu görmək üçün serverin kompüterində opencode service get password əmrini işlədin.",
+  "server.connect.password.hint": "Onu görmək üçün serverin kompüterində ulvium service get password əmrini işlədin.",
   "server.connect.link.prompt": "Cütləşdirmə linkiniz var?",
   "server.connect.link.use": "Cütləşdirmə linkindən istifadə et",
   "server.connect.pair.link": "Cütləşdirmə linki və QR kod almaq üçün bu əmri serverin kompüterində işlədin.",
   "server.connect.scan.failed": "Bu brauzer QR kodu oxuya bilmədi. Bağlantı məlumatlarını əl ilə daxil edin.",
   "server.connect.link.expired":
-    "Bu cütləşdirmə linkinin vaxtı bitib və ya artıq istifadə olunub. Yenisini almaq üçün opencode pair işlədin.",
+    "Bu cütləşdirmə linkinin vaxtı bitib və ya artıq istifadə olunub. Yenisini almaq üçün ulvium pair işlədin.",
   "server.connect.link.unreachable":
     "{{url}} ünvanına çatmaq mümkün olmadı. Bu cihazın serverə çata bildiyini yoxlayıb yenidən cəhd edin.",
   "server.connect.link.legacy":
-    "Bu cütləşdirmə kodu Ulvium-un köhnə versiyasındandır. Serverdə Ulvium-u yeniləyin, sonra opencode pair-i yenidən işlədin.",
+    "Bu cütləşdirmə kodu Ulvium-un köhnə versiyasındandır. Serverdə Ulvium-u yeniləyin, sonra ulvium pair-i yenidən işlədin.",
   "server.connect.camera.native":
     "Bu səhifə HTTP üzərindən kameradan istifadə edə bilməz. Cütləşdirmə linkini yuxarıya yapışdırın.",
   "dialog.server.signedOut":
@@ -1286,7 +1286,7 @@ export const dict = {
   "settings.plugins.part.server": "Server",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Açarlar yalnız plaginin masaüstü interfeysini söndürür. Server hissəsini söndürmək üçün qlobal opencode.json faylında plugins-ə "-<id>" əlavə edin, TUI hissəsini söndürmək üçün isə cli.json faylında plugins-ə "-" və onun TUI plagininin ID-sini əlavə edin.',
+    'Açarlar yalnız plaginin masaüstü interfeysini söndürür. Server hissəsini söndürmək üçün qlobal ulvium.json faylında plugins-ə "-<id>" əlavə edin, TUI hissəsini söndürmək üçün isə cli.json faylında plugins-ə "-" və onun TUI plagininin ID-sini əlavə edin.',
   "settings.about.copyVersionFailed": "Versiya kopyalana bilmədi",
   "settings.about.notices.title": "Üçüncü tərəf bildirişləri",
   "settings.about.notices.description": "Ulvium aşağıdakı açıq mənbəli proqram təminatını ehtiva edir.",

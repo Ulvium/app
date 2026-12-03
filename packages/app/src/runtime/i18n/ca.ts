@@ -42,7 +42,7 @@ export const dict = {
   "desktop.menu.supportForum": "Fòrum de suport",
   "desktop.menu.shareFeedback": "Comparteix comentaris",
   "desktop.menu.reportBug": "Informar d'un error",
-  "desktop.menu.ariaLabel": "menú OpenCode.",
+  "desktop.menu.ariaLabel": "menú Ulvium.",
   "desktop.recovery.action.relaunch": "Relançar",
   "desktop.recovery.action.exportLogs": "Exporta registres",
   "desktop.recovery.action.keepWaiting": "Seguiu esperant",
@@ -151,7 +151,7 @@ export const dict = {
   "provider.connect.status.waiting": "Esperant l'autorització",
   "provider.connect.status.failed": "L'autorització ha fallat: {{error}}",
   "provider.connect.apiKey.description":
-    "Introduïu la clau API de {{provider}} per connectar el compte i utilitzar els models de {{provider}} a OpenCode.",
+    "Introduïu la clau API de {{provider}} per connectar el compte i utilitzar els models de {{provider}} a Ulvium.",
   "provider.connect.apiKey.label": "Tecla {{provider}} API.",
   "provider.connect.apiKey.placeholder": "tecla API.",
   "provider.connect.apiKey.required": "La clau API és necessària",
@@ -265,7 +265,7 @@ export const dict = {
   "error.page.action.checkUpdates": "Comproveu si hi ha actualitzacions",
   "error.page.action.updateTo": "Actualitza a {{version}}",
   "error.page.circular": "[Circular]",
-  "error.page.report.prefix": "Informeu aquest error a l'equip OpenCode.",
+  "error.page.report.prefix": "Informeu aquest error a l'equip Ulvium.",
   "error.page.report.discord": "a Discord",
   "error.page.version": "Versió: {{version}}",
   "error.dev.rootNotFound":
@@ -286,7 +286,7 @@ export const dict = {
   "error.chain.responseBody": "Òrgan de resposta:\n{{body}}",
   "error.chain.didYouMean": "Volíeu dir: {{suggestions}}",
   "error.chain.modelNotFound": "No s'ha trobat el model: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Comproveu els noms del vostre proveïdor/model de configuració (opencode.json).",
+  "error.chain.checkConfig": "Comproveu els noms del vostre proveïdor/model de configuració (ulvium.json).",
   "error.chain.mcpFailed":
     'El servidor MCP "{{name}}" ha fallat. Tingueu en compte que Ulvium encara no admet l\'autenticació MCP.',
   "error.chain.providerAuthFailed": "L'autenticació del proveïdor ha fallat ({{provider}}): {{message}}",
@@ -400,7 +400,7 @@ export const dict = {
   "settings.general.row.colorScheme.title": "Esquema de colors",
   "settings.general.row.colorScheme.description": "Trieu si Ulvium segueix el tema del sistema, clar o fosc",
   "settings.general.row.theme.title": "Tema",
-  "settings.general.row.theme.description": "Personalitza la temàtica de OpenCode.",
+  "settings.general.row.theme.description": "Personalitza la temàtica de Ulvium.",
   "settings.general.row.font.title": "Font del codi",
   "settings.general.row.font.description": "Personalitzeu el tipus de lletra utilitzat als blocs de codi",
   "settings.general.row.terminalFont.title": "Tipus de lletra terminal",
@@ -598,7 +598,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP",
   "settings.extensions.tab.skills": "Habilitats",
   "settings.extensions.availableAll": "Disponible per a tots els projectes",
-  "settings.extensions.manageConfig": "Gestiona-ho a opencode.json",
+  "settings.extensions.manageConfig": "Gestiona-ho a ulvium.json",
   "settings.extensions.addSkills": "Com afegir habilitats",
   "project.settings.extensions.description": "Consulteu les extensions disponibles per a aquest projecte",
   "project.settings.extensions.tab.lsps": "LSP",
@@ -680,7 +680,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} altres",
   "settings.about.firstPublished": "Publicat per primera vegada a Missouri, EUA",
   "settings.about.firstIllustrated": "Il·lustrat per primera vegada a Londres, Anglaterra",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, l'agent de codificació de codi obert",
   "settings.about.trademark": "Ulvium és una marca registrada de Anomaly Innovations, Inc.",
   "settings.about.typeset": "Tipografia en Inter i OpenMono",
@@ -729,9 +729,9 @@ export const dict = {
   "server.connect.failed":
     "No s'ha pogut connectar. Comproveu l'adreça i la contrasenya del servidor i torneu-ho a provar.",
   "server.connect.scan": "Escaneja el codi QR",
-  "server.connect.scan.description": "Apunteu la càmera al codi QR que mostra opencode pair.",
+  "server.connect.scan.description": "Apunteu la càmera al codi QR que mostra ulvium pair.",
   "server.connect.scan.invalid":
-    "Aquest no és un codi d'aparellament OpenCode. Escaneja el codi mostrat per opencode pair.",
+    "Aquest no és un codi d'aparellament Ulvium. Escaneja el codi mostrat per ulvium pair.",
   "server.connect.camera": "Càmera d'aparellament",
   "server.connect.camera.starting": "Obertura de la càmera...",
   "server.connect.mixedContent":
@@ -772,8 +772,8 @@ export const dict = {
   "project.settings.color.description":
     "S'utilitza per a la icona del projecte quan no s'ha establert cap imatge personalitzada",
   "project.settings.worktree.startup.description": "S'executa una vegada després de crear un nou arbre de treball",
-  "project.settings.worktree.startup.hint.base": "Utilitzeu $OPENCODE_WORKTREE_BASE per a l'arbre de treball base.",
-  "project.settings.worktree.startup.hint.new": "Utilitzeu $OPENCODE_WORKTREE_PATH per al nou arbre de treball.",
+  "project.settings.worktree.startup.hint.base": "Utilitzeu $ULVIUM_WORKTREE_BASE per a l'arbre de treball base.",
+  "project.settings.worktree.startup.hint.new": "Utilitzeu $ULVIUM_WORKTREE_PATH per al nou arbre de treball.",
   "project.settings.extensions.empty.mcps.title": "Encara no MCPs",
   "project.settings.extensions.empty.mcps.description": "MCPs disponible per a Ulvium apareixerà aquí",
   "project.settings.extensions.empty.plugins.title": "Encara no hi ha connectors",
@@ -1091,10 +1091,10 @@ export const dict = {
   "server.connect.link": "Enllaç d'aparellament",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Enganxeu l'enllaç d'aparellament complet d'opencode pair o de Configuració → Aparellament a l'ordinador del servidor.",
+    "Enganxeu l'enllaç d'aparellament complet d'ulvium pair o de Configuració → Aparellament a l'ordinador del servidor.",
   "server.connect.password.prompt": "No teniu cap enllaç d'aparellament?",
   "server.connect.password.use": "Utilitza una contrasenya",
-  "server.connect.password.hint": "Per veure-la, executeu opencode service get password a l'ordinador del servidor.",
+  "server.connect.password.hint": "Per veure-la, executeu ulvium service get password a l'ordinador del servidor.",
   "server.connect.link.prompt": "Teniu un enllaç d'aparellament?",
   "server.connect.link.use": "Utilitza un enllaç d'aparellament",
   "server.connect.pair.link":
@@ -1102,11 +1102,11 @@ export const dict = {
   "server.connect.scan.failed":
     "Aquest navegador no ha pogut llegir el codi QR. Introduïu els detalls de connexió manualment.",
   "server.connect.link.expired":
-    "Aquest enllaç d'aparellament ha caducat o ja s'ha utilitzat. Executeu opencode pair per obtenir-ne un de nou.",
+    "Aquest enllaç d'aparellament ha caducat o ja s'ha utilitzat. Executeu ulvium pair per obtenir-ne un de nou.",
   "server.connect.link.unreachable":
     "No s'ha pogut accedir a {{url}}. Comproveu que aquest dispositiu pot accedir al servidor i torneu-ho a provar.",
   "server.connect.link.legacy":
-    "Aquest codi d'aparellament és d'una versió antiga d'OpenCode. Actualitzeu Ulvium al servidor i torneu a executar opencode pair.",
+    "Aquest codi d'aparellament és d'una versió antiga d'Ulvium. Actualitzeu Ulvium al servidor i torneu a executar ulvium pair.",
   "server.connect.camera.native":
     "Aquesta pàgina no pot utilitzar la càmera per HTTP. Enganxeu l'enllaç d'aparellament a dalt.",
   "dialog.server.signedOut":
@@ -1312,7 +1312,7 @@ export const dict = {
   "settings.plugins.part.server": "Servidor",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Els interruptors només desactiven la interfície d\'escriptori d\'un connector. Afegiu "-<id>" a plugins al vostre opencode.json global per desactivar-ne la part del servidor, o "-" i l\'ID del seu connector TUI a plugins a cli.json per desactivar-ne la part TUI.',
+    'Els interruptors només desactiven la interfície d\'escriptori d\'un connector. Afegiu "-<id>" a plugins al vostre ulvium.json global per desactivar-ne la part del servidor, o "-" i l\'ID del seu connector TUI a plugins a cli.json per desactivar-ne la part TUI.',
   "settings.about.copyVersionFailed": "No s'ha pogut copiar la versió",
   "settings.about.notices.title": "Avisos de tercers",
   "settings.about.notices.description": "Ulvium inclou el programari de codi obert següent.",

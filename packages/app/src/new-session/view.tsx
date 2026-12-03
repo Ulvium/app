@@ -25,6 +25,7 @@ import type { useNewSessionLocationDialog } from "@/new-session/location/dialog"
 import { useLanguage } from "@/runtime/i18n/language"
 import { useWorkspaceLocation } from "@/workspaces/location"
 import { createProviderTip, ProviderTip } from "@/providers/connect/tip"
+import { SignInNotice } from "@/providers/connect/sign-in-notice"
 import { NEW_SESSION_CONTENT_WIDTH } from "@/new-session/layout"
 import { Persist, persisted } from "@/runtime/persistence/storage"
 import { Persistence } from "@/runtime/persistence/schema"
@@ -111,6 +112,7 @@ export function NewSessionView(props: {
                 <div class="relative z-10">
                   <Composer model={props.composer} />
                 </div>
+                <SignInNotice directory={() => undefined} onDone={props.composer.restoreFocus} />
                 <Show when={props.project.selected()}>
                   {(project) => (
                     <NewSessionLocation

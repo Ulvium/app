@@ -24,8 +24,8 @@ export const dict = {
   "server.connect.failed":
     "Kunne ikke oprette forbindelse. Tjek serveradressen og adgangskoden, og prøv derefter igen.",
   "server.connect.scan": "Scan QR kode",
-  "server.connect.scan.description": "Ret dit kamera mod QR-koden vist af opencode pair.",
-  "server.connect.scan.invalid": "Dette er ikke en Ulvium-parringskode. Scan koden vist af opencode pair.",
+  "server.connect.scan.description": "Ret dit kamera mod QR-koden vist af ulvium pair.",
+  "server.connect.scan.invalid": "Dette er ikke en Ulvium-parringskode. Scan koden vist af ulvium pair.",
   "server.connect.camera": "Parring af kamera",
   "server.connect.camera.starting": "Åbner kamera...",
   "server.connect.mixedContent":
@@ -65,8 +65,8 @@ export const dict = {
   "project.settings.color.description":
     "Bruges til projektikonet, når der ikke er indstillet et brugerdefineret billede",
   "project.settings.worktree.startup.description": "Kører én gang efter oprettelse af et nyt arbejdsområde",
-  "project.settings.worktree.startup.hint.base": "Brug $OPENCODE_WORKTREE_BASE til basisarbejdsområdet.",
-  "project.settings.worktree.startup.hint.new": "Brug $OPENCODE_WORKTREE_PATH til det nye arbejdsområde.",
+  "project.settings.worktree.startup.hint.base": "Brug $ULVIUM_WORKTREE_BASE til basisarbejdsområdet.",
+  "project.settings.worktree.startup.hint.new": "Brug $ULVIUM_WORKTREE_PATH til det nye arbejdsområde.",
   "project.settings.extensions.empty.mcps.title": "Ingen MCPs endnu",
   "project.settings.extensions.empty.mcps.description": "MCPs tilgængelig for Ulvium vises her",
   "project.settings.extensions.empty.plugins.title": "Ingen plugins endnu",
@@ -142,7 +142,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} andre",
   "settings.about.firstPublished": "Først udgivet i Missouri, USA",
   "settings.about.firstIllustrated": "Først illustreret i London, England",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, open source-kodningsagenten",
   "settings.about.trademark": "Ulvium er et registreret varemærke tilhørende Anomaly Innovations, Inc.",
   "settings.about.typeset": "Sat med Inter og OpenMono",
@@ -297,7 +297,7 @@ export const dict = {
   "provider.connect.status.waiting": "Venter på godkendelse",
   "provider.connect.status.failed": "Godkendelse mislykkedes: {{error}}",
   "provider.connect.apiKey.description":
-    "Indtast din API-nøgle til {{provider}} for at forbinde din konto og bruge modeller fra {{provider}} i OpenCode.",
+    "Indtast din API-nøgle til {{provider}} for at forbinde din konto og bruge modeller fra {{provider}} i Ulvium.",
   "provider.connect.apiKey.label": "API-nøgle til {{provider}}",
   "provider.connect.apiKey.placeholder": "API-nøgle",
   "provider.connect.apiKey.required": "API-nøgle er påkrævet",
@@ -442,7 +442,7 @@ export const dict = {
   "error.chain.responseBody": "Svarindhold:\n{{body}}",
   "error.chain.didYouMean": "Mente du: {{suggestions}}",
   "error.chain.modelNotFound": "Model ikke fundet: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Kontrollér udbyder- og modelnavnene i din konfiguration (opencode.json)",
+  "error.chain.checkConfig": "Kontrollér udbyder- og modelnavnene i din konfiguration (ulvium.json)",
   "error.chain.mcpFailed": 'MCP-server "{{name}}" fejlede. Bemærk, Ulvium understøtter ikke MCP-godkendelse endnu.',
   "error.chain.providerAuthFailed": "Udbydergodkendelse mislykkedes ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -821,7 +821,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP'er",
   "settings.extensions.tab.skills": "Færdigheder",
   "settings.extensions.availableAll": "Tilgængelig til alle projekter",
-  "settings.extensions.manageConfig": "Administrer i opencode.json",
+  "settings.extensions.manageConfig": "Administrer i ulvium.json",
   "settings.extensions.addSkills": "Sådan tilføjer du færdigheder",
   "project.settings.extensions.description": "Se tilgængelige udvidelser til dette projekt",
   "project.settings.extensions.tab.lsps": "LSP'er",
@@ -1118,19 +1118,19 @@ export const dict = {
   "server.connect.link": "Parringslink",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Indsæt hele parringslinket fra opencode pair eller fra Indstillinger → Parring på serverens computer.",
+    "Indsæt hele parringslinket fra ulvium pair eller fra Indstillinger → Parring på serverens computer.",
   "server.connect.password.prompt": "Intet parringslink?",
   "server.connect.password.use": "Brug adgangskode",
-  "server.connect.password.hint": "Kør opencode service get password på serverens computer for at se den.",
+  "server.connect.password.hint": "Kør ulvium service get password på serverens computer for at se den.",
   "server.connect.link.prompt": "Har du et parringslink?",
   "server.connect.link.use": "Brug parringslink",
   "server.connect.pair.link": "Kør denne kommando på serverens computer for at få et parringslink og en QR-kode.",
   "server.connect.scan.failed": "Denne browser kunne ikke læse QR-koden. Indtast dine forbindelsesoplysninger manuelt.",
   "server.connect.link.expired":
-    "Dette parringslink er udløbet eller allerede brugt. Kør opencode pair for at få et nyt.",
+    "Dette parringslink er udløbet eller allerede brugt. Kør ulvium pair for at få et nyt.",
   "server.connect.link.unreachable": "Kunne ikke nå {{url}}. Tjek, at denne enhed kan nå serveren, og prøv igen.",
   "server.connect.link.legacy":
-    "Denne parringskode er fra en ældre version af OpenCode. Opdater Ulvium på serveren, og kør derefter opencode pair igen.",
+    "Denne parringskode er fra en ældre version af Ulvium. Opdater Ulvium på serveren, og kør derefter ulvium pair igen.",
   "server.connect.camera.native": "Denne side kan ikke bruge kameraet over HTTP. Indsæt parringslinket ovenfor.",
   "dialog.server.signedOut":
     "Dit login til denne server er ikke længere gyldigt. Indsæt et nyt parringslink, eller indtast serverens adgangskode.",
@@ -1335,7 +1335,7 @@ export const dict = {
   "settings.plugins.part.server": "Server",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Kontakterne slår kun et plugins desktop-UI fra. Tilføj "-<id>" til plugins i din globale opencode.json for at slå dets serverdel fra, eller "-" og dets TUI-plugins ID til plugins i cli.json for at slå dets TUI-del fra.',
+    'Kontakterne slår kun et plugins desktop-UI fra. Tilføj "-<id>" til plugins i din globale ulvium.json for at slå dets serverdel fra, eller "-" og dets TUI-plugins ID til plugins i cli.json for at slå dets TUI-del fra.',
   "settings.about.copyVersionFailed": "Kunne ikke kopiere version",
   "settings.about.notices.title": "Tredjepartsmeddelelser",
   "settings.about.notices.description": "Ulvium indeholder følgende open source-software.",

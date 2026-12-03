@@ -152,7 +152,7 @@ export const dict = {
   "provider.connect.status.waiting": "Αναμονή για εξουσιοδότηση",
   "provider.connect.status.failed": "Η εξουσιοδότηση απέτυχε: {{error}}",
   "provider.connect.apiKey.description":
-    "Εισαγάγετε το κλειδί {{provider}} API για να συνδέσετε τον λογαριασμό σας και χρησιμοποιήστε μοντέλα {{provider}} στο OpenCode.",
+    "Εισαγάγετε το κλειδί {{provider}} API για να συνδέσετε τον λογαριασμό σας και χρησιμοποιήστε μοντέλα {{provider}} στο Ulvium.",
   "provider.connect.apiKey.label": "{{provider}} API κλειδί",
   "provider.connect.apiKey.placeholder": "API κλειδί",
   "provider.connect.apiKey.required": "API απαιτείται κλειδί",
@@ -288,7 +288,7 @@ export const dict = {
   "error.chain.responseBody": "Σώμα απόκρισης:\n{{body}}",
   "error.chain.didYouMean": "Μήπως εννοείτε: {{suggestions}}",
   "error.chain.modelNotFound": "Το μοντέλο δεν βρέθηκε: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Ελέγξτε τη διαμόρφωση (opencode.json) ονόματα παρόχου/μοντέλων",
+  "error.chain.checkConfig": "Ελέγξτε τη διαμόρφωση (ulvium.json) ονόματα παρόχου/μοντέλων",
   "error.chain.mcpFailed":
     'MCP διακομιστής "{{name}}" απέτυχε. Σημείωση, το Ulvium δεν υποστηρίζει ακόμη έλεγχο ταυτότητας MCP.',
   "error.chain.providerAuthFailed": "Ο έλεγχος ταυτότητας παρόχου απέτυχε ({{provider}}): {{message}}",
@@ -404,7 +404,7 @@ export const dict = {
   "settings.general.row.colorScheme.description":
     "Επιλέξτε εάν το Ulvium ακολουθεί το σύστημα, το ανοιχτό ή το σκοτεινό θέμα",
   "settings.general.row.theme.title": "Θέμα",
-  "settings.general.row.theme.description": "Προσαρμογή του τρόπου με τον οποίο έχει θέμα το OpenCode.",
+  "settings.general.row.theme.description": "Προσαρμογή του τρόπου με τον οποίο έχει θέμα το Ulvium.",
   "settings.general.row.font.title": "Γραμματοσειρά κώδικα",
   "settings.general.row.font.description": "Προσαρμογή της γραμματοσειράς που χρησιμοποιείται στα μπλοκ κώδικα",
   "settings.general.row.terminalFont.title": "Τερματική γραμματοσειρά",
@@ -600,7 +600,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP",
   "settings.extensions.tab.skills": "Δεξιότητες",
   "settings.extensions.availableAll": "Διαθέσιμο σε όλα τα έργα",
-  "settings.extensions.manageConfig": "Διαχείριση στο opencode.json",
+  "settings.extensions.manageConfig": "Διαχείριση στο ulvium.json",
   "settings.extensions.addSkills": "Πώς να προσθέσετε δεξιότητες",
   "project.settings.extensions.description": "Προβολή επεκτάσεων που είναι διαθέσιμες σε αυτό το έργο",
   "project.settings.extensions.tab.lsps": "LSP",
@@ -681,7 +681,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} άλλοι",
   "settings.about.firstPublished": "Πρωτοδημοσιεύτηκε στο Μιζούρι των Η.Π.Α",
   "settings.about.firstIllustrated": "Εικονογραφήθηκε για πρώτη φορά στο Λονδίνο της Αγγλίας",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, ο παράγοντας κωδικοποίησης ανοιχτού κώδικα",
   "settings.about.trademark": "Το Ulvium είναι σήμα κατατεθέν της Anomaly Innovations, Inc.",
   "settings.about.typeset": "Δακτυλογράφηση σε Inter και OpenMono",
@@ -727,9 +727,9 @@ export const dict = {
   "server.connect.failed":
     "Δεν ήταν δυνατή η σύνδεση. Ελέγξτε τη διεύθυνση του διακομιστή και τον κωδικό πρόσβασης και, στη συνέχεια, δοκιμάστε ξανά.",
   "server.connect.scan": "Σάρωση κωδικού QR",
-  "server.connect.scan.description": "Στρέψτε την κάμερά σας στον κωδικό QR που εμφανίζεται από το opencode pair.",
+  "server.connect.scan.description": "Στρέψτε την κάμερά σας στον κωδικό QR που εμφανίζεται από το ulvium pair.",
   "server.connect.scan.invalid":
-    "Αυτός δεν είναι κωδικός σύζευξης OpenCode. Σαρώστε τον κωδικό που εμφανίζεται από το opencode pair.",
+    "Αυτός δεν είναι κωδικός σύζευξης Ulvium. Σαρώστε τον κωδικό που εμφανίζεται από το ulvium pair.",
   "server.connect.camera": "Κάμερα ζευγοποίησης",
   "server.connect.camera.starting": "Άνοιγμα κάμερας…",
   "server.connect.mixedContent":
@@ -772,8 +772,8 @@ export const dict = {
     "Χρησιμοποιείται για το εικονίδιο του έργου όταν δεν έχει οριστεί προσαρμοσμένη εικόνα",
   "project.settings.worktree.startup.description": "Εκτελείται μία φορά μετά τη δημιουργία ενός νέου δέντρου εργασίας",
   "project.settings.worktree.startup.hint.base":
-    "Χρησιμοποιήστε το $OPENCODE_WORKTREE_BASE για το βασικό δέντρο εργασίας.",
-  "project.settings.worktree.startup.hint.new": "Χρησιμοποιήστε το $OPENCODE_WORKTREE_PATH για το νέο δέντρο εργασίας.",
+    "Χρησιμοποιήστε το $ULVIUM_WORKTREE_BASE για το βασικό δέντρο εργασίας.",
+  "project.settings.worktree.startup.hint.new": "Χρησιμοποιήστε το $ULVIUM_WORKTREE_PATH για το νέο δέντρο εργασίας.",
   "project.settings.extensions.empty.mcps.title": "Όχι MCPs ακόμα",
   "project.settings.extensions.empty.mcps.description": "Το MCPs διαθέσιμο στο Ulvium θα εμφανιστεί εδώ",
   "project.settings.extensions.empty.plugins.title": "Δεν υπάρχουν πρόσθετα ακόμα",
@@ -911,7 +911,7 @@ export const dict = {
   "palette.group.settings": "Ρυθμίσεις",
   "palette.session.location": "{{project}} · {{server}}",
   "dialog.provider.title": "Ενσωματώσεις",
-  "dialog.provider.description": "Συνδέστε υπηρεσίες ώστε να μπορεί να τις χρησιμοποιεί το OpenCode.",
+  "dialog.provider.description": "Συνδέστε υπηρεσίες ώστε να μπορεί να τις χρησιμοποιεί το Ulvium.",
   "dialog.provider.group.services": "Υπηρεσίες",
   "dialog.provider.environmentOnly": "Μόνο από το περιβάλλον",
   "dialog.provider.signInRequired": "Απαιτείται σύνδεση →",
@@ -1087,11 +1087,11 @@ export const dict = {
   "server.connect.link": "Σύνδεσμος ζευγοποίησης",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Επικολλήστε ολόκληρο τον σύνδεσμο ζευγοποίησης από το opencode pair ή από Ρυθμίσεις → Ζευγοποίηση στον υπολογιστή του διακομιστή.",
+    "Επικολλήστε ολόκληρο τον σύνδεσμο ζευγοποίησης από το ulvium pair ή από Ρυθμίσεις → Ζευγοποίηση στον υπολογιστή του διακομιστή.",
   "server.connect.password.prompt": "Δεν έχετε σύνδεσμο ζευγοποίησης;",
   "server.connect.password.use": "Χρήση κωδικού πρόσβασης",
   "server.connect.password.hint":
-    "Για να τον δείτε, εκτελέστε opencode service get password στον υπολογιστή του διακομιστή.",
+    "Για να τον δείτε, εκτελέστε ulvium service get password στον υπολογιστή του διακομιστή.",
   "server.connect.link.prompt": "Έχετε σύνδεσμο ζευγοποίησης;",
   "server.connect.link.use": "Χρήση συνδέσμου ζευγοποίησης",
   "server.connect.pair.link":
@@ -1099,11 +1099,11 @@ export const dict = {
   "server.connect.scan.failed":
     "Αυτό το πρόγραμμα περιήγησης δεν μπόρεσε να διαβάσει τον κωδικό QR. Εισαγάγετε τα στοιχεία σύνδεσης χειροκίνητα.",
   "server.connect.link.expired":
-    "Αυτός ο σύνδεσμος ζευγοποίησης έληξε ή έχει ήδη χρησιμοποιηθεί. Εκτελέστε opencode pair για να λάβετε νέο.",
+    "Αυτός ο σύνδεσμος ζευγοποίησης έληξε ή έχει ήδη χρησιμοποιηθεί. Εκτελέστε ulvium pair για να λάβετε νέο.",
   "server.connect.link.unreachable":
     "Δεν ήταν δυνατή η πρόσβαση στο {{url}}. Βεβαιωθείτε ότι αυτή η συσκευή μπορεί να φτάσει στον διακομιστή και δοκιμάστε ξανά.",
   "server.connect.link.legacy":
-    "Αυτός ο κωδικός ζευγοποίησης είναι από παλαιότερη έκδοση του OpenCode. Ενημερώστε το Ulvium στον διακομιστή και εκτελέστε ξανά opencode pair.",
+    "Αυτός ο κωδικός ζευγοποίησης είναι από παλαιότερη έκδοση του Ulvium. Ενημερώστε το Ulvium στον διακομιστή και εκτελέστε ξανά ulvium pair.",
   "server.connect.camera.native":
     "Αυτή η σελίδα δεν μπορεί να χρησιμοποιήσει την κάμερα μέσω HTTP. Επικολλήστε τον σύνδεσμο ζευγοποίησης παραπάνω.",
   "dialog.server.signedOut":
@@ -1310,7 +1310,7 @@ export const dict = {
   "settings.plugins.part.server": "Διακομιστής",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Οι διακόπτες απενεργοποιούν μόνο το περιβάλλον επιφάνειας εργασίας ενός πρόσθετου. Προσθέστε "-<id>" στα plugins του καθολικού opencode.json για να απενεργοποιήσετε το τμήμα διακομιστή του, ή "-" και το ID του πρόσθετου TUI του στα plugins του cli.json για να απενεργοποιήσετε το τμήμα TUI του.',
+    'Οι διακόπτες απενεργοποιούν μόνο το περιβάλλον επιφάνειας εργασίας ενός πρόσθετου. Προσθέστε "-<id>" στα plugins του καθολικού ulvium.json για να απενεργοποιήσετε το τμήμα διακομιστή του, ή "-" και το ID του πρόσθετου TUI του στα plugins του cli.json για να απενεργοποιήσετε το τμήμα TUI του.',
   "settings.about.copyVersionFailed": "Αποτυχία αντιγραφής έκδοσης",
   "settings.about.notices.title": "Σημειώσεις τρίτων",
   "settings.about.notices.description": "Το Ulvium περιλαμβάνει το ακόλουθο λογισμικό ανοιχτού κώδικα.",

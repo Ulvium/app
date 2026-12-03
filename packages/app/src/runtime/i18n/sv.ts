@@ -23,8 +23,8 @@ export const dict = {
   "server.connect.address.invalid": "Ange en giltig HTTP- eller HTTPS-serveradress.",
   "server.connect.failed": "Kunde inte ansluta. Kontrollera serveradressen och lösenordet och försök sedan igen.",
   "server.connect.scan": "Skanna QR-koden",
-  "server.connect.scan.description": "Rikta kameran mot QR-koden som visas av opencode pair.",
-  "server.connect.scan.invalid": "Detta är inte en Ulvium parningskod. Skanna koden som visas av opencode pair.",
+  "server.connect.scan.description": "Rikta kameran mot QR-koden som visas av ulvium pair.",
+  "server.connect.scan.invalid": "Detta är inte en Ulvium parningskod. Skanna koden som visas av ulvium pair.",
   "server.connect.camera": "Para ihop kamera",
   "server.connect.camera.starting": "Öppnar kameran...",
   "server.connect.mixedContent":
@@ -64,8 +64,8 @@ export const dict = {
   "project.settings.icon.description": "Rekommenderad: 128×128px. Klicka eller dra för att ladda upp en bild.",
   "project.settings.color.description": "Används för projektikonen när ingen anpassad bild är inställd",
   "project.settings.worktree.startup.description": "Körs en gång efter att ett nytt arbetsyta skapats",
-  "project.settings.worktree.startup.hint.base": "Använd $OPENCODE_WORKTREE_BASE för basarbetsytan.",
-  "project.settings.worktree.startup.hint.new": "Använd $OPENCODE_WORKTREE_PATH för det nya arbetsytan.",
+  "project.settings.worktree.startup.hint.base": "Använd $ULVIUM_WORKTREE_BASE för basarbetsytan.",
+  "project.settings.worktree.startup.hint.new": "Använd $ULVIUM_WORKTREE_PATH för det nya arbetsytan.",
   "project.settings.extensions.empty.mcps.title": "Ingen MCPs än",
   "project.settings.extensions.empty.mcps.description": "MCPs tillgänglig för Ulvium kommer att visas här",
   "project.settings.extensions.empty.plugins.title": "Inga plugins än",
@@ -144,7 +144,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} andra",
   "settings.about.firstPublished": "Först publicerad i Missouri, USA",
   "settings.about.firstIllustrated": "Först illustrerad i London, England",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, kodningsagenten med öppen källkod",
   "settings.about.trademark": "Ulvium är ett registrerat varumärke som tillhör Anomaly Innovations, Inc.",
   "settings.about.typeset": "Satt med Inter och OpenMono",
@@ -351,7 +351,7 @@ export const dict = {
   "provider.connect.status.waiting": "Väntar på auktorisering",
   "provider.connect.status.failed": "Auktorisering misslyckades: {{error}}",
   "provider.connect.apiKey.description":
-    "Ange din {{provider}}-API-nyckel för att ansluta ditt konto och använda {{provider}}-modeller i OpenCode.",
+    "Ange din {{provider}}-API-nyckel för att ansluta ditt konto och använda {{provider}}-modeller i Ulvium.",
   "provider.connect.apiKey.label": "{{provider}}-API-nyckel",
   "provider.connect.apiKey.placeholder": "API-nyckel",
   "provider.connect.apiKey.required": "API-nyckel krävs",
@@ -488,7 +488,7 @@ export const dict = {
   "error.chain.responseBody": "Svarstext:\n{{body}}",
   "error.chain.didYouMean": "Menade du: {{suggestions}}",
   "error.chain.modelNotFound": "Modellen hittades inte: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Kontrollera leverantörs- och modellnamnen i konfigurationen (opencode.json)",
+  "error.chain.checkConfig": "Kontrollera leverantörs- och modellnamnen i konfigurationen (ulvium.json)",
   "error.chain.mcpFailed": 'MCP-servern "{{name}}" misslyckades. Obs, Ulvium stöder inte MCP-autentisering ännu.',
   "error.chain.providerAuthFailed": "Leverantörsautentisering misslyckades ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -763,7 +763,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP:er",
   "settings.extensions.tab.skills": "Färdigheter",
   "settings.extensions.availableAll": "Tillgänglig för alla projekt",
-  "settings.extensions.manageConfig": "Hantera i opencode.json",
+  "settings.extensions.manageConfig": "Hantera i ulvium.json",
   "settings.extensions.addSkills": "Hur man lägger till färdigheter",
   "project.settings.extensions.description": "Visa tillägg som är tillgängliga för detta projekt",
   "project.settings.extensions.tab.lsps": "LSP:er",
@@ -1064,21 +1064,21 @@ export const dict = {
   "server.connect.link": "Parningslänk",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Klistra in hela parningslänken från opencode pair, eller från Inställningar → Parning på serverns dator.",
+    "Klistra in hela parningslänken från ulvium pair, eller från Inställningar → Parning på serverns dator.",
   "server.connect.password.prompt": "Ingen parningslänk?",
   "server.connect.password.use": "Använd lösenord",
-  "server.connect.password.hint": "Kör opencode service get password på serverns dator för att se det.",
+  "server.connect.password.hint": "Kör ulvium service get password på serverns dator för att se det.",
   "server.connect.link.prompt": "Har du en parningslänk?",
   "server.connect.link.use": "Använd parningslänk",
   "server.connect.pair.link": "Kör det här kommandot på serverns dator för att få en parningslänk och QR-kod.",
   "server.connect.scan.failed":
     "Den här webbläsaren kunde inte läsa QR-koden. Ange dina anslutningsuppgifter manuellt.",
   "server.connect.link.expired":
-    "Den här parningslänken har gått ut eller har redan använts. Kör opencode pair för att få en ny.",
+    "Den här parningslänken har gått ut eller har redan använts. Kör ulvium pair för att få en ny.",
   "server.connect.link.unreachable":
     "Det gick inte att nå {{url}}. Kontrollera att den här enheten når servern och försök sedan igen.",
   "server.connect.link.legacy":
-    "Den här parningskoden kommer från en äldre version av OpenCode. Uppdatera Ulvium på servern och kör sedan opencode pair igen.",
+    "Den här parningskoden kommer från en äldre version av Ulvium. Uppdatera Ulvium på servern och kör sedan ulvium pair igen.",
   "server.connect.camera.native": "Den här sidan kan inte använda kameran över HTTP. Klistra in parningslänken ovan.",
   "dialog.server.signedOut":
     "Din inloggning för den här servern är inte längre giltig. Klistra in en ny parningslänk eller ange serverns lösenord.",
@@ -1284,7 +1284,7 @@ export const dict = {
   "settings.plugins.part.server": "Server",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Reglagen stänger bara av ett plugins skrivbordsgränssnitt. Lägg till "-<id>" i plugins i din globala opencode.json för att stänga av serverdelen, eller "-" följt av TUI-pluginets ID i plugins i cli.json för att stänga av TUI-delen.',
+    'Reglagen stänger bara av ett plugins skrivbordsgränssnitt. Lägg till "-<id>" i plugins i din globala ulvium.json för att stänga av serverdelen, eller "-" följt av TUI-pluginets ID i plugins i cli.json för att stänga av TUI-delen.',
   "settings.about.copyVersionFailed": "Det gick inte att kopiera versionen",
   "settings.about.notices.title": "Meddelanden från tredje part",
   "settings.about.notices.description": "Ulvium innehåller följande programvara med öppen källkod.",

@@ -168,7 +168,7 @@ export const dict = {
   "provider.connect.status.waiting": "Menunggu otorisasi",
   "provider.connect.status.failed": "Otorisasi gagal: {{error}}",
   "provider.connect.apiKey.description":
-    "Masukkan kunci API {{provider}} untuk menghubungkan akun Anda dan gunakan model {{provider}} di OpenCode.",
+    "Masukkan kunci API {{provider}} untuk menghubungkan akun Anda dan gunakan model {{provider}} di Ulvium.",
   "provider.connect.apiKey.label": "Kunci API {{provider}}",
   "provider.connect.apiKey.placeholder": "Kunci API",
   "provider.connect.apiKey.required": "Kunci API diperlukan",
@@ -332,7 +332,7 @@ export const dict = {
   "error.chain.responseBody": "Isi respons:\n{{body}}",
   "error.chain.didYouMean": "Maksud Anda: {{suggestions}}",
   "error.chain.modelNotFound": "Model tidak ditemukan: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Periksa nama penyedia/model di konfigurasi Anda (opencode.json)",
+  "error.chain.checkConfig": "Periksa nama penyedia/model di konfigurasi Anda (ulvium.json)",
   "error.chain.mcpFailed": 'Server MCP "{{name}}" gagal. Catatan: Ulvium belum mendukung autentikasi MCP.',
   "error.chain.providerAuthFailed": "Autentikasi penyedia gagal ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -464,7 +464,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP",
   "settings.extensions.tab.skills": "Keahlian",
   "settings.extensions.availableAll": "Tersedia untuk semua proyek",
-  "settings.extensions.manageConfig": "Kelola di opencode.json",
+  "settings.extensions.manageConfig": "Kelola di ulvium.json",
   "settings.extensions.addSkills": "Cara menambahkan keahlian",
 
   "project.settings.extensions.description": "Lihat ekstensi yang tersedia untuk proyek ini",
@@ -487,7 +487,7 @@ export const dict = {
   "settings.general.row.colorScheme.title": "Skema warna",
   "settings.general.row.colorScheme.description": "Pilih apakah Ulvium mengikuti tema sistem, terang, atau gelap",
   "settings.general.row.theme.title": "Tema",
-  "settings.general.row.theme.description": "Sesuaikan tema OpenCode.",
+  "settings.general.row.theme.description": "Sesuaikan tema Ulvium.",
   "settings.general.row.font.title": "Font kode",
   "settings.general.row.font.description": "Sesuaikan font yang digunakan di blok kode",
   "settings.general.row.terminalFont.title": "Font terminal",
@@ -740,7 +740,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} lainnya",
   "settings.about.firstPublished": "Pertama kali diterbitkan di Missouri, AS",
   "settings.about.firstIllustrated": "Pertama kali diilustrasikan di London, Inggris",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, agen pengkodean sumber terbuka",
   "settings.about.trademark": "Ulvium adalah merek dagang terdaftar dari Anomaly Innovations, Inc.",
   "settings.about.typeset": "Pengesetan di Inter dan OpenMono",
@@ -792,8 +792,8 @@ export const dict = {
   "server.connect.address.invalid": "Masukkan alamat server HTTP atau HTTPS yang valid.",
   "server.connect.failed": "Tidak dapat terhubung. Periksa alamat server dan kata sandi, lalu coba lagi.",
   "server.connect.scan": "Pindai kode QR",
-  "server.connect.scan.description": "Arahkan kamera Anda ke kode QR yang ditampilkan oleh opencode pair.",
-  "server.connect.scan.invalid": "Ini bukan kode pemasangan OpenCode. Pindai kode yang ditampilkan oleh opencode pair.",
+  "server.connect.scan.description": "Arahkan kamera Anda ke kode QR yang ditampilkan oleh ulvium pair.",
+  "server.connect.scan.invalid": "Ini bukan kode pemasangan Ulvium. Pindai kode yang ditampilkan oleh ulvium pair.",
   "server.connect.camera": "Kamera pemasangan",
   "server.connect.camera.starting": "Membuka kamera…",
   "server.connect.mixedContent":
@@ -837,8 +837,8 @@ export const dict = {
   "project.settings.icon.description": "Disarankan: 128×128px. Klik atau seret untuk mengunggah gambar.",
   "project.settings.color.description": "Digunakan untuk ikon proyek saat tidak ada gambar khusus yang disetel",
   "project.settings.worktree.startup.description": "Dijalankan sekali setelah membuat worktree baru",
-  "project.settings.worktree.startup.hint.base": "Gunakan $OPENCODE_WORKTREE_BASE untuk worktree dasar.",
-  "project.settings.worktree.startup.hint.new": "Gunakan $OPENCODE_WORKTREE_PATH untuk worktree baru.",
+  "project.settings.worktree.startup.hint.base": "Gunakan $ULVIUM_WORKTREE_BASE untuk worktree dasar.",
+  "project.settings.worktree.startup.hint.new": "Gunakan $ULVIUM_WORKTREE_PATH untuk worktree baru.",
   "project.settings.extensions.empty.mcps.title": "Belum ada MCP",
   "project.settings.extensions.empty.mcps.description": "MCP yang tersedia untuk Ulvium akan muncul di sini",
   "project.settings.extensions.empty.plugins.title": "Belum ada plugin",
@@ -1126,21 +1126,21 @@ export const dict = {
   "server.connect.link": "Tautan pemasangan",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Tempel tautan pemasangan lengkap dari opencode pair, atau dari Pengaturan → Pemasangan di komputer server.",
+    "Tempel tautan pemasangan lengkap dari ulvium pair, atau dari Pengaturan → Pemasangan di komputer server.",
   "server.connect.password.prompt": "Tidak punya tautan pemasangan?",
   "server.connect.password.use": "Gunakan kata sandi",
-  "server.connect.password.hint": "Untuk melihatnya, jalankan opencode service get password di komputer server.",
+  "server.connect.password.hint": "Untuk melihatnya, jalankan ulvium service get password di komputer server.",
   "server.connect.link.prompt": "Punya tautan pemasangan?",
   "server.connect.link.use": "Gunakan tautan pemasangan",
   "server.connect.pair.link":
     "Jalankan perintah ini di komputer server untuk mendapatkan tautan pemasangan dan kode QR.",
   "server.connect.scan.failed": "Peramban ini tidak dapat membaca kode QR. Masukkan detail koneksi Anda secara manual.",
   "server.connect.link.expired":
-    "Tautan pemasangan ini kedaluwarsa atau sudah digunakan. Jalankan opencode pair untuk mendapatkan yang baru.",
+    "Tautan pemasangan ini kedaluwarsa atau sudah digunakan. Jalankan ulvium pair untuk mendapatkan yang baru.",
   "server.connect.link.unreachable":
     "Tidak dapat menjangkau {{url}}. Pastikan perangkat ini dapat menjangkau server, lalu coba lagi.",
   "server.connect.link.legacy":
-    "Kode pemasangan ini berasal dari versi Ulvium yang lebih lama. Perbarui Ulvium di server, lalu jalankan opencode pair lagi.",
+    "Kode pemasangan ini berasal dari versi Ulvium yang lebih lama. Perbarui Ulvium di server, lalu jalankan ulvium pair lagi.",
   "server.connect.camera.native":
     "Halaman ini tidak dapat menggunakan kamera melalui HTTP. Tempel tautan pemasangan di atas.",
   "dialog.server.signedOut":
@@ -1346,7 +1346,7 @@ export const dict = {
   "settings.plugins.part.server": "Server",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Sakelar hanya menonaktifkan UI desktop plugin. Tambahkan "-<id>" ke plugins di opencode.json global Anda untuk menonaktifkan bagian servernya, atau "-" beserta ID plugin TUI-nya ke plugins di cli.json untuk menonaktifkan bagian TUI-nya.',
+    'Sakelar hanya menonaktifkan UI desktop plugin. Tambahkan "-<id>" ke plugins di ulvium.json global Anda untuk menonaktifkan bagian servernya, atau "-" beserta ID plugin TUI-nya ke plugins di cli.json untuk menonaktifkan bagian TUI-nya.',
   "settings.about.copyVersionFailed": "Gagal menyalin versi",
   "settings.about.notices.title": "Pemberitahuan pihak ketiga",
   "settings.about.notices.description": "Ulvium menyertakan perangkat lunak sumber terbuka berikut.",

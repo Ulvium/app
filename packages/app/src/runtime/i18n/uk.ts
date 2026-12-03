@@ -185,7 +185,7 @@ export const dict = {
   "provider.connect.status.waiting": "Очікування авторизації",
   "provider.connect.status.failed": "Авторизація не вдалася: {{error}}",
   "provider.connect.apiKey.description":
-    "Введіть ключ API {{provider}}, щоб підключити обліковий запис і використовувати моделі {{provider}} у OpenCode.",
+    "Введіть ключ API {{provider}}, щоб підключити обліковий запис і використовувати моделі {{provider}} у Ulvium.",
   "provider.connect.apiKey.label": "Ключ API {{provider}}",
   "provider.connect.apiKey.placeholder": "Ключ API",
   "provider.connect.apiKey.required": "Ключ API обов'язковий",
@@ -342,7 +342,7 @@ export const dict = {
   "error.chain.responseBody": "Тіло відповіді:\n{{body}}",
   "error.chain.didYouMean": "Можливо, ви мали на увазі: {{suggestions}}",
   "error.chain.modelNotFound": "Модель не знайдено: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Перевірте назви провайдерів/моделей у конфігурації (opencode.json)",
+  "error.chain.checkConfig": "Перевірте назви провайдерів/моделей у конфігурації (ulvium.json)",
   "error.chain.mcpFailed":
     'Сервер MCP "{{name}}" не працює. Зверніть увагу, Ulvium ще не підтримує автентифікацію MCP.',
   "error.chain.providerAuthFailed": "Автентифікація провайдера не вдалася ({{provider}}): {{message}}",
@@ -472,7 +472,7 @@ export const dict = {
   "settings.general.row.colorScheme.title": "Кольорова схема",
   "settings.general.row.colorScheme.description": "Виберіть, чи Ulvium використовує системну, світлу або темну тему",
   "settings.general.row.theme.title": "Тема",
-  "settings.general.row.theme.description": "Налаштуйте тему OpenCode.",
+  "settings.general.row.theme.description": "Налаштуйте тему Ulvium.",
   "settings.general.row.font.title": "Шрифт коду",
   "settings.general.row.font.description": "Налаштуйте шрифт, який використовується в блоках коду",
   "settings.general.row.terminalFont.title": "Шрифт термінала",
@@ -645,7 +645,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP",
   "settings.extensions.tab.skills": "Навички",
   "settings.extensions.availableAll": "Доступно для всіх проєктів",
-  "settings.extensions.manageConfig": "Керуйте в opencode.json",
+  "settings.extensions.manageConfig": "Керуйте в ulvium.json",
   "settings.extensions.addSkills": "Як додати навички",
   "project.settings.extensions.description": "Переглянути розширення, доступні для цього проєкту",
   "project.settings.extensions.tab.lsps": "LSP",
@@ -753,7 +753,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} іншого",
   "settings.about.firstPublished": "Уперше видано в Міссурі, США",
   "settings.about.firstIllustrated": "Уперше проілюстровано в Лондоні, Англія",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, агент кодування з відкритим кодом",
   "settings.about.trademark": "Ulvium є зареєстрованою торговою маркою Anomaly Innovations, Inc.",
   "settings.about.typeset": "Набрано шрифтами Inter та OpenMono",
@@ -806,8 +806,8 @@ export const dict = {
   "server.connect.address.invalid": "Введіть дійсну адресу сервера HTTP або HTTPS.",
   "server.connect.failed": "Не вдалося підключитися. Перевірте адресу сервера та пароль, потім повторіть спробу.",
   "server.connect.scan": "Сканувати QR-код",
-  "server.connect.scan.description": "Наведіть камеру на QR-код, показаний opencode pair.",
-  "server.connect.scan.invalid": "Це не код підключення OpenCode. Відскануйте код, показаний opencode pair.",
+  "server.connect.scan.description": "Наведіть камеру на QR-код, показаний ulvium pair.",
+  "server.connect.scan.invalid": "Це не код підключення Ulvium. Відскануйте код, показаний ulvium pair.",
   "server.connect.camera": "Камера для сполучення",
   "server.connect.camera.starting": "Відкриваємо камеру…",
   "server.connect.mixedContent":
@@ -852,8 +852,8 @@ export const dict = {
     "Рекомендовано: 128×128px. Клацніть або перетягніть для завантаження зображення.",
   "project.settings.color.description": "Використовується для іконки проєкту, коли не встановлено власне зображення",
   "project.settings.worktree.startup.description": "Виконується один раз після створення нового робочого дерева",
-  "project.settings.worktree.startup.hint.base": "Використовуйте $OPENCODE_WORKTREE_BASE для базового робочого дерева.",
-  "project.settings.worktree.startup.hint.new": "Використовуйте $OPENCODE_WORKTREE_PATH для нового робочого дерева.",
+  "project.settings.worktree.startup.hint.base": "Використовуйте $ULVIUM_WORKTREE_BASE для базового робочого дерева.",
+  "project.settings.worktree.startup.hint.new": "Використовуйте $ULVIUM_WORKTREE_PATH для нового робочого дерева.",
   "project.settings.extensions.empty.mcps.title": "Поки немає MCP",
   "project.settings.extensions.empty.mcps.description": "MCP, доступні для Ulvium, з’являться тут",
   "project.settings.extensions.empty.plugins.title": "Поки немає плагінів",
@@ -1146,21 +1146,21 @@ export const dict = {
   "server.connect.link": "Посилання для сполучення",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Вставте повне посилання для сполучення з opencode pair або з «Налаштування → Сполучення» на комп’ютері сервера.",
+    "Вставте повне посилання для сполучення з ulvium pair або з «Налаштування → Сполучення» на комп’ютері сервера.",
   "server.connect.password.prompt": "Немає посилання для сполучення?",
   "server.connect.password.use": "Використати пароль",
-  "server.connect.password.hint": "Щоб побачити його, виконайте opencode service get password на комп’ютері сервера.",
+  "server.connect.password.hint": "Щоб побачити його, виконайте ulvium service get password на комп’ютері сервера.",
   "server.connect.link.prompt": "Маєте посилання для сполучення?",
   "server.connect.link.use": "Використати посилання для сполучення",
   "server.connect.pair.link":
     "Виконайте цю команду на комп’ютері сервера, щоб отримати посилання для сполучення та QR-код.",
   "server.connect.scan.failed": "Цей браузер не зміг прочитати QR-код. Введіть дані підключення вручну.",
   "server.connect.link.expired":
-    "Термін дії цього посилання для сполучення минув або його вже використано. Виконайте opencode pair, щоб отримати нове.",
+    "Термін дії цього посилання для сполучення минув або його вже використано. Виконайте ulvium pair, щоб отримати нове.",
   "server.connect.link.unreachable":
     "Не вдалося зв’язатися з {{url}}. Переконайтеся, що цей пристрій має доступ до сервера, і спробуйте ще раз.",
   "server.connect.link.legacy":
-    "Цей код сполучення зі старішої версії OpenCode. Оновіть Ulvium на сервері, потім знову виконайте opencode pair.",
+    "Цей код сполучення зі старішої версії Ulvium. Оновіть Ulvium на сервері, потім знову виконайте ulvium pair.",
   "server.connect.camera.native":
     "Ця сторінка не може використовувати камеру через HTTP. Вставте посилання для сполучення вище.",
   "dialog.server.signedOut":
@@ -1383,7 +1383,7 @@ export const dict = {
   "settings.plugins.part.server": "Сервер",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Перемикачі вимикають лише інтерфейс плагіна в настільному застосунку. Щоб вимкнути його серверну частину, додайте "-<id>" до plugins у глобальному opencode.json, а щоб вимкнути частину TUI — додайте "-" та ID його TUI-плагіна до plugins у cli.json.',
+    'Перемикачі вимикають лише інтерфейс плагіна в настільному застосунку. Щоб вимкнути його серверну частину, додайте "-<id>" до plugins у глобальному ulvium.json, а щоб вимкнути частину TUI — додайте "-" та ID його TUI-плагіна до plugins у cli.json.',
   "settings.about.copyVersionFailed": "Не вдалося скопіювати версію",
   "settings.about.notices.title": "Ліцензії сторонніх компонентів",
   "settings.about.notices.description": "Ulvium містить таке програмне забезпечення з відкритим кодом.",

@@ -285,7 +285,7 @@ export const dict = {
   "error.chain.responseBody": "პასუხის სხეული:\n{{body}}",
   "error.chain.didYouMean": "იგულისხმეთ: {{suggestions}}",
   "error.chain.modelNotFound": "მოდელი ვერ მოიძებნა: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "შეამოწმეთ თქვენი კონფიგურაცია (opencode.json) პროვაიდერის/მოდელების სახელები",
+  "error.chain.checkConfig": "შეამოწმეთ თქვენი კონფიგურაცია (ulvium.json) პროვაიდერის/მოდელების სახელები",
   "error.chain.mcpFailed":
     'MCP სერვერი "{{name}}" ვერ მოხერხდა. შენიშვნა, Ulvium ჯერ არ უჭერს მხარს MCP ავთენტიფიკაციას.',
   "error.chain.providerAuthFailed": "პროვაიდერის ავთენტიფიკაცია ვერ მოხერხდა ({{provider}}): {{message}}",
@@ -559,7 +559,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP-ები",
   "settings.extensions.tab.skills": "უნარები",
   "settings.extensions.availableAll": "ხელმისაწვდომია ყველა პროექტისთვის",
-  "settings.extensions.manageConfig": "მართეთ opencode.json-ში",
+  "settings.extensions.manageConfig": "მართეთ ulvium.json-ში",
   "settings.extensions.addSkills": "როგორ დავამატოთ უნარები",
   "project.settings.extensions.description": "იხილეთ ამ პროექტისთვის ხელმისაწვდომი გაფართოებები",
   "project.settings.extensions.tab.lsps": "LSP-ები",
@@ -671,7 +671,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} სხვა",
   "settings.about.firstPublished": "პირველად გამოქვეყნდა მისურიში, აშშ",
   "settings.about.firstIllustrated": "პირველად ილუსტრირდა ლონდონში, ინგლისი",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, ღია კოდის მქონე კოდირების აგენტი",
   "settings.about.trademark": "Ulvium არის Anomaly Innovations, Inc.-ის რეგისტრირებული სავაჭრო ნიშანი.",
   "settings.about.typeset": "აწყობილია Inter და OpenMono შრიფტებით",
@@ -723,9 +723,9 @@ export const dict = {
   "server.connect.address.invalid": "შეიყვანეთ ვალიდური HTTP ან HTTPS სერვერის მისამართი.",
   "server.connect.failed": "ვერ მოხერხდა დაკავშირება. შეამოწმეთ სერვერის მისამართი და პაროლი, შემდეგ კვლავ სცადეთ.",
   "server.connect.scan": "სკანირება QR კოდით",
-  "server.connect.scan.description": "მიმართეთ კამერა opencode pair-ის მიერ ნაჩვენებ QR კოდზე.",
+  "server.connect.scan.description": "მიმართეთ კამერა ulvium pair-ის მიერ ნაჩვენებ QR კოდზე.",
   "server.connect.scan.invalid":
-    "ეს Ulvium-ის დაწყვილების კოდი არ არის. დაასკანირეთ opencode pair-ის მიერ ნაჩვენები კოდი.",
+    "ეს Ulvium-ის დაწყვილების კოდი არ არის. დაასკანირეთ ulvium pair-ის მიერ ნაჩვენები კოდი.",
   "server.connect.camera": "კამერასთან წყვილობა",
   "server.connect.camera.starting": "კამერის გახსნა…",
   "server.connect.mixedContent":
@@ -771,8 +771,8 @@ export const dict = {
   "project.settings.color.description":
     "გამოიყენება პროექტის იკონისთვის, როდესაც არ არის მითითებული პერსონალური სურათი",
   "project.settings.worktree.startup.description": "चलता ერთჯერადად ახალი სამუშაო ნიშის შექმნის შემდეგ",
-  "project.settings.worktree.startup.hint.base": "გამოიყენეთ $OPENCODE_WORKTREE_BASE ბაზური სამუშაო ნიშისთვის.",
-  "project.settings.worktree.startup.hint.new": "გამოიყენეთ $OPENCODE_WORKTREE_PATH ახალი სამუშაო ნიშისთვის.",
+  "project.settings.worktree.startup.hint.base": "გამოიყენეთ $ULVIUM_WORKTREE_BASE ბაზური სამუშაო ნიშისთვის.",
+  "project.settings.worktree.startup.hint.new": "გამოიყენეთ $ULVIUM_WORKTREE_PATH ახალი სამუშაო ნიშისთვის.",
   "project.settings.extensions.empty.mcps.title": "ჯერ არ არსებობს MCPs",
   "project.settings.extensions.empty.mcps.description": "MCPs, რომლებიც ხელმისაწვდომია Ulvium-ისთვის, გამოჩნდება აქ",
   "project.settings.extensions.empty.plugins.title": "ჯერ არ არის პლაგინები",
@@ -1064,20 +1064,20 @@ export const dict = {
   "server.connect.link": "დაწყვილების ბმული",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "ჩასვით სრული დაწყვილების ბმული opencode pair-იდან ან სერვერის კომპიუტერზე პარამეტრები → დაწყვილებიდან.",
+    "ჩასვით სრული დაწყვილების ბმული ulvium pair-იდან ან სერვერის კომპიუტერზე პარამეტრები → დაწყვილებიდან.",
   "server.connect.password.prompt": "არ გაქვთ დაწყვილების ბმული?",
   "server.connect.password.use": "პაროლის გამოყენება",
-  "server.connect.password.hint": "მის სანახავად სერვერის კომპიუტერზე გაუშვით opencode service get password.",
+  "server.connect.password.hint": "მის სანახავად სერვერის კომპიუტერზე გაუშვით ulvium service get password.",
   "server.connect.link.prompt": "გაქვთ დაწყვილების ბმული?",
   "server.connect.link.use": "დაწყვილების ბმულის გამოყენება",
   "server.connect.pair.link": "დაწყვილების ბმულისა და QR კოდის მისაღებად გაუშვით ეს ბრძანება სერვერის კომპიუტერზე.",
   "server.connect.scan.failed": "ამ ბრაუზერმა QR კოდი ვერ წაიკითხა. შეიყვანეთ კავშირის დეტალები ხელით.",
   "server.connect.link.expired":
-    "ამ დაწყვილების ბმულს ვადა გაუვიდა ან უკვე გამოყენებულია. ახლის მისაღებად გაუშვით opencode pair.",
+    "ამ დაწყვილების ბმულს ვადა გაუვიდა ან უკვე გამოყენებულია. ახლის მისაღებად გაუშვით ulvium pair.",
   "server.connect.link.unreachable":
     "{{url}}-თან დაკავშირება ვერ მოხერხდა. შეამოწმეთ, აქვს თუ არა ამ მოწყობილობას სერვერთან წვდომა, და სცადეთ ხელახლა.",
   "server.connect.link.legacy":
-    "ეს დაწყვილების კოდი Ulvium-ის ძველი ვერსიიდანაა. განაახლეთ Ulvium სერვერზე, შემდეგ ხელახლა გაუშვით opencode pair.",
+    "ეს დაწყვილების კოდი Ulvium-ის ძველი ვერსიიდანაა. განაახლეთ Ulvium სერვერზე, შემდეგ ხელახლა გაუშვით ulvium pair.",
   "server.connect.camera.native": "ეს გვერდი HTTP-ით კამერას ვერ გამოიყენებს. ჩასვით დაწყვილების ბმული ზემოთ.",
   "dialog.server.signedOut":
     "ამ სერვერზე თქვენი შესვლა აღარ მოქმედებს. ჩასვით ახალი დაწყვილების ბმული ან შეიყვანეთ სერვერის პაროლი.",
@@ -1282,7 +1282,7 @@ export const dict = {
   "settings.plugins.part.server": "სერვერი",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'გადამრთველები მხოლოდ დანამატის დესკტოპის ინტერფეისს გამორთავს. მისი სერვერული ნაწილის გამოსართავად დაამატეთ "-<id>" plugins-ში თქვენს გლობალურ opencode.json-ში, ხოლო TUI ნაწილის გამოსართავად დაამატეთ "-" და მისი TUI დანამატის ID plugins-ში cli.json-ში.',
+    'გადამრთველები მხოლოდ დანამატის დესკტოპის ინტერფეისს გამორთავს. მისი სერვერული ნაწილის გამოსართავად დაამატეთ "-<id>" plugins-ში თქვენს გლობალურ ulvium.json-ში, ხოლო TUI ნაწილის გამოსართავად დაამატეთ "-" და მისი TUI დანამატის ID plugins-ში cli.json-ში.',
   "settings.about.copyVersionFailed": "ვერსიის კოპირება ვერ მოხერხდა",
   "settings.about.notices.title": "მესამე მხარის შეტყობინებები",
   "settings.about.notices.description": "Ulvium შეიცავს შემდეგ ღია კოდის პროგრამულ უზრუნველყოფას.",

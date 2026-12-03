@@ -234,7 +234,7 @@ const layer = Layer.effect(
 
     // Covers linked worktrees (gitdir file + commondir), HEAD and the ref it points at,
     // loose/packed/reftable refs, repository/worktree/global/XDG/system config, and the
-    // cached `opencode` project id, so external `git init`, a first commit or `git remote`
+    // cached `ulvium` project id, so external `git init`, a first commit or `git remote`
     // edits change the stamp.
     const fingerprint = Effect.fn("Git.repo.fingerprint")(function* (dotGit: AbsolutePath) {
       const dot = yield* fs.stat(dotGit).pipe(Effect.orElseSucceed(() => undefined))

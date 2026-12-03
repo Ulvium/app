@@ -286,7 +286,7 @@ export const dict = {
   "error.chain.responseBody": "Jogap beriji organ:\n{{body}}",
   "error.chain.didYouMean": "Diýjek bolduňmy: {{suggestions}}",
   "error.chain.modelNotFound": "Model tapylmady: {{provider}} / {{model}}",
-  "error.chain.checkConfig": "Konfigurasiýaňyzy (opencode.json) üpjün edijiniň / model atlaryny barlaň",
+  "error.chain.checkConfig": "Konfigurasiýaňyzy (ulvium.json) üpjün edijiniň / model atlaryny barlaň",
   "error.chain.mcpFailed": 'MCP serweri "{{name}}" şowsuz. Üns beriň, Ulvium entek MCP tassyklamasyny goldamaýar.',
   "error.chain.providerAuthFailed": "Prowaýderiň tassyklamasy şowsuz ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -559,7 +559,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP-ler",
   "settings.extensions.tab.skills": "Başarnyklar",
   "settings.extensions.availableAll": "Ähli taslamalar üçin elýeterli",
-  "settings.extensions.manageConfig": "opencode.json-da dolandyryň",
+  "settings.extensions.manageConfig": "ulvium.json-da dolandyryň",
   "settings.extensions.addSkills": "Başarnyklary nädip goşmaly",
   "project.settings.extensions.description": "Bu taslama üçin elýeterli giňeltmeleri görüň",
   "project.settings.extensions.tab.lsps": "LSP-ler",
@@ -670,7 +670,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} başga",
   "settings.about.firstPublished": "Ilkinji gezek Missuri, ABŞ-da neşir edildi",
   "settings.about.firstIllustrated": "Ilkinji gezek London, Angliýada suratlandyryldy",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, açyk çeşmeli kodlaşdyrma agenti",
   "settings.about.trademark": "Ulvium Anomaly Innovations, Inc. kompaniýasynyň bellige alnan söwda nyşanydyr.",
   "settings.about.typeset": "Inter we OpenMono bilen düzüldi",
@@ -723,8 +723,8 @@ export const dict = {
   "server.connect.address.invalid": "Dogry HTTP ýa-da HTTPS serwer salgysyny giriziň.",
   "server.connect.failed": "Birikip bilmedim Serweriň salgysyny we parolyny barlaň, soňra gaýtadan synanyşyň.",
   "server.connect.scan": "QR koduny skanirläň",
-  "server.connect.scan.description": "Kamerany opencode pair görkezýän QR koda gönükdiriň.",
-  "server.connect.scan.invalid": "Bu Ulvium jübütleme kody däl. opencode pair görkezýän kody skanirläň.",
+  "server.connect.scan.description": "Kamerany ulvium pair görkezýän QR koda gönükdiriň.",
+  "server.connect.scan.invalid": "Bu Ulvium jübütleme kody däl. ulvium pair görkezýän kody skanirläň.",
   "server.connect.camera": "Jübüt kamera",
   "server.connect.camera.starting": "Kamerany açmak…",
   "server.connect.mixedContent":
@@ -767,8 +767,8 @@ export const dict = {
   "project.settings.icon.description": "Maslahat berilýär: 128 × 128px. Surat ýüklemek üçin basyň ýa-da süýräň.",
   "project.settings.color.description": "Ýörite surat bellenmedik bolsa, taslamanyň nyşany üçin ulanylýar",
   "project.settings.worktree.startup.description": "Täze iş agajy döredilenden soň bir gezek işleýär",
-  "project.settings.worktree.startup.hint.base": "Esasy iş agajy üçin $OPENCODE_WORKTREE_BASE ulanyň.",
-  "project.settings.worktree.startup.hint.new": "Täze iş agajy üçin $OPENCODE_WORKTREE_PATH ulanyň.",
+  "project.settings.worktree.startup.hint.base": "Esasy iş agajy üçin $ULVIUM_WORKTREE_BASE ulanyň.",
+  "project.settings.worktree.startup.hint.new": "Täze iş agajy üçin $ULVIUM_WORKTREE_PATH ulanyň.",
   "project.settings.extensions.empty.mcps.title": "Entek MCP ýok",
   "project.settings.extensions.empty.mcps.description": "Ulvium üçin elýeterli MCP-ler şu ýerde peýda bolar",
   "project.settings.extensions.empty.plugins.title": "Entek plugin ýok",
@@ -1054,21 +1054,21 @@ export const dict = {
   "server.connect.link": "Jübütleme baglanyşygy",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "opencode pair-dan ýa-da serwer kompýuterindäki Sazlamalar → Jübütleme bölüminden doly jübütleme baglanyşygyny ýelmäň.",
+    "ulvium pair-dan ýa-da serwer kompýuterindäki Sazlamalar → Jübütleme bölüminden doly jübütleme baglanyşygyny ýelmäň.",
   "server.connect.password.prompt": "Jübütleme baglanyşygy ýokmy?",
   "server.connect.password.use": "Paroly ulanyň",
-  "server.connect.password.hint": "Ony görmek üçin serwer kompýuterinde opencode service get password işlediň.",
+  "server.connect.password.hint": "Ony görmek üçin serwer kompýuterinde ulvium service get password işlediň.",
   "server.connect.link.prompt": "Jübütleme baglanyşygyňyz barmy?",
   "server.connect.link.use": "Jübütleme baglanyşygyny ulanyň",
   "server.connect.pair.link":
     "Jübütleme baglanyşygyny we QR koduny almak üçin bu buýrugy serwer kompýuterinde işlediň.",
   "server.connect.scan.failed": "Bu brauzer QR koduny okap bilmedi. Birikme maglumatlaryňyzy el bilen giriziň.",
   "server.connect.link.expired":
-    "Bu jübütleme baglanyşygynyň möhleti geçdi ýa-da eýýäm ulanyldy. Täzesini almak üçin opencode pair işlediň.",
+    "Bu jübütleme baglanyşygynyň möhleti geçdi ýa-da eýýäm ulanyldy. Täzesini almak üçin ulvium pair işlediň.",
   "server.connect.link.unreachable":
     "{{url}} salgysyna ýetip bolmady. Bu enjamyň serwere ýetip bilýändigini barlaň, soňra täzeden synanyşyň.",
   "server.connect.link.legacy":
-    "Bu jübütleme kody Ulvium-yň köne wersiýasyndan. Serwerde Ulvium-y täzeläň, soňra opencode pair-y gaýtadan işlediň.",
+    "Bu jübütleme kody Ulvium-yň köne wersiýasyndan. Serwerde Ulvium-y täzeläň, soňra ulvium pair-y gaýtadan işlediň.",
   "server.connect.camera.native":
     "Bu sahypa HTTP arkaly kamerany ulanyp bilmeýär. Jübütleme baglanyşygyny ýokarda ýelmäň.",
   "dialog.server.signedOut":
@@ -1276,7 +1276,7 @@ export const dict = {
   "settings.plugins.part.server": "Serwer",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Açarlar diňe pluginiň iş stoly interfeýsini öçürýär. Onuň serwer bölegini öçürmek üçin global opencode.json faýlyňyzdaky plugins-e "-<id>" goşuň, TUI bölegini öçürmek üçin bolsa cli.json-daky plugins-e "-" we onuň TUI plugininiň ID-sini goşuň.',
+    'Açarlar diňe pluginiň iş stoly interfeýsini öçürýär. Onuň serwer bölegini öçürmek üçin global ulvium.json faýlyňyzdaky plugins-e "-<id>" goşuň, TUI bölegini öçürmek üçin bolsa cli.json-daky plugins-e "-" we onuň TUI plugininiň ID-sini goşuň.',
   "settings.about.copyVersionFailed": "Wersiýany göçürip bolmady",
   "settings.about.notices.title": "Üçünji tarap bildirişleri",
   "settings.about.notices.description": "Ulvium aşakdaky açyk çeşmeli programma üpjünçiligini öz içine alýar.",

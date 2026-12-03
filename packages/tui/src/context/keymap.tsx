@@ -224,7 +224,7 @@ function use(): Keymap {
 function createLayer(input: () => KeymapLayer) {
   const value = useValue()
   const enabled = useInteractivity()
-  // The keymap rebuilds a re-registered layer when a command's `opencode` object is new,
+  // The keymap rebuilds a re-registered layer when a command's `ulvium` object is new,
   // so each command keeps one object while its data is unchanged.
   const stable = new Map<string, KeymapCommand & { readonly id: string }>()
   useBindings(() => {

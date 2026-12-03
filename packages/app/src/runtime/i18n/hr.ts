@@ -154,7 +154,7 @@ export const dict = {
   "provider.connect.status.waiting": "Čeka se autorizacija",
   "provider.connect.status.failed": "Autorizacija nije uspjela: {{error}}",
   "provider.connect.apiKey.description":
-    "Enter vaš {{provider}} API ključ za povezivanje vašeg računa i korištenje {{provider}} modela u OpenCode.",
+    "Enter vaš {{provider}} API ključ za povezivanje vašeg računa i korištenje {{provider}} modela u Ulvium.",
   "provider.connect.apiKey.label": "{{provider}} API ključ",
   "provider.connect.apiKey.placeholder": "Ključ API",
   "provider.connect.apiKey.required": "Potreban je ključ API",
@@ -289,7 +289,7 @@ export const dict = {
   "error.chain.responseBody": "Tijelo odgovora:\n{{body}}",
   "error.chain.didYouMean": "Jeste li mislili: {{suggestions}}",
   "error.chain.modelNotFound": "Model nije pronađen: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Provjerite nazive dobavljača/modela svoje konfiguracije (opencode.json).",
+  "error.chain.checkConfig": "Provjerite nazive dobavljača/modela svoje konfiguracije (ulvium.json).",
   "error.chain.mcpFailed":
     'MCP poslužitelj "{{name}}" nije uspio. Napomena, Ulvium još ne podržava MCP autentifikaciju.',
   "error.chain.providerAuthFailed": "Provjera autentičnosti davatelja nije uspjela ({{provider}}): {{message}}",
@@ -568,7 +568,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP-ovi",
   "settings.extensions.tab.skills": "Vještine",
   "settings.extensions.availableAll": "Dostupno za sve projekte",
-  "settings.extensions.manageConfig": "Upravljanje u opencode.json",
+  "settings.extensions.manageConfig": "Upravljanje u ulvium.json",
   "settings.extensions.addSkills": "Kako dodati vještine",
   "project.settings.extensions.description": "Pogledajte proširenja dostupna za ovaj projekt",
   "project.settings.extensions.tab.lsps": "LSP-ovi",
@@ -674,7 +674,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} drugih",
   "settings.about.firstPublished": "Prvi put objavljeno u Missouriju, SAD",
   "settings.about.firstIllustrated": "Prvi put ilustrirano u Londonu, Engleska",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, agent za kodiranje otvorenog koda",
   "settings.about.trademark": "Ulvium je registrirani zaštitni znak Anomaly Innovations, Inc.",
   "settings.about.typeset": "Označeno u Inter i OpenMono",
@@ -729,8 +729,8 @@ export const dict = {
   "server.connect.address.invalid": "Unesite ispravnu HTTP ili HTTPS adresu poslužitelja.",
   "server.connect.failed": "Povezivanje nije uspjelo. Provjerite adresu poslužitelja i lozinku, pa pokušajte ponovno.",
   "server.connect.scan": "Skeniraj QR kod",
-  "server.connect.scan.description": "Usmjerite kameru prema QR kodu koji prikazuje opencode pair.",
-  "server.connect.scan.invalid": "Ovo nije Ulvium kod za uparivanje. Skenirajte kod koji prikazuje opencode pair.",
+  "server.connect.scan.description": "Usmjerite kameru prema QR kodu koji prikazuje ulvium pair.",
+  "server.connect.scan.invalid": "Ovo nije Ulvium kod za uparivanje. Skenirajte kod koji prikazuje ulvium pair.",
   "server.connect.camera": "Kamera za uparivanje",
   "server.connect.camera.starting": "Otvaranje kamere…",
   "server.connect.mixedContent":
@@ -775,8 +775,8 @@ export const dict = {
   "project.settings.icon.description": "Preporučeno: 128 × 128 px. Kliknite ili povucite sliku da biste je poslali.",
   "project.settings.color.description": "Koristi se za ikonu projekta kada nije postavljena prilagođena slika",
   "project.settings.worktree.startup.description": "Pokreće se jednom nakon kreiranja novog radna stabla",
-  "project.settings.worktree.startup.hint.base": "Koristite $OPENCODE_WORKTREE_BASE za osnovni radno stablo.",
-  "project.settings.worktree.startup.hint.new": "Koristite $OPENCODE_WORKTREE_PATH za novi radno stablo.",
+  "project.settings.worktree.startup.hint.base": "Koristite $ULVIUM_WORKTREE_BASE za osnovni radno stablo.",
+  "project.settings.worktree.startup.hint.new": "Koristite $ULVIUM_WORKTREE_PATH za novi radno stablo.",
   "project.settings.extensions.empty.mcps.title": "Još nema MCP-ova",
   "project.settings.extensions.empty.mcps.description": "MCP-ovi dostupni Ulvium-u pojavit će se ovdje",
   "project.settings.extensions.empty.plugins.title": "Još nema dodataka",
@@ -1068,22 +1068,22 @@ export const dict = {
   "server.connect.link": "Poveznica za uparivanje",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Zalijepite cijelu poveznicu za uparivanje iz opencode pair ili iz Postavke → Uparivanje na računalu poslužitelja.",
+    "Zalijepite cijelu poveznicu za uparivanje iz ulvium pair ili iz Postavke → Uparivanje na računalu poslužitelja.",
   "server.connect.password.prompt": "Nemate poveznicu za uparivanje?",
   "server.connect.password.use": "Koristi lozinku",
   "server.connect.password.hint":
-    "Da biste je vidjeli, pokrenite opencode service get password na računalu poslužitelja.",
+    "Da biste je vidjeli, pokrenite ulvium service get password na računalu poslužitelja.",
   "server.connect.link.prompt": "Imate poveznicu za uparivanje?",
   "server.connect.link.use": "Koristi poveznicu za uparivanje",
   "server.connect.pair.link":
     "Pokrenite ovu naredbu na računalu poslužitelja da biste dobili poveznicu za uparivanje i QR kod.",
   "server.connect.scan.failed": "Ovaj preglednik nije mogao pročitati QR kod. Ručno unesite podatke za povezivanje.",
   "server.connect.link.expired":
-    "Ova poveznica za uparivanje je istekla ili je već iskorištena. Pokrenite opencode pair da biste dobili novu.",
+    "Ova poveznica za uparivanje je istekla ili je već iskorištena. Pokrenite ulvium pair da biste dobili novu.",
   "server.connect.link.unreachable":
     "Nije moguće pristupiti {{url}}. Provjerite može li ovaj uređaj pristupiti poslužitelju, a zatim pokušajte ponovno.",
   "server.connect.link.legacy":
-    "Ovaj kod za uparivanje potječe iz starije verzije OpenCodea. Ažurirajte Ulvium na poslužitelju, a zatim ponovno pokrenite opencode pair.",
+    "Ovaj kod za uparivanje potječe iz starije verzije OpenCodea. Ažurirajte Ulvium na poslužitelju, a zatim ponovno pokrenite ulvium pair.",
   "server.connect.camera.native":
     "Ova stranica ne može koristiti kameru preko HTTP-a. Zalijepite poveznicu za uparivanje iznad.",
   "dialog.server.signedOut":
@@ -1298,7 +1298,7 @@ export const dict = {
   "settings.plugins.part.server": "Poslužitelj",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Prekidači isključuju samo desktop sučelje dodatka. Dodajte "-<id>" u plugins u globalnoj datoteci opencode.json da biste isključili njegov poslužiteljski dio, ili "-" i ID njegova TUI dodatka u plugins u datoteci cli.json da biste isključili njegov TUI dio.',
+    'Prekidači isključuju samo desktop sučelje dodatka. Dodajte "-<id>" u plugins u globalnoj datoteci ulvium.json da biste isključili njegov poslužiteljski dio, ili "-" i ID njegova TUI dodatka u plugins u datoteci cli.json da biste isključili njegov TUI dio.',
   "settings.about.copyVersionFailed": "Kopiranje verzije nije uspjelo",
   "settings.about.notices.title": "Obavijesti trećih strana",
   "settings.about.notices.description": "Ulvium uključuje sljedeći softver otvorenog koda.",

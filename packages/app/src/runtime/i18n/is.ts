@@ -153,7 +153,7 @@ export const dict = {
   "provider.connect.status.waiting": "Bíður eftir heimild",
   "provider.connect.status.failed": "Heimild mistókst: {{error}}",
   "provider.connect.apiKey.description":
-    "Sláðu inn API-lykilinn þinn fyrir {{provider}} til að tengja reikninginn og nota líkön frá {{provider}} í OpenCode.",
+    "Sláðu inn API-lykilinn þinn fyrir {{provider}} til að tengja reikninginn og nota líkön frá {{provider}} í Ulvium.",
   "provider.connect.apiKey.label": "{{provider}} API lykill",
   "provider.connect.apiKey.placeholder": "API lykill",
   "provider.connect.apiKey.required": "API lykill er nauðsynlegur",
@@ -287,7 +287,7 @@ export const dict = {
   "error.chain.responseBody": "Svarhluti:\n{{body}}",
   "error.chain.didYouMean": "Áttirðu við: {{suggestions}}",
   "error.chain.modelNotFound": "Gerð fannst ekki: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Athugaðu stillingar (opencode.json) þjónustuveitu/módelheiti",
+  "error.chain.checkConfig": "Athugaðu stillingar (ulvium.json) þjónustuveitu/módelheiti",
   "error.chain.mcpFailed": "MCP þjónn „{{name}}“ mistókst. Athugið, Ulvium styður ekki MCP auðkenningu ennþá.",
   "error.chain.providerAuthFailed": "Auðkenning veitu mistókst ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -590,7 +590,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP",
   "settings.extensions.tab.skills": "Færni",
   "settings.extensions.availableAll": "Tiltækt fyrir öll verkefni",
-  "settings.extensions.manageConfig": "Stjórna í opencode.json",
+  "settings.extensions.manageConfig": "Stjórna í ulvium.json",
   "settings.extensions.addSkills": "Hvernig bæta á við færni",
   "project.settings.extensions.description": "Skoðaðu viðbætur sem eru tiltækar fyrir þetta verkefni",
   "project.settings.extensions.tab.lsps": "LSP",
@@ -663,7 +663,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} aðrir",
   "settings.about.firstPublished": "Fyrst gefin út í Missouri í Bandaríkjunum",
   "settings.about.firstIllustrated": "Fyrst myndskreytt í London á Englandi",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, opinn kóðunaraðili",
   "settings.about.trademark": "Ulvium er skráð vörumerki Anomaly Innovations, Inc.",
   "settings.about.typeset": "Tegund í Inter og OpenMono",
@@ -705,8 +705,8 @@ export const dict = {
   "server.connect.address.invalid": "Sláðu inn gilt HTTP eða HTTPS netfang netþjóns.",
   "server.connect.failed": "Ekki tókst að tengjast. Athugaðu netfang netþjóns og lykilorð, reyndu svo aftur.",
   "server.connect.scan": "Skanna QR kóða",
-  "server.connect.scan.description": "Beindu myndavélinni þinni að QR kóðanum sem opencode pair sýnir.",
-  "server.connect.scan.invalid": "Þetta er ekki Ulvium pörunarkóði. Skannaðu kóðann sem opencode pair sýnir.",
+  "server.connect.scan.description": "Beindu myndavélinni þinni að QR kóðanum sem ulvium pair sýnir.",
+  "server.connect.scan.invalid": "Þetta er ekki Ulvium pörunarkóði. Skannaðu kóðann sem ulvium pair sýnir.",
   "server.connect.camera": "Pörun myndavél",
   "server.connect.camera.starting": "Opnar myndavél...",
   "server.connect.mixedContent":
@@ -746,8 +746,8 @@ export const dict = {
   "project.settings.icon.description": "Mælt með: 128×128px. Smelltu eða dragðu til að hlaða upp mynd.",
   "project.settings.color.description": "Notað fyrir verkefnistáknið þegar engin sérsniðin mynd er stillt",
   "project.settings.worktree.startup.description": "Keyrir einu sinni eftir að nýtt vinnutré er búið til",
-  "project.settings.worktree.startup.hint.base": "Notaðu $OPENCODE_WORKTREE_BASE fyrir grunnvinnutréð.",
-  "project.settings.worktree.startup.hint.new": "Notaðu $OPENCODE_WORKTREE_PATH fyrir nýja vinnutréð.",
+  "project.settings.worktree.startup.hint.base": "Notaðu $ULVIUM_WORKTREE_BASE fyrir grunnvinnutréð.",
+  "project.settings.worktree.startup.hint.new": "Notaðu $ULVIUM_WORKTREE_PATH fyrir nýja vinnutréð.",
   "project.settings.extensions.empty.mcps.title": "Enginn MCPs enn",
   "project.settings.extensions.empty.mcps.description": "MCPs í boði fyrir Ulvium mun birtast hér",
   "project.settings.extensions.empty.plugins.title": "Engar viðbætur ennþá",
@@ -1044,20 +1044,20 @@ export const dict = {
   "server.connect.link": "Pörunartengill",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Límdu allan pörunartengilinn úr opencode pair, eða úr Stillingar → Pörun á tölvu netþjónsins.",
+    "Límdu allan pörunartengilinn úr ulvium pair, eða úr Stillingar → Pörun á tölvu netþjónsins.",
   "server.connect.password.prompt": "Enginn pörunartengill?",
   "server.connect.password.use": "Nota lykilorð",
-  "server.connect.password.hint": "Keyrðu opencode service get password á tölvu netþjónsins til að sjá það.",
+  "server.connect.password.hint": "Keyrðu ulvium service get password á tölvu netþjónsins til að sjá það.",
   "server.connect.link.prompt": "Ertu með pörunartengil?",
   "server.connect.link.use": "Nota pörunartengil",
   "server.connect.pair.link": "Keyrðu þessa skipun á tölvu netþjónsins til að fá pörunartengil og QR-kóða.",
   "server.connect.scan.failed": "Þessi vafri gat ekki lesið QR-kóðann. Sláðu inn tengiupplýsingarnar handvirkt.",
   "server.connect.link.expired":
-    "Þessi pörunartengill er útrunninn eða hefur þegar verið notaður. Keyrðu opencode pair til að fá nýjan.",
+    "Þessi pörunartengill er útrunninn eða hefur þegar verið notaður. Keyrðu ulvium pair til að fá nýjan.",
   "server.connect.link.unreachable":
     "Ekki náðist samband við {{url}}. Athugaðu að þetta tæki nái sambandi við netþjóninn og reyndu svo aftur.",
   "server.connect.link.legacy":
-    "Þessi pörunarkóði er úr eldri útgáfu af OpenCode. Uppfærðu Ulvium á netþjóninum og keyrðu svo opencode pair aftur.",
+    "Þessi pörunarkóði er úr eldri útgáfu af Ulvium. Uppfærðu Ulvium á netþjóninum og keyrðu svo ulvium pair aftur.",
   "server.connect.camera.native":
     "Þessi síða getur ekki notað myndavélina yfir HTTP. Límdu pörunartengilinn hér fyrir ofan.",
   "dialog.server.signedOut":
@@ -1264,7 +1264,7 @@ export const dict = {
   "settings.plugins.part.server": "Netþjónn",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Rofarnir slökkva aðeins á skjáborðsviðmóti viðbótar. Bættu "-<id>" við plugins í víðværu opencode.json til að slökkva á netþjónshlutanum, eða "-" og auðkenni TUI-viðbótarinnar við plugins í cli.json til að slökkva á TUI-hlutanum.',
+    'Rofarnir slökkva aðeins á skjáborðsviðmóti viðbótar. Bættu "-<id>" við plugins í víðværu ulvium.json til að slökkva á netþjónshlutanum, eða "-" og auðkenni TUI-viðbótarinnar við plugins í cli.json til að slökkva á TUI-hlutanum.',
   "settings.about.copyVersionFailed": "Ekki tókst að afrita útgáfu",
   "settings.about.notices.title": "Tilkynningar þriðju aðila",
   "settings.about.notices.description": "Ulvium inniheldur eftirfarandi opinn hugbúnað.",

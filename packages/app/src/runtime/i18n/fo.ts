@@ -151,7 +151,7 @@ export const dict = {
   "provider.connect.status.waiting": "Bíða eftir heimild",
   "provider.connect.status.failed": "Heimild miseydnaðist: {{error}}",
   "provider.connect.apiKey.description":
-    "Skriva {{provider}} API-lykilin fyri at knýta kontuna saman og brúka {{provider}}-modell í OpenCode.",
+    "Skriva {{provider}} API-lykilin fyri at knýta kontuna saman og brúka {{provider}}-modell í Ulvium.",
   "provider.connect.apiKey.label": "{{provider}} API lykil",
   "provider.connect.apiKey.placeholder": "API lykil",
   "provider.connect.apiKey.required": "API lykilin er kravdur",
@@ -286,7 +286,7 @@ export const dict = {
   "error.chain.responseBody": "Svarstovnur:\n{{body}}",
   "error.chain.didYouMean": "Meinti tú: {{suggestions}}",
   "error.chain.modelNotFound": "Fyrimynd ikki funnið: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Kanna tíni uppseting (opencode.json) veitara/modell nøvn",
+  "error.chain.checkConfig": "Kanna tíni uppseting (ulvium.json) veitara/modell nøvn",
   "error.chain.mcpFailed": 'MCP ambætarin "{{name}}" miseydnaðist. Viðmæli, Ulvium stuðlar ikki MCP sannroynd enn.',
   "error.chain.providerAuthFailed": "Veitaragóðkenning miseydnaðist ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -591,7 +591,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP-ar",
   "settings.extensions.tab.skills": "Førleikar",
   "settings.extensions.availableAll": "Tøkt fyri allar verkætlanir",
-  "settings.extensions.manageConfig": "Umsit í opencode.json",
+  "settings.extensions.manageConfig": "Umsit í ulvium.json",
   "settings.extensions.addSkills": "Hvussu førleikar verða lagdir afturat",
   "project.settings.extensions.description": "Vís víðkanir, sum eru tøkar fyri hesa verkætlanina",
   "project.settings.extensions.tab.lsps": "LSP-ar",
@@ -713,8 +713,8 @@ export const dict = {
   "server.connect.address.invalid": "Skriva eina gylduga HTTP ella HTTPS ambætaraadressu.",
   "server.connect.failed": "Fekk ikki samband. Kanna ambætaraadressuna og loyniorðið, og royn síðani aftur.",
   "server.connect.scan": "Skanna QR-kotu",
-  "server.connect.scan.description": "Peika myndatólið á QR-kotuna, sum opencode pair vísir.",
-  "server.connect.scan.invalid": "Hetta er ikki ein Ulvium paringarkoda. Skanna kotuna, sum opencode pair vísir.",
+  "server.connect.scan.description": "Peika myndatólið á QR-kotuna, sum ulvium pair vísir.",
+  "server.connect.scan.invalid": "Hetta er ikki ein Ulvium paringarkoda. Skanna kotuna, sum ulvium pair vísir.",
   "server.connect.camera": "Para myndatól",
   "server.connect.camera.starting": "Opna myndatól...",
   "server.connect.mixedContent":
@@ -753,8 +753,8 @@ export const dict = {
   "project.settings.icon.description": "Viðmælt verður: 128×128px. Trýst ella drag fyri at leggja eina mynd upp.",
   "project.settings.color.description": "Brúkt til verkætlanar-ikonið, tá eingin sersniðgivin mynd er sett",
   "project.settings.worktree.startup.description": "Koyrir einaferð eftir at hava stovnað eitt nýtt arbeiðstræ",
-  "project.settings.worktree.startup.hint.base": "Brúka $OPENCODE_WORKTREE_BASE til grundarbeiðstræið.",
-  "project.settings.worktree.startup.hint.new": "Brúka $OPENCODE_WORKTREE_PATH til nýggja arbeiðstræið.",
+  "project.settings.worktree.startup.hint.base": "Brúka $ULVIUM_WORKTREE_BASE til grundarbeiðstræið.",
+  "project.settings.worktree.startup.hint.new": "Brúka $ULVIUM_WORKTREE_PATH til nýggja arbeiðstræið.",
   "project.settings.extensions.empty.mcps.title": "Nei MCPs enn",
   "project.settings.extensions.empty.mcps.description": "MCPs tøkt til Ulvium kemur fram her",
   "project.settings.extensions.empty.plugins.title": "Einki tilskot enn",
@@ -1057,20 +1057,20 @@ export const dict = {
   "server.connect.link": "Paringarleinki",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Set alt paringarleinkið inn frá opencode pair, ella frá Innstillingar → Paring á teldu ambætarans.",
+    "Set alt paringarleinkið inn frá ulvium pair, ella frá Innstillingar → Paring á teldu ambætarans.",
   "server.connect.password.prompt": "Einki paringarleinki?",
   "server.connect.password.use": "Brúka loyniorð",
-  "server.connect.password.hint": "Fyri at síggja tað, koyr opencode service get password á teldu ambætarans.",
+  "server.connect.password.hint": "Fyri at síggja tað, koyr ulvium service get password á teldu ambætarans.",
   "server.connect.link.prompt": "Hevur tú eitt paringarleinki?",
   "server.connect.link.use": "Brúka paringarleinki",
   "server.connect.pair.link": "Koyr hesa skipanina á teldu ambætarans fyri at fáa eitt paringarleinki og eina QR-kotu.",
   "server.connect.scan.failed": "Hesin kagin kundi ikki lesa QR-kotuna. Skriva sambandsupplýsingarnar manuelt.",
   "server.connect.link.expired":
-    "Hetta paringarleinkið er útgingið ella longu brúkt. Koyr opencode pair fyri at fáa eitt nýtt.",
+    "Hetta paringarleinkið er útgingið ella longu brúkt. Koyr ulvium pair fyri at fáa eitt nýtt.",
   "server.connect.link.unreachable":
     "Kundi ikki røkka {{url}}. Kanna at henda eindin røkkur ambætaran, og royn síðani aftur.",
   "server.connect.link.legacy":
-    "Henda paringarkotan er frá eini eldri útgávu av OpenCode. Dagfør Ulvium á ambætaranum, og koyr síðani opencode pair aftur.",
+    "Henda paringarkotan er frá eini eldri útgávu av Ulvium. Dagfør Ulvium á ambætaranum, og koyr síðani ulvium pair aftur.",
   "server.connect.camera.native": "Henda síðan kann ikki brúka myndatólið yvir HTTP. Set paringarleinkið inn omanfyri.",
   "dialog.server.signedOut":
     "Innritanin á hesum ambætaranum er ikki gyldug longur. Set eitt nýtt paringarleinki inn, ella skriva loyniorðið hjá ambætaranum.",
@@ -1275,7 +1275,7 @@ export const dict = {
   "settings.plugins.part.server": "Ambætari",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Skiftini sløkkja bert skriviborðsviðmótið hjá einum tilskoti. Legg "-<id>" afturat plugins í tíni globalu opencode.json fyri at sløkkja ambætarapartin, ella "-" og ID-ið hjá TUI-tilskotinum afturat plugins í cli.json fyri at sløkkja TUI-partin.',
+    'Skiftini sløkkja bert skriviborðsviðmótið hjá einum tilskoti. Legg "-<id>" afturat plugins í tíni globalu ulvium.json fyri at sløkkja ambætarapartin, ella "-" og ID-ið hjá TUI-tilskotinum afturat plugins í cli.json fyri at sløkkja TUI-partin.',
   "settings.about.copyVersionFailed": "Tað eydnaðist ikki at avrita útgávuna",
   "settings.about.notices.title": "Fráboðanir frá triðjapørtum",
   "settings.about.notices.description": "Ulvium inniheldur fylgjandi ritbúnað við opnari keldukotu.",

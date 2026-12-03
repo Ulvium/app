@@ -24,8 +24,8 @@ export const dict = {
   "server.connect.failed":
     "Yhteyttä ei voitu muodostaa. Tarkista palvelimen osoite ja salasana ja yritä sitten uudelleen.",
   "server.connect.scan": "Skannaa QR-koodi",
-  "server.connect.scan.description": "Suuntaa kamerasi QR-koodiin, joka näkyy opencode pair:ssä.",
-  "server.connect.scan.invalid": "Tämä ei ole Ulvium-pariliitoskoodi. Skannaa opencode pair:n näyttämä koodi.",
+  "server.connect.scan.description": "Suuntaa kamerasi QR-koodiin, joka näkyy ulvium pair:ssä.",
+  "server.connect.scan.invalid": "Tämä ei ole Ulvium-pariliitoskoodi. Skannaa ulvium pair:n näyttämä koodi.",
   "server.connect.camera": "Kameraparin muodostaminen",
   "server.connect.camera.starting": "Avataan kameraa…",
   "server.connect.mixedContent":
@@ -63,8 +63,8 @@ export const dict = {
   "project.settings.icon.description": "Suositus: 128 × 128 pikseliä. Lataa kuva napsauttamalla tai vetämällä.",
   "project.settings.color.description": "Käytetään projektikuvakkeena, kun mukautettua kuvaa ei ole asetettu",
   "project.settings.worktree.startup.description": "Käynnistyy kerran uuden työtilan luomisen jälkeen",
-  "project.settings.worktree.startup.hint.base": "Käytä $OPENCODE_WORKTREE_BASE:tä pohjatyötilana.",
-  "project.settings.worktree.startup.hint.new": "Käytä $OPENCODE_WORKTREE_PATH uuteen työtilaan.",
+  "project.settings.worktree.startup.hint.base": "Käytä $ULVIUM_WORKTREE_BASE:tä pohjatyötilana.",
+  "project.settings.worktree.startup.hint.new": "Käytä $ULVIUM_WORKTREE_PATH uuteen työtilaan.",
   "project.settings.extensions.empty.mcps.title": "Ei vielä MCPs:tä",
   "project.settings.extensions.empty.mcps.description": "MCPs saatavilla Ulvium näkyy tässä",
   "project.settings.extensions.empty.plugins.title": "Ei vielä lisäosia",
@@ -140,7 +140,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} muuta",
   "settings.about.firstPublished": "Julkaistu ensimmäisen kerran Missourissa, Yhdysvalloissa",
   "settings.about.firstIllustrated": "Kuvitettu ensimmäisen kerran Lontoossa, Englannissa",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, avoimen lähdekoodin koodausagentti",
   "settings.about.trademark": "Ulvium on Anomaly Innovations, Inc:n rekisteröity tavaramerkki.",
   "settings.about.typeset": "Kirjasinlajit Inter ja OpenMono",
@@ -423,7 +423,7 @@ export const dict = {
   "error.chain.responseBody": "Vastausteksti:\n{{body}}",
   "error.chain.didYouMean": "Tarkoititko: {{suggestions}}",
   "error.chain.modelNotFound": "Mallia ei löydy: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Tarkista määritysten (opencode.json) palveluntarjoajien ja mallien nimet",
+  "error.chain.checkConfig": "Tarkista määritysten (ulvium.json) palveluntarjoajien ja mallien nimet",
   "error.chain.mcpFailed": 'MCP-palvelin "{{name}}" epäonnistui. Huomaa, että Ulvium ei vielä tue MCP-todennusta.',
   "error.chain.providerAuthFailed": "Palveluntarjoajan todennus epäonnistui ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -763,7 +763,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP:t",
   "settings.extensions.tab.skills": "Taidot",
   "settings.extensions.availableAll": "Saatavilla kaikkiin projekteihin",
-  "settings.extensions.manageConfig": "Hallinnoi osoitteessa opencode.json",
+  "settings.extensions.manageConfig": "Hallinnoi osoitteessa ulvium.json",
   "settings.extensions.addSkills": "Kuinka lisätä taitoja",
   "project.settings.extensions.description": "Näytä tämän projektin saatavilla olevat laajennukset",
   "project.settings.extensions.tab.lsps": "LSP:t",
@@ -1060,20 +1060,20 @@ export const dict = {
   "server.connect.link": "Pariliitoslinkki",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Liitä koko pariliitoslinkki komennosta opencode pair tai palvelimen tietokoneen kohdasta Asetukset → Pariliitos.",
+    "Liitä koko pariliitoslinkki komennosta ulvium pair tai palvelimen tietokoneen kohdasta Asetukset → Pariliitos.",
   "server.connect.password.prompt": "Eikö pariliitoslinkkiä ole?",
   "server.connect.password.use": "Käytä salasanaa",
-  "server.connect.password.hint": "Näet sen suorittamalla palvelimen tietokoneella opencode service get password.",
+  "server.connect.password.hint": "Näet sen suorittamalla palvelimen tietokoneella ulvium service get password.",
   "server.connect.link.prompt": "Onko sinulla pariliitoslinkki?",
   "server.connect.link.use": "Käytä pariliitoslinkkiä",
   "server.connect.pair.link": "Suorita tämä komento palvelimen tietokoneella saadaksesi pariliitoslinkin ja QR-koodin.",
   "server.connect.scan.failed": "Tämä selain ei pystynyt lukemaan QR-koodia. Syötä yhteystietosi manuaalisesti.",
   "server.connect.link.expired":
-    "Tämä pariliitoslinkki on vanhentunut tai jo käytetty. Hae uusi suorittamalla opencode pair.",
+    "Tämä pariliitoslinkki on vanhentunut tai jo käytetty. Hae uusi suorittamalla ulvium pair.",
   "server.connect.link.unreachable":
     "Osoitteeseen {{url}} ei saatu yhteyttä. Varmista, että tämä laite tavoittaa palvelimen, ja yritä uudelleen.",
   "server.connect.link.legacy":
-    "Tämä pariliitoskoodi on OpenCoden vanhemmasta versiosta. Päivitä Ulvium palvelimella ja suorita sitten opencode pair uudelleen.",
+    "Tämä pariliitoskoodi on OpenCoden vanhemmasta versiosta. Päivitä Ulvium palvelimella ja suorita sitten ulvium pair uudelleen.",
   "server.connect.camera.native":
     "Tämä sivu ei voi käyttää kameraa HTTP:n kautta. Liitä pariliitoslinkki yllä olevaan kenttään.",
   "dialog.server.signedOut":
@@ -1280,7 +1280,7 @@ export const dict = {
   "settings.plugins.part.server": "Palvelin",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Kytkimet poistavat käytöstä vain laajennuksen työpöytäkäyttöliittymän. Poista sen palvelinosa käytöstä lisäämällä "-<id>" plugins-kohtaan globaalissa opencode.json-tiedostossasi, tai sen TUI-osa lisäämällä "-" ja sen TUI-laajennuksen tunnus plugins-kohtaan cli.json-tiedostossa.',
+    'Kytkimet poistavat käytöstä vain laajennuksen työpöytäkäyttöliittymän. Poista sen palvelinosa käytöstä lisäämällä "-<id>" plugins-kohtaan globaalissa ulvium.json-tiedostossasi, tai sen TUI-osa lisäämällä "-" ja sen TUI-laajennuksen tunnus plugins-kohtaan cli.json-tiedostossa.',
   "settings.about.copyVersionFailed": "Version kopiointi epäonnistui",
   "settings.about.notices.title": "Kolmannen osapuolen ilmoitukset",
   "settings.about.notices.description": "Ulvium sisältää seuraavia avoimen lähdekoodin ohjelmistoja.",

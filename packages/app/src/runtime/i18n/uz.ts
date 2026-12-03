@@ -286,7 +286,7 @@ export const dict = {
   "error.chain.responseBody": "Javob organi:\n{{body}}",
   "error.chain.didYouMean": "Buni nazarda tutdingizmi: {{suggestions}}",
   "error.chain.modelNotFound": "Model topilmadi: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Konfiguratsiya (opencode.json) provayder/model nomlarini tekshiring",
+  "error.chain.checkConfig": "Konfiguratsiya (ulvium.json) provayder/model nomlarini tekshiring",
   "error.chain.mcpFailed":
     "MCP \"{{name}}\" serveri muvaffaqiyatsiz tugadi. E'tibor bering, Ulvium hali MCP autentifikatsiyasini qo'llab-quvvatlamaydi.",
   "error.chain.providerAuthFailed": "Provayder autentifikatsiyasi amalga oshmadi ({{provider}}): {{message}}",
@@ -563,7 +563,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP-lar",
   "settings.extensions.tab.skills": "Ko‘nikmalar",
   "settings.extensions.availableAll": "Barcha loyihalar uchun mavjud",
-  "settings.extensions.manageConfig": "opencode.json faylida boshqarish",
+  "settings.extensions.manageConfig": "ulvium.json faylida boshqarish",
   "settings.extensions.addSkills": "Ko‘nikmalarni qanday qo‘shish kerak",
   "project.settings.extensions.description": "Ushbu loyiha uchun mavjud kengaytmalarni ko‘ring",
   "project.settings.extensions.tab.lsps": "LSP-lar",
@@ -676,7 +676,7 @@ export const dict = {
   "settings.about.otherContributor.other": "yana {{count}} ta",
   "settings.about.firstPublished": "Ilk bor Missuri, AQSHda nashr etilgan",
   "settings.about.firstIllustrated": "Ilk bor London, Angliyada bezatilgan",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, ochiq manbali kodlash agenti",
   "settings.about.trademark": "Ulvium — Anomaly Innovations, Inc. kompaniyasining ro‘yxatdan o‘tgan savdo belgisi.",
   "settings.about.typeset": "Inter va OpenMono shriftlarida terilgan",
@@ -728,8 +728,8 @@ export const dict = {
   "server.connect.address.invalid": "Yaroqli HTTP yoki HTTPS server manzilini kiriting.",
   "server.connect.failed": "Ulanib bo‘lmadi. Server manzili va parolni tekshiring, keyin qayta urinib ko'ring.",
   "server.connect.scan": "QR kodini skanerlang",
-  "server.connect.scan.description": "Kamerani opencode pair koʻrsatgan QR kodga qarating.",
-  "server.connect.scan.invalid": "Bu Ulvium ulash kodi emas. opencode pair koʻrsatgan kodni skanerlang.",
+  "server.connect.scan.description": "Kamerani ulvium pair koʻrsatgan QR kodga qarating.",
+  "server.connect.scan.invalid": "Bu Ulvium ulash kodi emas. ulvium pair koʻrsatgan kodni skanerlang.",
   "server.connect.camera": "Kamerani ulash",
   "server.connect.camera.starting": "Kamera ochilmoqda…",
   "server.connect.mixedContent":
@@ -774,8 +774,8 @@ export const dict = {
   "project.settings.icon.description": "Tavsiya etilgan: 128×128 piksel. Rasmni yuklash uchun bosing yoki torting.",
   "project.settings.color.description": "Hech qanday maxsus tasvir o'rnatilmaganda loyiha belgisi uchun ishlatiladi",
   "project.settings.worktree.startup.description": "Yangi ishchi daraxt yaratgandan keyin bir marta ishlaydi",
-  "project.settings.worktree.startup.hint.base": "Asosiy ishchi daraxt uchun $OPENCODE_WORKTREE_BASE dan foydalaning.",
-  "project.settings.worktree.startup.hint.new": "Yangi ishchi daraxt uchun $OPENCODE_WORKTREE_PATH dan foydalaning.",
+  "project.settings.worktree.startup.hint.base": "Asosiy ishchi daraxt uchun $ULVIUM_WORKTREE_BASE dan foydalaning.",
+  "project.settings.worktree.startup.hint.new": "Yangi ishchi daraxt uchun $ULVIUM_WORKTREE_PATH dan foydalaning.",
   "project.settings.extensions.empty.mcps.title": "Hali MCP mavjud emas",
   "project.settings.extensions.empty.mcps.description": "Ulvium uchun mavjud MCPlar shu yerda paydo bo'ladi",
   "project.settings.extensions.empty.plugins.title": "Hozircha plaginlar yo‘q",
@@ -1071,22 +1071,22 @@ export const dict = {
   "server.connect.link": "Ulash havolasi",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "opencode pair yoki server kompyuteridagi Sozlamalar → Ulash bo‘limidan to‘liq ulash havolasini joylashtiring.",
+    "ulvium pair yoki server kompyuteridagi Sozlamalar → Ulash bo‘limidan to‘liq ulash havolasini joylashtiring.",
   "server.connect.password.prompt": "Ulash havolasi yo‘qmi?",
   "server.connect.password.use": "Paroldan foydalanish",
   "server.connect.password.hint":
-    "Uni ko‘rish uchun server kompyuterida opencode service get password buyrug‘ini ishga tushiring.",
+    "Uni ko‘rish uchun server kompyuterida ulvium service get password buyrug‘ini ishga tushiring.",
   "server.connect.link.prompt": "Ulash havolasi bormi?",
   "server.connect.link.use": "Ulash havolasidan foydalanish",
   "server.connect.pair.link":
     "Ulash havolasi va QR kodni olish uchun ushbu buyruqni server kompyuterida ishga tushiring.",
   "server.connect.scan.failed": "Bu brauzer QR kodni o‘qiy olmadi. Ulanish ma’lumotlarini qo‘lda kiriting.",
   "server.connect.link.expired":
-    "Bu ulash havolasining muddati tugagan yoki u allaqachon ishlatilgan. Yangisini olish uchun opencode pair buyrug‘ini ishga tushiring.",
+    "Bu ulash havolasining muddati tugagan yoki u allaqachon ishlatilgan. Yangisini olish uchun ulvium pair buyrug‘ini ishga tushiring.",
   "server.connect.link.unreachable":
     "{{url}} ga ulanib bo‘lmadi. Ushbu qurilma serverga ulana olishini tekshiring, so‘ng qayta urinib ko‘ring.",
   "server.connect.link.legacy":
-    "Bu ulash kodi Ulvium’ning eski versiyasidan. Serverda Ulvium’ni yangilang, so‘ng opencode pair buyrug‘ini qayta ishga tushiring.",
+    "Bu ulash kodi Ulvium’ning eski versiyasidan. Serverda Ulvium’ni yangilang, so‘ng ulvium pair buyrug‘ini qayta ishga tushiring.",
   "server.connect.camera.native":
     "Bu sahifa HTTP orqali kameradan foydalana olmaydi. Yuqoridagi ulash havolasini joylashtiring.",
   "dialog.server.signedOut":
@@ -1294,7 +1294,7 @@ export const dict = {
   "settings.plugins.part.server": "Server",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Kalitlar faqat plaginning desktop interfeysini o‘chiradi. Server qismini o‘chirish uchun global opencode.json dagi plugins ga "-<id>" qo‘shing, TUI qismini o‘chirish uchun esa cli.json dagi plugins ga "-" va uning TUI plagini ID’sini qo‘shing.',
+    'Kalitlar faqat plaginning desktop interfeysini o‘chiradi. Server qismini o‘chirish uchun global ulvium.json dagi plugins ga "-<id>" qo‘shing, TUI qismini o‘chirish uchun esa cli.json dagi plugins ga "-" va uning TUI plagini ID’sini qo‘shing.',
   "settings.about.copyVersionFailed": "Versiyani nusxalab bo‘lmadi",
   "settings.about.notices.title": "Uchinchi tomon bildirishnomalari",
   "settings.about.notices.description": "Ulvium quyidagi ochiq manbali dasturlarni o‘z ichiga oladi.",

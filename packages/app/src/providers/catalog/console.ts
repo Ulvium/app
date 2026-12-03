@@ -24,7 +24,7 @@ export function consoleProviderGroup<T extends Provider>(providers: readonly T[]
   }
 }
 
-// A signed-in Console workspace adds its own providers next to the free `opencode` catalog.
+// A signed-in Console workspace adds its own providers next to the free `ulvium` catalog.
 export function consoleCatalogLoaded(providers: readonly Provider[]) {
   return (
     consoleProviderGroup(providers) !== undefined ||

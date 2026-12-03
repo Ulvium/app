@@ -151,7 +151,7 @@ export const dict = {
   "provider.connect.status.waiting": "Gaida autorizāciju",
   "provider.connect.status.failed": "Autorizācija neizdevās: {{error}}",
   "provider.connect.apiKey.description":
-    "Ievadiet savu {{provider}} API atslēgu, lai savienotu kontu un izmantotu {{provider}} modeļus OpenCode.",
+    "Ievadiet savu {{provider}} API atslēgu, lai savienotu kontu un izmantotu {{provider}} modeļus Ulvium.",
   "provider.connect.apiKey.label": "{{provider}} API atslēga",
   "provider.connect.apiKey.placeholder": "API atslēga",
   "provider.connect.apiKey.required": "Nepieciešama API atslēga",
@@ -286,7 +286,7 @@ export const dict = {
   "error.chain.responseBody": "Atbildes saturs:\n{{body}}",
   "error.chain.didYouMean": "Vai domājāt: {{suggestions}}",
   "error.chain.modelNotFound": "Modelis nav atrasts: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Pārbaudiet konfigurāciju (opencode.json) pakalpojuma/modela nosaukumus",
+  "error.chain.checkConfig": "Pārbaudiet konfigurāciju (ulvium.json) pakalpojuma/modela nosaukumus",
   "error.chain.mcpFailed":
     'MCP serveris "{{name}}" neizdevās. Ņemiet vērā, Ulvium vēl neatbalsta MCP autentifikāciju.',
   "error.chain.providerAuthFailed": "Pakalpojuma autentifikācija neizdevās ({{provider}}): {{message}}",
@@ -596,7 +596,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP",
   "settings.extensions.tab.skills": "Prasmes",
   "settings.extensions.availableAll": "Pieejams visiem projektiem",
-  "settings.extensions.manageConfig": "Pārvaldīt failā opencode.json",
+  "settings.extensions.manageConfig": "Pārvaldīt failā ulvium.json",
   "settings.extensions.addSkills": "Kā pievienot prasmes",
   "project.settings.extensions.description": "Skatiet šim projektam pieejamos paplašinājumus",
   "project.settings.extensions.tab.lsps": "LSP",
@@ -678,7 +678,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} citi",
   "settings.about.firstPublished": "Pirmo reizi publicēts Misūri štatā, ASV",
   "settings.about.firstIllustrated": "Pirmo reizi ilustrēts Londonā, Anglijā",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, atvērtā koda kodēšanas aģents",
   "settings.about.trademark": "Ulvium ir Anomaly Innovations, Inc. reģistrēta preču zīme.",
   "settings.about.typeset": "Salikums Inter un OpenMono",
@@ -725,8 +725,8 @@ export const dict = {
   "server.connect.failed":
     "Nevarēja izveidot savienojumu. Pārbaudiet servera adresi un paroli, pēc tam mēģiniet vēlreiz.",
   "server.connect.scan": "Skenējiet QR kodu",
-  "server.connect.scan.description": "Pavērsiet kameru pret QR kodu, ko parāda opencode pair.",
-  "server.connect.scan.invalid": "Šis nav kods Ulvium savienošanai pārī. Skenējiet kodu, ko parāda opencode pair.",
+  "server.connect.scan.description": "Pavērsiet kameru pret QR kodu, ko parāda ulvium pair.",
+  "server.connect.scan.invalid": "Šis nav kods Ulvium savienošanai pārī. Skenējiet kodu, ko parāda ulvium pair.",
   "server.connect.camera": "Kameras savienošana pārī",
   "server.connect.camera.starting": "Tiek atvērta kamera…",
   "server.connect.mixedContent":
@@ -767,8 +767,8 @@ export const dict = {
     "Ieteicamais: 128 × 128 pikseļi. Noklikšķiniet vai velciet, lai augšupielādētu attēlu.",
   "project.settings.color.description": "Izmanto projekta ikonai, ja nav iestatīts pielāgots attēls",
   "project.settings.worktree.startup.description": "Palaiž vienu reizi pēc jauna darbkoka izveides",
-  "project.settings.worktree.startup.hint.base": "Pamatdarba kokam izmantojiet $OPENCODE_WORKTREE_BASE.",
-  "project.settings.worktree.startup.hint.new": "Izmantojiet $OPENCODE_WORKTREE_PATH jaunajam darbkokam.",
+  "project.settings.worktree.startup.hint.base": "Pamatdarba kokam izmantojiet $ULVIUM_WORKTREE_BASE.",
+  "project.settings.worktree.startup.hint.new": "Izmantojiet $ULVIUM_WORKTREE_PATH jaunajam darbkokam.",
   "project.settings.extensions.empty.mcps.title": "MCPs vēl nav",
   "project.settings.extensions.empty.mcps.description": "MCPs, kas pieejams Ulvium, tiks parādīts šeit",
   "project.settings.extensions.empty.plugins.title": "Vēl nav spraudņu",
@@ -1082,21 +1082,21 @@ export const dict = {
   "server.connect.link": "Saite savienošanai pārī",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Ielīmējiet pilnu saiti savienošanai pārī no opencode pair vai no Iestatījumi → Savienošana pārī servera datorā.",
+    "Ielīmējiet pilnu saiti savienošanai pārī no ulvium pair vai no Iestatījumi → Savienošana pārī servera datorā.",
   "server.connect.password.prompt": "Nav saites savienošanai pārī?",
   "server.connect.password.use": "Izmantot paroli",
-  "server.connect.password.hint": "Lai to redzētu, servera datorā izpildiet opencode service get password.",
+  "server.connect.password.hint": "Lai to redzētu, servera datorā izpildiet ulvium service get password.",
   "server.connect.link.prompt": "Ir saite savienošanai pārī?",
   "server.connect.link.use": "Izmantot saiti savienošanai pārī",
   "server.connect.pair.link": "Izpildiet šo komandu servera datorā, lai iegūtu saiti savienošanai pārī un QR kodu.",
   "server.connect.scan.failed":
     "Šī pārlūkprogramma nevarēja nolasīt QR kodu. Ievadiet savienojuma informāciju manuāli.",
   "server.connect.link.expired":
-    "Šīs saites savienošanai pārī termiņš ir beidzies vai tā jau ir izmantota. Izpildiet opencode pair, lai iegūtu jaunu.",
+    "Šīs saites savienošanai pārī termiņš ir beidzies vai tā jau ir izmantota. Izpildiet ulvium pair, lai iegūtu jaunu.",
   "server.connect.link.unreachable":
     "Nevarēja sasniegt {{url}}. Pārbaudiet, vai šī ierīce var sasniegt serveri, un mēģiniet vēlreiz.",
   "server.connect.link.legacy":
-    "Šis kods savienošanai pārī ir no vecākas Ulvium versijas. Atjauniniet Ulvium serverī un vēlreiz izpildiet opencode pair.",
+    "Šis kods savienošanai pārī ir no vecākas Ulvium versijas. Atjauniniet Ulvium serverī un vēlreiz izpildiet ulvium pair.",
   "server.connect.camera.native":
     "Šī lapa nevar izmantot kameru caur HTTP. Ielīmējiet saiti savienošanai pārī augstāk.",
   "dialog.server.signedOut":
@@ -1312,7 +1312,7 @@ export const dict = {
   "settings.plugins.part.server": "Serveris",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    'Slēdži izslēdz tikai spraudņa darbvirsmas saskarni. Pievienojiet "-<id>" sadaļai plugins savā globālajā opencode.json, lai izslēgtu tā servera daļu, vai "-" un tā TUI spraudņa ID sadaļai plugins failā cli.json, lai izslēgtu tā TUI daļu.',
+    'Slēdži izslēdz tikai spraudņa darbvirsmas saskarni. Pievienojiet "-<id>" sadaļai plugins savā globālajā ulvium.json, lai izslēgtu tā servera daļu, vai "-" un tā TUI spraudņa ID sadaļai plugins failā cli.json, lai izslēgtu tā TUI daļu.',
   "settings.about.copyVersionFailed": "Neizdevās kopēt versiju",
   "settings.about.notices.title": "Trešo pušu paziņojumi",
   "settings.about.notices.description": "Ulvium ietver šādu atvērtā koda programmatūru.",

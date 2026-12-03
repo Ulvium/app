@@ -177,7 +177,7 @@ export const dict = {
   "provider.connect.status.waiting": "Čakanje na avtorizacijo",
   "provider.connect.status.failed": "Avtorizacija ni uspela: {{error}}",
   "provider.connect.apiKey.description":
-    "Vnesite ključ API ponudnika {{provider}}, da povežete račun in uporabljate modele {{provider}} v OpenCode.",
+    "Vnesite ključ API ponudnika {{provider}}, da povežete račun in uporabljate modele {{provider}} v Ulvium.",
   "provider.connect.apiKey.label": "Ključ {{provider}} API",
   "provider.connect.apiKey.placeholder": "Ključ API",
   "provider.connect.apiKey.required": "Potreben je ključ API",
@@ -312,7 +312,7 @@ export const dict = {
   "error.chain.responseBody": "Telo odgovora:\n{{body}}",
   "error.chain.didYouMean": "Ste mislili: {{suggestions}}",
   "error.chain.modelNotFound": "Modela ni bilo mogoče najti: {{provider}}/{{model}}",
-  "error.chain.checkConfig": "Preverite imena ponudnikov/modelov konfiguracije (opencode.json).",
+  "error.chain.checkConfig": "Preverite imena ponudnikov/modelov konfiguracije (ulvium.json).",
   "error.chain.mcpFailed": 'MCP strežnik "{{name}}" ni uspel. Opomba, Ulvium še ne podpira avtentikacije MCP.',
   "error.chain.providerAuthFailed": "Preverjanje pristnosti ponudnika ni uspelo ({{provider}}): {{message}}",
   "error.chain.providerInitFailed":
@@ -423,7 +423,7 @@ export const dict = {
   "settings.general.row.colorScheme.title": "Barvna shema",
   "settings.general.row.colorScheme.description": "Izberite, ali Ulvium sledi sistemski, svetli ali temni temi",
   "settings.general.row.theme.title": "Tema",
-  "settings.general.row.theme.description": "Prilagodite temo OpenCode.",
+  "settings.general.row.theme.description": "Prilagodite temo Ulvium.",
   "settings.general.row.font.title": "Pisava kode",
   "settings.general.row.font.description": "Prilagodite pisavo, uporabljeno v blokih kode",
   "settings.general.row.terminalFont.title": "Pisava terminala",
@@ -588,7 +588,7 @@ export const dict = {
   "settings.extensions.tab.mcps": "MCP-ji",
   "settings.extensions.tab.skills": "Spretnosti",
   "settings.extensions.availableAll": "Na voljo za vse projekte",
-  "settings.extensions.manageConfig": "Upravljajte v opencode.json",
+  "settings.extensions.manageConfig": "Upravljajte v ulvium.json",
   "settings.extensions.addSkills": "Kako dodati veščine",
   "project.settings.extensions.description": "Oglejte si razširitve, ki so na voljo za ta projekt",
   "project.settings.extensions.tab.lsps": "LSP-ji",
@@ -697,7 +697,7 @@ export const dict = {
   "settings.about.otherContributor.other": "{{count}} drugih",
   "settings.about.firstPublished": "Prvič objavljeno v Missouriju, ZDA",
   "settings.about.firstIllustrated": "Prvič ilustrirano v Londonu v Angliji",
-  "settings.about.website": "www.opencode.ai",
+  "settings.about.website": "ulvium.com",
   "settings.about.description": "Ulvium, odprtokodni agent za kodiranje",
   "settings.about.trademark": "Ulvium je registrirana blagovna znamka Anomaly Innovations, Inc.",
   "settings.about.typeset": "Vrsta v Inter in OpenMono",
@@ -749,8 +749,8 @@ export const dict = {
   "server.connect.failed":
     "Povezave ni bilo mogoče vzpostaviti. Preverite naslov strežnika in geslo ter poskusite znova.",
   "server.connect.scan": "Skeniraj QR kodo",
-  "server.connect.scan.description": "Usmerite kamero na QR kodo, ki jo prikaže opencode pair.",
-  "server.connect.scan.invalid": "To ni Ulvium paritna koda. Skenirajte kodo, ki jo prikaže opencode pair.",
+  "server.connect.scan.description": "Usmerite kamero na QR kodo, ki jo prikaže ulvium pair.",
+  "server.connect.scan.invalid": "To ni Ulvium paritna koda. Skenirajte kodo, ki jo prikaže ulvium pair.",
   "server.connect.camera": "Paritvena kamera",
   "server.connect.camera.starting": "Odpiranje kamere…",
   "server.connect.mixedContent":
@@ -794,8 +794,8 @@ export const dict = {
   "project.settings.icon.description": "Priporočeno: 128×128px. Kliknite ali povlecite za nalaganje slike.",
   "project.settings.color.description": "Uporablja se za ikono projekta, če ni izbrane prilagojene slike",
   "project.settings.worktree.startup.description": "Izvede se enkrat po ustvarjanju novega delovnega drevesa",
-  "project.settings.worktree.startup.hint.base": "Uporabite $OPENCODE_WORKTREE_BASE za osnovno delovno drevo.",
-  "project.settings.worktree.startup.hint.new": "Uporabite $OPENCODE_WORKTREE_PATH za novo delovno drevo.",
+  "project.settings.worktree.startup.hint.base": "Uporabite $ULVIUM_WORKTREE_BASE za osnovno delovno drevo.",
+  "project.settings.worktree.startup.hint.new": "Uporabite $ULVIUM_WORKTREE_PATH za novo delovno drevo.",
   "project.settings.extensions.empty.mcps.title": "Še ni MCP-jev",
   "project.settings.extensions.empty.mcps.description": "MCP-ji, na voljo za Ulvium, se bodo prikazali tukaj",
   "project.settings.extensions.empty.plugins.title": "Še ni vtičnikov",
@@ -1090,21 +1090,21 @@ export const dict = {
   "server.connect.link": "Povezava za seznanjanje",
   "server.connect.link.placeholder": "http://192.168.1.2:4096/auth/connect/…",
   "server.connect.link.invalid":
-    "Prilepite celotno povezavo za seznanjanje iz opencode pair ali iz Nastavitve → Seznanjanje na računalniku strežnika.",
+    "Prilepite celotno povezavo za seznanjanje iz ulvium pair ali iz Nastavitve → Seznanjanje na računalniku strežnika.",
   "server.connect.password.prompt": "Nimate povezave za seznanjanje?",
   "server.connect.password.use": "Uporabi geslo",
-  "server.connect.password.hint": "Za prikaz gesla na računalniku strežnika zaženite opencode service get password.",
+  "server.connect.password.hint": "Za prikaz gesla na računalniku strežnika zaženite ulvium service get password.",
   "server.connect.link.prompt": "Imate povezavo za seznanjanje?",
   "server.connect.link.use": "Uporabi povezavo za seznanjanje",
   "server.connect.pair.link":
     "Zaženite ta ukaz na računalniku strežnika, da dobite povezavo za seznanjanje in kodo QR.",
   "server.connect.scan.failed": "Ta brskalnik ne more prebrati kode QR. Podatke o povezavi vnesite ročno.",
   "server.connect.link.expired":
-    "Ta povezava za seznanjanje je potekla ali je bila že uporabljena. Za novo zaženite opencode pair.",
+    "Ta povezava za seznanjanje je potekla ali je bila že uporabljena. Za novo zaženite ulvium pair.",
   "server.connect.link.unreachable":
     "{{url}} ni dosegljiv. Preverite, ali ta naprava lahko doseže strežnik, in poskusite znova.",
   "server.connect.link.legacy":
-    "Ta koda za seznanjanje je iz starejše različice OpenCode. Posodobite Ulvium na strežniku in znova zaženite opencode pair.",
+    "Ta koda za seznanjanje je iz starejše različice Ulvium. Posodobite Ulvium na strežniku in znova zaženite ulvium pair.",
   "server.connect.camera.native":
     "Ta stran prek HTTP ne more uporabljati kamere. Zgoraj prilepite povezavo za seznanjanje.",
   "dialog.server.signedOut":
@@ -1325,7 +1325,7 @@ export const dict = {
   "settings.plugins.part.server": "Strežnik",
   "settings.plugins.part.tui": "TUI",
   "settings.plugins.parts.note":
-    "Stikala izklopijo samo namizni vmesnik vtičnika. Za izklop strežniškega dela dodajte „-<id>“ med plugins v globalni opencode.json, za izklop dela TUI pa med plugins v cli.json dodajte „-“ in ID njegovega vtičnika TUI.",
+    "Stikala izklopijo samo namizni vmesnik vtičnika. Za izklop strežniškega dela dodajte „-<id>“ med plugins v globalni ulvium.json, za izklop dela TUI pa med plugins v cli.json dodajte „-“ in ID njegovega vtičnika TUI.",
   "settings.about.copyVersionFailed": "Različice ni bilo mogoče kopirati",
   "settings.about.notices.title": "Obvestila tretjih oseb",
   "settings.about.notices.description": "Ulvium vključuje naslednjo odprtokodno programsko opremo.",

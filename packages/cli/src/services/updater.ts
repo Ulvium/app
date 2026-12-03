@@ -196,13 +196,16 @@ const make = Effect.gen(function* () {
   const npm = prefixNpm ?? "npm"
 
   const readPolicy = Effect.fnUntraced(function* () {
-    const values = yield* Effect.forEach(["config.json", "opencode.json", "opencode.jsonc"], (name) =>
+    const values = yield* Effect.forEach(["config.json", "ulvium.json", "ulvium.jsonc"], (name) =>
       fs.readFileString(path.join(global.config, name)).pipe(
+        // Ulvium never updates itself: the upstream channels publish a different product.
+        // Whatever a config file says, the policy is "disable"; `ulvium upgrade` says how to update.
         Effect.map(decodePolicy),
+        Effect.map((): Policy => "disable"),
         Effect.orElseSucceed(() => undefined),
       ),
     )
-    return values.findLast((value) => value !== undefined) ?? "notify"
+    return values.findLast((value) => value !== undefined) ?? "disable"
   })
 
   const exec = Effect.fnUntraced(function* (command: string[], timeout: Duration.Input = "30 seconds") {
@@ -229,7 +232,7 @@ const make = Effect.gen(function* () {
 
   const curlPath = path.resolve(
     global.home,
-    ".opencode",
+    ".ulvium",
     "bin",
     process.platform === "win32" ? "opencode.exe" : "opencode",
   )
@@ -246,7 +249,7 @@ const make = Effect.gen(function* () {
       new UpgradeError({
         title: "Git Bash is required to update Ulvium",
         detail: "The Ulvium installer runs with Git Bash on Windows, and it was not found.",
-        retry: "Install Git for Windows or set OPENCODE_GIT_BASH_PATH, then run opencode upgrade again.",
+        retry: "Install Git for Windows or set OPENCODE_GIT_BASH_PATH, then run ulvium upgrade again.",
       }),
     )
   })
@@ -320,7 +323,7 @@ const make = Effect.gen(function* () {
       try: (signal) =>
         fetch(
           core
-            ? "https://formulae.brew.sh/api/formula/opencode.json"
+            ? "https://formulae.brew.sh/api/formula/ulvium.json"
             : `https://opencode.ai/update/api/${encodeURIComponent(channel)}/${encodeURIComponent(OPENCODE_ARTIFACT)}/${distribution}?current=${encodeURIComponent(OPENCODE_VERSION)}`,
           {
             signal: AbortSignal.any([signal, AbortSignal.timeout(10_000)]),
@@ -331,7 +334,7 @@ const make = Effect.gen(function* () {
           {
             title: "Could not check for Ulvium updates",
             detail: errorDetail(cause),
-            retry: "Check your network, then run opencode upgrade again.",
+            retry: "Check your network, then run ulvium upgrade again.",
           },
           { cause },
         ),
@@ -378,7 +381,7 @@ const make = Effect.gen(function* () {
           title: "Could not check for Ulvium updates",
           detail,
           command: ["winget", "search", ...wingetArgs].join(" "),
-          retry: "Fix the issue above, then run opencode upgrade again.",
+          retry: "Fix the issue above, then run ulvium upgrade again.",
         },
         cause === undefined ? undefined : { cause },
       )
@@ -459,7 +462,7 @@ const make = Effect.gen(function* () {
           title: input.title ?? `${installNames[input.method]} could not install Ulvium`,
           detail,
           command: (input.displayCommand ?? input.command).join(" "),
-          retry: input.retry ?? "Fix the issue above, then run opencode upgrade again.",
+          retry: input.retry ?? "Fix the issue above, then run ulvium upgrade again.",
         },
         cause === undefined ? undefined : { cause },
       )
@@ -542,7 +545,7 @@ const make = Effect.gen(function* () {
             command: ["curl", "-fsSL", "-o", installer, "https://opencode.ai/v2/install"],
             displayCommand: ["curl", "-fsSL", "https://opencode.ai/v2/install"],
             title: "Could not download the Ulvium installer",
-            retry: "Check your network, then run opencode upgrade again.",
+            retry: "Check your network, then run ulvium upgrade again.",
           })
           return yield* retaining(
             method,
@@ -581,7 +584,7 @@ const make = Effect.gen(function* () {
               {
                 title: "Could not prepare the Ulvium upgrade",
                 detail: errorDetail(cause),
-                retry: "Fix the issue above, then run opencode upgrade again.",
+                retry: "Fix the issue above, then run ulvium upgrade again.",
               },
               { cause },
             ),
@@ -599,7 +602,7 @@ const make = Effect.gen(function* () {
         new UpgradeError({
           title: `${installNames[method]} did not update this copy of Ulvium`,
           detail: `${installNames[method]} reported success, but ${executable} is still version ${installed ?? "unknown"}.`,
-          retry: `Update the copy at ${executable} with the package manager that installed it, then run opencode upgrade again.`,
+          retry: `Update the copy at ${executable} with the package manager that installed it, then run ulvium upgrade again.`,
         }),
       )
   })
@@ -704,7 +707,30 @@ const make = Effect.gen(function* () {
     Effect.catch((error) => Effect.logWarning("update check failed", { error }).pipe(Effect.as(undefined))),
   )
 
-  return Service.of({ run, check, apply, method, managed, latest, upgrade, removal })
+  // Ulvium never updates itself. Everything above talks to upstream release channels, which publish a
+  // different product, so none of it is reachable: checks find nothing and an install is refused.
+  // Updating means running the installer again (see `ulvium upgrade`).
+  const refused = () =>
+    Effect.fail(
+      new UpgradeError({
+        title: "Ulvium does not update itself",
+        detail: "Run the install command from https://ulvium.com/download again to get the newest version.",
+        retry: "Run the install command again.",
+      }),
+    )
+  void [run, check, apply, latest, upgrade, method, managed, removal]
+  return Service.of({
+    run: () => Effect.succeed(undefined),
+    check: () => Effect.succeed(undefined),
+    apply: refused,
+    // No package manager installs Ulvium, so none is detected: otherwise `ulvium uninstall` could remove a
+    // copy of the upstream product that happens to be installed on the same machine.
+    method: () => Effect.succeed(undefined),
+    managed: () => Effect.succeed(undefined),
+    latest: refused,
+    upgrade: refused,
+    removal: () => undefined,
+  })
 })
 
 export const layer = Layer.effect(Service, make)

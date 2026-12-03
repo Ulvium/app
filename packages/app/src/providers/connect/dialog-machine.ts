@@ -9,7 +9,7 @@ import {
   type ProviderConnectTransition,
 } from "./machine"
 
-// The Ulvium Console account is the `opencode` integration. Ulvium Go is its own integration
+// The Ulvium Console account is the `ulvium` integration. Ulvium Go is its own integration
 // and connects with its own methods, the same as the TUI.
 export const CONSOLE_INTEGRATION = "opencode"
 

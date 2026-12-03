@@ -17,7 +17,7 @@ const primary = {
 
 export function make(role?: string, instructions?: string) {
   const blocks = [primary.append]
-  if (role) blocks.push("# Agent role (from OpenCode)\n" + role)
+  if (role) blocks.push("# Agent role (from Ulvium)\n" + role)
   if (instructions) blocks.push(instructions)
   return { ...primary, append: blocks.join("\n\n") }
 }
