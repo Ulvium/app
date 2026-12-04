@@ -1012,7 +1012,7 @@ function App() {
       },
       {
         name: "variant.list",
-        title: "Thinking: off, on, effort",
+        title: "Thinking: off or on",
         category: "Agent",
         palette: local.model.variant.list().length === 0 ? undefined : (true as const),
         slash: { name: "thinking", aliases: ["effort", "variants"] },

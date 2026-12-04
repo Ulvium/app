@@ -166,7 +166,7 @@ export const dict = {
   "command.agent.cycle.reverse": "Cycle agent backwards",
   "command.agent.cycle.reverse.description": "Switch to the previous agent",
   "command.model.variant.cycle": "Next thinking level",
-  "command.model.variant.cycle.description": "Step through thinking off, on and the effort levels",
+  "command.model.variant.cycle.description": "Switch thinking off or on",
   "command.model.speed.cycle": "Cycle model speed",
   "command.model.speed.cycle.description": "Switch to the next model speed",
   "composer.speed.standard": "standard",

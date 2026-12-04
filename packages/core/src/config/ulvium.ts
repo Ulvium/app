@@ -11,8 +11,8 @@ const model = (name: string, modelID: string) => ({
   name,
   modelID,
   limit: { context: 1_048_576, output: 65_536 },
-  // Thinking is the person's choice: off, or on at one of the efforts the gateway takes.
-  capabilities: { tools: true, reasoning: { supported: true, effort: ["none", "low", "high", "max"] } },
+  // Thinking is the person's choice: off or on.
+  capabilities: { tools: true, reasoning: { supported: true, effort: ["none"] } },
 })
 
 export const ULVIUM_PROVIDER_ID = "ulvium"
