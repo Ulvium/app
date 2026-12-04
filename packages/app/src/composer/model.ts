@@ -533,7 +533,7 @@ export function createComposerModel(adapter: ComposerAdapter, options?: { queue?
         options: () => {
           const preview = adapter.controls().model.preview
 
-          return (preview ? ["default", ...preview.variants] : variants()).map((value) => ({ id: value, label: value }))
+          return (preview ? ["default", ...preview.variants] : variants()).map((value) => ({ id: value, label: thinkingLabel(value) }))
         },
         current: () =>
           adapter.controls().model.preview?.variant ??
@@ -692,4 +692,11 @@ function openComment(
   // It opens first, so a preview it replaces unmounts before the request, which then waits for the view to answer.
   links.open({ href: item.path, origin: item.commentOrigin, exact: true, background: true, session })
   comments.open({ file: item.path, id: item.commentID })
+}
+
+/** The effort levels as a person reads them: "none" is thinking switched off. */
+function thinkingLabel(value: string) {
+  if (value === "default") return "Thinking on"
+  if (value === "none") return "Thinking off"
+  return `Thinking: ${value}`
 }

@@ -9,6 +9,7 @@ import {
   stripAnsiSequences,
   type KeyEvent,
 } from "@opentui/core"
+import { thinkingLabel } from "../dialog-variant"
 import { createEffect, createMemo, onMount, createSignal, onCleanup, on, Show, Switch, Match, For } from "solid-js"
 import path from "path"
 import { useLocal } from "../../context/local"
@@ -1614,7 +1615,7 @@ export function Prompt(props: PromptProps) {
         agentColor: agent ? local.agent.color(agent.id) : undefined,
         modelLabel: model.model,
         providerLabel: model.provider,
-        variant: local.model.variant.current(),
+        variant: local.model.variant.current() ? thinkingLabel(local.model.variant.current()).toLowerCase() : undefined,
         speed: local.model.speed.current(),
       }
     },

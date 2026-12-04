@@ -11,7 +11,8 @@ const model = (name: string, modelID: string) => ({
   name,
   modelID,
   limit: { context: 1_048_576, output: 65_536 },
-  capabilities: { tools: true },
+  // Thinking is the person's choice: off, or on at one of the efforts the gateway takes.
+  capabilities: { tools: true, reasoning: { supported: true, effort: ["none", "low", "high", "max"] } },
 })
 
 export const ULVIUM_PROVIDER_ID = "ulvium"
@@ -20,8 +21,7 @@ export const ulviumApiURL = () => env("ULVIUM_API_URL", "https://api.ulvium.com/
 
 export function ulviumBuiltinConfig() {
   return JSON.stringify({
-    // Alpha thinks before each step, which is what agent work needs; Scout is the quick one to switch to.
-    model: `${ULVIUM_PROVIDER_ID}/alpha-1`,
+    model: `${ULVIUM_PROVIDER_ID}/scout-1`,
     update: "disable",
     // Only the Ulvium provider is offered. Later statements win over earlier ones.
     policies: [

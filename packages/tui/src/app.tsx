@@ -1004,7 +1004,7 @@ function App() {
       },
       {
         name: "variant.cycle",
-        title: "Variant cycle",
+        title: "Next thinking level",
         category: "Agent",
         run: () => {
           local.model.variant.cycle()
@@ -1012,15 +1012,15 @@ function App() {
       },
       {
         name: "variant.list",
-        title: "Switch model variant",
+        title: "Thinking: off, on, effort",
         category: "Agent",
         palette: local.model.variant.list().length === 0 ? undefined : (true as const),
-        slash: { name: "variants", aliases: ["thinking", "effort"] },
+        slash: { name: "thinking", aliases: ["effort", "variants"] },
         run: () => {
           if (local.model.variant.list().length === 0) {
             return toast.show({
-              title: "No variants available",
-              message: "The current model does not support any variants.",
+              title: "Thinking cannot be changed",
+              message: "This model has no thinking setting.",
               variant: "info",
             })
           }
