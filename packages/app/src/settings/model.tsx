@@ -178,6 +178,8 @@ const appearanceSchema = Persistence.struct({
   // Prototype: open tabs grouped by their project or server.
   tabGrouping: Persistence.optional(Schema.Literals(["none", "project", "server"])),
   sidebarOpen: Persistence.optional(Schema.Boolean),
+  // Set once the sidebar has been made the layout on this install; a later choice of top tabs is kept.
+  sidebarDefault: Persistence.optional(Schema.Boolean),
   reduceMotion: Schema.Literals(["system", "on", "off"]),
 })
 
@@ -370,7 +372,7 @@ export const defaultSettings: Settings = {
     followUpBehavior: "steer",
     questionSubmitKey: "enter",
   },
-  appearance: { fontSize: 14, mono: "", sans: "", terminal: "", tabLayout: "horizontal", reduceMotion: "system" },
+  appearance: { fontSize: 14, mono: "", sans: "", terminal: "", tabLayout: "vertical", reduceMotion: "system" },
   keybinds: {},
   permissions: { autoApprove: false, autoApproveProjects: {} },
   workspaces: { defaultDestination: "last-used", lastUsed: {} },
@@ -447,6 +449,12 @@ export const { use: useSettings, provider: SettingsProvider } = createSimpleCont
   gate: false,
   init: () => {
     const [store, setStore, , ready] = persisted({ key: "settings.v3", sync: true }, settingsPersistence, defaultSettings)
+
+    // Ulvium opens with the sidebar. Installs from before that stored top tabs as the default, so move them once.
+    createEffect(() => {
+      if (!ready() || store.appearance?.sidebarDefault) return
+      setStore("appearance", (appearance) => ({ ...appearance, tabLayout: "vertical", sidebarOpen: true, sidebarDefault: true }))
+    })
 
     const prototypes = recentSessionsAvailable(usePlatform().platform, import.meta.env.VITE_OPENCODE_CHANNEL)
 
