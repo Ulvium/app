@@ -26,6 +26,8 @@ export function configureApplication() {
   app.setName(APP_NAME)
   app.setAppUserModelId(APP_USER_MODEL_ID)
   app.commandLine.appendSwitch("proxy-bypass-list", "<-loopback>")
+  // Never ask the macOS Keychain for a storage key: an ad hoc signed app is asked for the login password every launch.
+  if (process.platform === "darwin") app.commandLine.appendSwitch("use-mock-keychain")
   const features = app.commandLine.getSwitchValue("enable-features")
   app.commandLine.appendSwitch("enable-features", features ? `${jsCallStackFeature},${features}` : jsCallStackFeature)
 

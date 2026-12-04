@@ -120,7 +120,9 @@ const getBase = (appId: string): Configuration => {
     // Flipping a fuse breaks the macOS signature. A build without a signing identity is not signed again, so re-sign it
     // ad hoc or Apple Silicon refuses to launch it. A signed build is signed again after the fuses anyway.
     electronFuses: {
-      enableCookieEncryption: true,
+      // Off for Ulvium: the builds are signed ad hoc, so macOS does not recognise the app from one launch to the
+      // next and asks for the login password each time the cookie key is read from the Keychain.
+      enableCookieEncryption: false,
       // Started as plain Node (ELECTRON_RUN_AS_NODE) or with an inspector, the signed binary would run any code under
       // the app's identity, which macOS lets read the app's Keychain key and so every cookie. Nothing runs the app as
       // Node: the CLI is its own executable. Beta keeps --inspect, as it keeps its on-request debugging port, for the

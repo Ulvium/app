@@ -1,3 +1,4 @@
+import { lstatSync } from "node:fs"
 export * as Project from "./project.js"
 
 import { Cache, Context, Duration, Effect, Layer, Schedule, Schema, Scope } from "effect"
@@ -18,6 +19,16 @@ import { ProjectSchema } from "./project/schema.js"
 import { ProjectTable, upsertProject } from "./project/sql.js"
 import { ProjectIcon } from "./project/icon.js"
 import { WorktreeTable } from "./worktree/sql.js"
+
+/** True only when the folder is known to be missing; a folder the system will not let us look at still counts. */
+function folderGone(directory: string) {
+  try {
+    lstatSync(directory)
+    return false
+  } catch (error) {
+    return (error as NodeJS.ErrnoException).code === "ENOENT"
+  }
+}
 
 export const ID = ProjectSchema.ID
 export type ID = ProjectSchema.ID
@@ -268,7 +279,8 @@ const layer = Layer.effect(
         .orderBy(desc(ProjectTable.time_active), asc(ProjectTable.id))
         .all()
         .pipe(Effect.orDie)
-      return rows.map(fromRow)
+      // A project whose folder was deleted is not offered: a session started there never gets an answer.
+      return rows.filter((row) => !folderGone(row.worktree)).map(fromRow)
     })
 
     const update = Effect.fn("Project.update")(function* (input: UpdateInput) {
