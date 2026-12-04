@@ -882,7 +882,7 @@ export function createSessionTimelineRowRenderer(input: {
         label: variantOnly
           ? variant === "default"
             ? i18n.t("ui.sessionTimeline.notice.variantDefault")
-            : i18n.t("ui.sessionTimeline.notice.variantSwitched", { variant })
+            : i18n.t("ui.sessionTimeline.notice.variantSwitched", { variant: variant === "none" ? "off" : variant })
           : i18n.t("ui.sessionTimeline.notice.modelSwitched", {
               model: match?.models?.[value.model.id]?.name ?? value.model.id,
             }),

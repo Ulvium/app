@@ -947,7 +947,7 @@ export function createNextTimelineRowRenderer(input: {
         label: variantOnly
           ? variant === "default"
             ? i18n.t("ui.sessionTimeline.notice.variantDefault")
-            : i18n.t("ui.sessionTimeline.notice.variantSwitched", { variant })
+            : i18n.t("ui.sessionTimeline.notice.variantSwitched", { variant: variant === "none" ? "off" : variant })
           : i18n.t("ui.sessionTimeline.notice.modelSwitched", {
               model: info?.name ?? model.model.id,
             }),
