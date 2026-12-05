@@ -781,6 +781,10 @@ function finish(
 ): ProviderDialogTransition {
   const announce: ProviderDialogEffect[] = [{ type: "toast.connected", provider: state.provider }]
 
+  // Ulvium has a default model already chosen: signing in ends the dialog instead of asking which model to use.
+  if (state.provider === "ulvium")
+    return { state: { ...state, completed: true, closed: true }, effects: [...announce, { type: "dialog.close" }] }
+
   if (hasModels)
     return {
       state: { ...state, step: { kind: "models" } },

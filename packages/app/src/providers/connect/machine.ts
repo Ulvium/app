@@ -188,6 +188,8 @@ export type ProviderConnectTransition = {
 export function connectMethods(integration: IntegrationInfo) {
   return integration.methods
     .filter((method): method is ProviderConnectMethod => method.type !== "env")
+    // Ulvium signs in one way here: the account number. With one method the dialog opens straight on its form.
+    .filter((method) => integration.id !== "ulvium" || method.type === "key")
     .toSorted((a, b) => Number(a.type === "key") - Number(b.type === "key"))
 }
 
