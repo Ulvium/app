@@ -11,6 +11,8 @@ import { NewSessionView } from "./view"
 import { createNewSessionWorkspaceController } from "./workspace/controller"
 import { useNewSessionCommands } from "./commands"
 import { createDraftMcpControls } from "./mcp"
+import { useWorkspaceLocation } from "@/workspaces/location"
+import { useGlobal } from "@/runtime/server/runtime"
 
 /** The draft-only Session page. Submitting promotes the draft into a real Session. */
 export default function NewSessionPage(props: { draftId: string }) {
@@ -21,6 +23,23 @@ export default function NewSessionPage(props: { draftId: string }) {
   const draftTab = createMemo(() =>
     tabs.store.find((tab): tab is DraftTab => tab.type === "draft" && tab.draftID === search.draftId),
   )
+
+  // A draft can outlive its folder: the project was deleted, moved or lived in a temporary directory. Nothing can
+  // start there, so the draft moves to a project that still exists instead of waiting forever.
+  const draftLocation = useWorkspaceLocation()
+  const global = useGlobal()
+  createEffect(() => {
+    const tab = draftTab()
+    const gone = draftLocation().missing
+
+    if (!tab || !gone || gone.directory !== tab.directory) return
+    const projects = global.serverCtx(tab.server)?.projects
+    // Prefer a project this person has opened here over whatever the server happens to list first.
+    const next = projects?.last() ?? projects?.used()[0] ?? projects?.list()[0]
+
+    if (!next || next.worktree === tab.directory) return
+    tabs.updateDraft(tab.draftID, { directory: next.worktree, worktree: undefined, branch: undefined })
+  })
 
   const workspace = createNewSessionWorkspaceController({
     selectedWorktree: () => draftTab()?.worktree,
