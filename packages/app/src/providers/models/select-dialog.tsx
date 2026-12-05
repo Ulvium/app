@@ -716,7 +716,8 @@ export function DialogSelectModel(props: { provider?: string; model?: ModelState
     return id ? rowItem(id) : undefined
   }
 
-  const variantsOf = (item: ModelItem) => Object.keys(item.variants ?? {})
+  // Thinking is switched in the composer, never per model, so a model lists no variants here.
+  const variantsOf = (_item: ModelItem): string[] => []
   const favorite = (item: ModelItem) => controller.favorites().some((entry) => modelKey(entry) === modelKey(item))
   const menu = createMemo(() => selectFlyoutMenu(flyout()))
   const menuKeys = createMemo(() => selectFlyoutMenuKeys(flyout()))
@@ -749,12 +750,6 @@ export function DialogSelectModel(props: { provider?: string; model?: ModelState
   const manage = async () => {
     const { DialogManageModels } = await import("./manage")
     void dialog.show(() => <DialogManageModels />)
-  }
-
-  const connect = async () => {
-    const { DialogConnectProvider } = await import("@/providers/connect/dialog")
-    // The model chosen after connecting applies to this composer.
-    void dialog.show(() => <DialogConnectProvider directory={location().directory} selection={props.model} />)
   }
 
   // Add account signs in to another Ulvium account; Manage accounts opens Ulvium's accounts.
@@ -1222,7 +1217,6 @@ export function DialogSelectModel(props: { provider?: string; model?: ModelState
         </Show>
         <Show when={active()}>
           <span data-slot="model-dialog-variant">
-            <span class="truncate capitalize">{controller.variant(item()) ?? language.t("common.default")}</span>
             <Icon name="chevron-right" />
           </span>
         </Show>
@@ -1263,19 +1257,6 @@ export function DialogSelectModel(props: { provider?: string; model?: ModelState
             placeholder={language.t("dialog.model.search.placeholder")}
             trailing={
               <>
-                <Tooltip
-                  placement="top"
-                  gutter={4}
-                  value={language.t("command.provider.connect")}
-                  ignoreSafeArea={false}
-                >
-                  <IconButton
-                    variant="ghost-muted"
-                    icon={<Icon name="plus" />}
-                    aria-label={language.t("command.provider.connect")}
-                    onClick={connect}
-                  />
-                </Tooltip>
                 <Tooltip placement="top" gutter={4} value={language.t("dialog.model.manage")} ignoreSafeArea={false}>
                   <IconButton
                     variant="ghost-muted"
@@ -1406,8 +1387,8 @@ export function DialogSelectModel(props: { provider?: string; model?: ModelState
                       onMouseLeave={() => dispatch({ type: "menu.highlighted", index: undefined, input: "pointer" })}
                       onClick={() => activateMenu(item(), index(), "pointer")}
                     >
-                      <span data-slot="menu-v2-item-content" class="capitalize">
-                        {value ?? language.t("common.default")}
+                      <span data-slot="menu-v2-item-content">
+                        {value ?? "Use this model"}
                       </span>
                       <span
                         data-slot="menu-v2-item-indicator"

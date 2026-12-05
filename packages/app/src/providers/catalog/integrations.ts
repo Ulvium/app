@@ -25,6 +25,7 @@ export function useIntegrations(directory: Accessor<string | undefined>) {
 
   return {
     ready: () => data.location.integration.list(location()) !== undefined,
-    list: () => data.location.integration.list(location()) ?? [],
+    // Ulvium is the only provider this app connects to; nothing else is offered anywhere.
+    list: () => (data.location.integration.list(location()) ?? []).filter((integration) => integration.id === "ulvium"),
   }
 }

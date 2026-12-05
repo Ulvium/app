@@ -456,8 +456,8 @@ export const { use: useLocal, provider: LocalProvider } = createSimpleContext({
           const value = currentSelection()
           if (!value) {
             return {
-              provider: "Connect a provider",
-              model: "No provider selected",
+              provider: "Sign in to Ulvium",
+              model: "Not signed in",
               reasoning: false,
             }
           }

@@ -55,12 +55,12 @@ export function DialogFreeModels(props: {
   return (
     <DialogSelect
       title="Free models"
-      description="Connect a provider for access to more models"
+      description="Sign in to Ulvium to use its models"
       options={options()}
       actions={[
         {
           command: "model.dialog.provider",
-          title: "connect provider",
+          title: "sign in",
           selection: "none",
           onTrigger: props.onConnect,
         },

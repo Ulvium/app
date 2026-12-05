@@ -22,7 +22,7 @@ export default {
   "installOnQuit.pendingMac": "The downloaded update will still install on this quit; future updates will not.",
   "check.title": "Check for updates",
   "check.description": "Manually check for updates and install if available",
-  "check.unavailable": "This build is updated outside Ulvium, for example by your package manager.",
+  "check.unavailable": "To update, run the install command from ulvium.com/download again.",
   "menu.check": "Check for Updates…",
   "dialog.checkFailed.message": "Update check failed.",
   "dialog.checkFailed.title": "Update Error",

@@ -3,6 +3,8 @@ import { Plugin } from "@opencode/plugin/gui"
 import en from "./i18n/en"
 
 export default Plugin.define({
+  // Not offered in Ulvium: it depends on services Ulvium does not run. An empty list keeps it off everywhere.
+  os: [],
   i18n: builtinCatalog({
     en,
     am: () => import("./i18n/am"),
