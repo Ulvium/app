@@ -13,6 +13,8 @@ import { useNewSessionCommands } from "./commands"
 import { createDraftMcpControls } from "./mcp"
 import { useWorkspaceLocation } from "@/workspaces/location"
 import { useGlobal } from "@/runtime/server/runtime"
+import { useData } from "@/runtime/server/current"
+import { isLocationNotFoundError } from "@opencode/client/promise"
 
 /** The draft-only Session page. Submitting promotes the draft into a real Session. */
 export default function NewSessionPage(props: { draftId: string }) {
@@ -28,18 +30,47 @@ export default function NewSessionPage(props: { draftId: string }) {
   // start there, so the draft moves to a project that still exists instead of waiting forever.
   const draftLocation = useWorkspaceLocation()
   const global = useGlobal()
-  createEffect(() => {
-    const tab = draftTab()
-    const gone = draftLocation().missing
+  const data = useData()
 
-    if (!tab || !gone || gone.directory !== tab.directory) return
+  // Folders found missing so far, so the draft never lands on one of them again.
+  const gone = new Set<string>()
+
+  const relocate = (tab: DraftTab) => {
+    gone.add(tab.directory)
     const projects = global.serverCtx(tab.server)?.projects
     // Prefer a project this person has opened here over whatever the server happens to list first.
-    const next = projects?.last() ?? projects?.used()[0] ?? projects?.list()[0]
+    const next = [projects?.last(), ...(projects?.used() ?? []), ...(projects?.list() ?? [])].find(
+      (project) => project && !gone.has(project.worktree),
+    )
 
-    if (!next || next.worktree === tab.directory) return
+    if (!next) return
     tabs.updateDraft(tab.draftID, { directory: next.worktree, worktree: undefined, branch: undefined })
+  }
+
+  // The shared folder check can answer from an earlier, cached look and then wait half a minute, so a draft asks
+  // the server about its own folder once, fresh. The server answers "not found" at once for a folder that is gone.
+  createEffect(() => {
+    const tab = draftTab()
+
+    if (!tab) return
+    if (draftLocation().missing?.directory === tab.directory) return relocate(tab)
   })
+
+  createEffect(
+    on(
+      () => draftTab()?.directory,
+      (directory) => {
+        if (!directory) return
+        const ref = { directory }
+        data.location.invalidate(ref)
+        void data.location.syncInfo(ref).catch((error: unknown) => {
+          const tab = draftTab()
+
+          if (tab && tab.directory === directory && isLocationNotFoundError(error)) relocate(tab)
+        })
+      },
+    ),
+  )
 
   const workspace = createNewSessionWorkspaceController({
     selectedWorktree: () => draftTab()?.worktree,
