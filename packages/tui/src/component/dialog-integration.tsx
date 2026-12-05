@@ -111,10 +111,9 @@ export function DialogIntegration(
   const location = currentLocation.ref ?? data.location.default()
   // The MCP dialog signs its servers in through `integrationID`; the connect menu leaves them to it.
   const integrations = createMemo(() =>
-    integrationOptions(data.location.integration.list(location) ?? []).filter((integration) =>
-      props.integrationID === undefined
-        ? integration.metadata?.source !== "mcp"
-        : integration.id === props.integrationID,
+    // Ulvium is the only thing to sign in to; no other provider is offered.
+    integrationOptions(data.location.integration.list(location) ?? []).filter(
+      (integration) => integration.id === (props.integrationID ?? "ulvium"),
     ),
   )
 
@@ -161,7 +160,7 @@ export function DialogIntegration(
 
   return (
     <DialogSelect
-      title="Connect an integration"
+      title="Sign in to Ulvium"
       options={options()}
       emptyView={
         <box paddingLeft={DIALOG_LIST_INSET} paddingRight={DIALOG_LIST_INSET}>

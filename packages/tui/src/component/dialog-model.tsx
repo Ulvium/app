@@ -237,11 +237,11 @@ function DialogConnectedModels(props: {
           command: "model.dialog.provider",
           title: newDesigns()
             ? connected()
-              ? "connect integration"
-              : "view all integrations"
+              ? "sign in"
+              : "sign in"
             : connected()
-              ? "Connect an integration"
-              : "View all integrations",
+              ? "Sign in"
+              : "Sign in",
           selection: "none",
           onTrigger: props.onConnect,
         },
