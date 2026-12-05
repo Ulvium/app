@@ -1060,7 +1060,7 @@ function App() {
       },
       {
         name: "provider.connect",
-        title: "Connect an integration",
+        title: "Sign in to Ulvium",
         suggested: !connected(),
         slash: { name: "connect" },
         run: () => {

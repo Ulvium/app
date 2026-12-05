@@ -321,7 +321,7 @@ export function Prompt(props: PromptProps) {
   function promptModelWarning() {
     toast.show({
       variant: "warning",
-      message: "Connect an integration to send prompts",
+      message: "Sign in to Ulvium to send prompts",
       duration: 3000,
     })
     if (!connected()) {
