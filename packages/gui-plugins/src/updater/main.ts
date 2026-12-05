@@ -15,7 +15,9 @@ const setup: Plugin.MainSetup = async (ctx) => {
   const lifecycle = builtin.lifecycle
   // electron-updater reads its feed from app-update.yml. Distro packages that update the app themselves (such as the
   // AUR's opencode-desktop-bin) delete it, and every check would then fail.
-  const enabled = build.packaged && existsSync(join(process.resourcesPath, "app-update.yml"))
+  // Off in Ulvium: there is no update feed for this updater, so every hourly check failed with a 404. New versions are
+  // announced by the app's own notice, which reads dl.ulvium.com.
+  const enabled = false as boolean
   // Holds no resources, so it needs no cleanup.
   const context = logContext(ctx.log.write)
   const runPromise = Effect.runPromiseWith(context)
