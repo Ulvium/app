@@ -28,7 +28,7 @@ Your sessions, messages and settings are stored in a local SQLite database:
 - macOS and Linux: `~/.local/share/ulvium/ulvium.db`
 - Windows: the matching folder under your user profile
 
-Delete that folder and the history is gone. We have no copy of it.
+The app never uploads this database. Delete the folder and the local history is gone.
 
 ## What this page cannot prove
 
