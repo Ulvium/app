@@ -1,0 +1,13 @@
+# Ulvium security lab: a throwaway Kali container for running tools away from the host.
+FROM kalilinux/kali-rolling
+
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends \
+      nmap ffuf gobuster seclists wordlists sqlmap nikto whatweb \
+      dnsutils iputils-ping netcat-openbsd curl wget jq libxml2-utils \
+      python3 python3-pip git ca-certificates \
+ && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /work
+CMD ["sleep", "infinity"]
