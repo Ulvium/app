@@ -1,8 +1,8 @@
 # Ulvium
 
-The desktop app and terminal agent for [Ulvium](https://ulvium.com), the uncensored coding agent.
+[Ulvium](https://ulvium.com) is an uncensored AI coding agent for macOS, Windows and Linux. It reads your repository, runs the commands you allow and shows every edit as a diff, on two models with no content filter and a 1M-token context. Sign-up needs no email, payment is in crypto, and prompts, code and replies are not stored.
 
-This is the full source of the client you download from ulvium.com/download. It is public so you can check what it does on your machine instead of taking our word for it. Start with [PRIVACY.md](PRIVACY.md): it lists every place the app connects to, with links to the code that does it.
+This repository is the full source of the desktop app and the terminal agent you download from [ulvium.com/download](https://ulvium.com/download). It is public so you can check what it does on your machine instead of taking our word for it. Start with [PRIVACY.md](PRIVACY.md): it lists every place the app connects to, with links to the code that does it.
 
 ## Built on opencode
 
